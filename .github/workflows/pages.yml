@@ -69,7 +69,7 @@ jobs:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
           set -euo pipefail
-          paths=("/" "/kit/gallery.html" "/catalog.html" "/thumbs/01-minimalism-01-page@640.webp")
+          paths=("/" "/kit/gallery.html" "/katalog.html" "/thumbs/01-minimalism-01-page@640.webp")
           for path in "${paths[@]}"; do
             url="${PAGE_URL%/}${path}"
             status=000
