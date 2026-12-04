@@ -138,12 +138,47 @@ function cssLightSlugs() {
   return slugs;
 }
 
+function checkForbiddenCss(css, file, lineOffset = 0) {
+  const withoutComments = css.replace(/\/\*[\s\S]*?\*\//g, (comment) => comment.replace(/[^\r\n]/g, ' '));
+  const forbidden = [
+    { pattern: /(?:\[\s*)?data-theme\s*=\s*["']?dark["']?\s*\]?/i, label: 'dark-theme selector' },
+    { pattern: /prefers-color-scheme\s*:\s*dark/i, label: 'dark color-scheme selector' },
+    { pattern: /@keyframes\b/i, label: '@keyframes' },
+    { pattern: /\banimation(?:-[\w-]+)?\s*:/i, label: 'animation declaration' },
+  ];
+
+  for (const [index, line] of withoutComments.split(/\r?\n/).entries()) {
+    for (const rule of forbidden) {
+      if (rule.pattern.test(line)) E(`${file}:${lineOffset + index + 1}: ${rule.label} is forbidden in v6`);
+    }
+  }
+}
+
+function checkStyleCss(dirName, ctx) {
+  const dir = path.join(STYLES_DIR, dirName);
+  for (const name of ['token-block.css', 'motif.css']) {
+    const file = path.join(dir, name);
+    if (fs.existsSync(file)) checkForbiddenCss(read(file), path.relative(ROOT, file));
+  }
+
+  const slug = dirName.replace(/^\d+-/, '');
+  const selector = `[data-style="${slug}"]`;
+  const block = readBlock(ctx.tokensCss, `\n${selector}`) ?? readBlock(ctx.tokensCss, selector);
+  const blockIndex = ctx.tokensCss.indexOf(selector);
+  if (block && blockIndex >= 0) {
+    const lineOffset = ctx.tokensCss.slice(0, blockIndex).split(/\r?\n/).length - 1;
+    checkForbiddenCss(block, 'kit/tokens.css', lineOffset);
+  }
+}
+
 function checkStyle(dirName, ctx) {
   const slug = dirName.replace(/^\d+-/, '');
   const dir = path.join(STYLES_DIR, dirName);
   const md = read(path.join(dir, 'style.md'));
   const jsonPath = path.join(dir, 'tokens.json');
   const tag = `${dirName}`;
+
+  checkStyleCss(dirName, ctx);
 
   if (!ctx.light.has(slug)) E(`${tag}: no [data-style="${slug}"] block in kit/tokens.css`);
 
@@ -181,8 +216,8 @@ function checkStyle(dirName, ctx) {
   for (const scene of requiredScenes) {
     if (!shots.includes(scene)) E(`${tag}: missing shots/${scene} (required ${requiredScenes.length} scenes)`);
   }
-  const extraShots = shots.filter((f) => !requiredScenes.includes(f));
-  if (extraShots.length) W(`${tag}: ${extraShots.length} images in shots/ outside the contract (${extraShots.slice(0, 3).join(', ')})`);
+  const extraShots = shots.filter((f) => f !== '01-page.png');
+  if (extraShots.length) E(`${tag}: ${extraShots.length} images in shots/ outside the single-scene contract (${extraShots.slice(0, 3).join(', ')})`);
 
 
   if (!fs.existsSync(jsonPath)) {
