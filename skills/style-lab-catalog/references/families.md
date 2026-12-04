@@ -44,24 +44,14 @@ Single-style bands are written as a single number (37 = 37–37 · 38 = 38–38 
 
 Total: **31 bands · 251 styles**.
 
-## Two labels, two jobs (do not mix them up)
+## Band source and verification
 
-| Field | Where | What it is for |
-|---|---|---|
-| **Band** (`kit/families.json`) | band table, gallery, report, fragment merging | Selection and classification. 21 bands, 1–145 contiguous. |
-| **Motion family** (`tokens.json → motion.family`) | the `kit/motion-check.mjs` variety gate | Animation signature comparison. **Identical to the band name** (21 families); equality is verified by `check-schema` + the evidence command below. |
-
-Practical consequence: band and motion family **carry the same name** (single source `kit/families.json`). In a new
-style write the band name into the `motion.family` field; if you write something different, `node kit/check-schema.mjs`
-and the evidence command below will warn/error.
-
-## Verify the table is current
+`kit/families.json` is the single source of the band table used by the gallery, reports, catalog document,
+and fragment merging. The catalog currently has **31 bands**. To verify the measured count and ensure
+every band contains styles, run:
 
 ```bash
-# band table ↔ catalog agreement (name + range + count)
-node -e "const fs=require('fs');const f=require('./kit/families.json').families;const s=fs.readdirSync('styles').filter(x=>fs.statSync('styles/'+x).isDirectory()).map(x=>parseInt(x,10)).filter(Number.isFinite);let ok=true;for(const b of f){const n=s.filter(x=>x>=b.from&&x<=b.to).length;console.log(String(b.from).padStart(3)+'-'+String(b.to).padStart(3),b.name.padEnd(22),n);if(!n)ok=false}console.log(ok?'band table consistent':'EMPTY BAND')"
-
-# fragments in sync with the kit files + range integrity
+node -e "const fs=require('fs');const F=require('./kit/families.json').families;const s=fs.readdirSync('styles').filter(x=>fs.statSync('styles/'+x).isDirectory()).map(x=>parseInt(x,10)).filter(Number.isFinite);let ok=true;for(const b of F){const n=s.filter(x=>x>=b.from&&x<=b.to).length;console.log(String(b.from).padStart(3)+'-'+String(b.to).padStart(3),b.name.padEnd(22),n);if(!n)ok=false}console.log('bands:',F.length,ok?'band table consistent':'EMPTY BAND')"
 node kit/apply-fragments.mjs --check
 ```
 
@@ -94,14 +84,3 @@ Intent → the bands to look at first (pick 2–3 candidates, then narrow to a s
 4. Two styles from the same band are not placed side by side (signature and identity are too close); choose from
    different bands.
 5. One sentence of justification: "Dominant X because <measurable reason>; garnish Y because <single layer>".
-
-## Evidence: band = motion.family (single source)
-
-```bash
-# does every style's band match tokens.json motion.family?
-node -e "const fs=require('fs');const F=require('./kit/families.json').families;const band=n=>F.find(f=>n>=f.from&&n<=f.to)?.name;let bad=[];for(const d of fs.readdirSync('styles').filter(x=>fs.statSync('styles/'+x).isDirectory())){const t=JSON.parse(fs.readFileSync('styles/'+d+'/tokens.json','utf8'));const b=band(parseInt(d,10));if(t.motion?.family!==b)bad.push(d+' :: '+(t.motion?.family||'-')+' ≠ '+b)}console.log(bad.length?'MISMATCH '+bad.length+'\n'+bad.join('\n'):'consistent: band = motion.family')"
-
-# gates
-node kit/motion-check.mjs | tail -3   # 21 families, 0 intra-family copies, signature 145/145
-node kit/check-schema.mjs | tail -2   # 0 errors
-```

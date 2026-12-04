@@ -272,8 +272,8 @@ The goal is to produce applicable code that preserves the style's **identity**, 
 1. `kit/styles.index.json` → pick the style (family, tags, `docsReady`).
 2. `styles/<nn-slug>/style.md` → in order: **§ Mandatory rules → § Forbidden → § Component recipes → § Screen recipes → § Pitfalls**.
 3. `styles/<nn-slug>/tokens.json` → palette, scale, layout, must/mustNot (reference this while generating code).
-4. `styles/<nn-slug>/shots/01…04` → open the image. If the doc and the image conflict, **the image wins**; fix the
-   conflict (in `docsReady` styles the images are generated from the tokens, so they are consistent).
+4. `styles/<nn-slug>/shots/01-page.png` - open the single scene. If the doc and the image conflict, **the image wins**; fix the
+   conflict (in `docsReady` styles the image is generated from the tokens, so they are consistent).
 
 ### 14.2 Decision matrix (how much style on which screen)
 
@@ -325,9 +325,8 @@ node kit/render/fetch-fonts.mjs         # re-download fonts (for offline render)
 
 ## 14 · Accepted contrast warnings
 
-`node kit/check-contrast.mjs` reports **0 errors**. The remaining 15 warnings are deliberate design
-decisions and are **not written** to `kit/contrast-baseline.json` — because these are not text but
-decorative elements (grid rule, divider, icon outline, faint label).
+`node kit/check-contrast.mjs --strict-soft` reports **0 errors and 0 warnings** on this commit.
+Run the check again when contrast values change; its measured output is the current source of truth.
 
 **Rule:** `--ink-faint` is **never used as body text.** Only in these places:
 - decorative rule/divider/grid that does not require ≥ 3:1,
