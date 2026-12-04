@@ -107,6 +107,14 @@
     },
     "scale": {
       "h1": "46px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "data-first",
+      "family": "Games & Interaction",
+      "fit": "0"
     }
   },
   {
@@ -218,6 +226,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "rail",
+      "density": "dense",
+      "sectionPlan": "feature-first",
+      "family": "Games & Interaction",
+      "fit": "1"
     }
   },
   {
@@ -329,6 +345,14 @@
     },
     "scale": {
       "h1": "26px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "classic",
+      "family": "Games & Interaction",
+      "fit": "2"
     }
   },
   {
@@ -441,6 +465,14 @@
     },
     "scale": {
       "h1": "56px"
+    },
+    "layout": {
+      "hero": "split-reverse",
+      "nav": "utility",
+      "density": "dense",
+      "sectionPlan": "proof-first",
+      "family": "Games & Interaction",
+      "fit": "1"
     }
   },
   {
@@ -551,6 +583,14 @@
     },
     "scale": {
       "h1": "44px"
+    },
+    "layout": {
+      "hero": "split-reverse",
+      "nav": "utility",
+      "density": "dense",
+      "sectionPlan": "proof-first",
+      "family": "Games & Interaction",
+      "fit": "1"
     }
   },
   {
@@ -661,6 +701,14 @@
     },
     "scale": {
       "h1": "42px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "feature-first",
+      "family": "Games & Interaction",
+      "fit": "0"
     }
   },
   {
@@ -771,6 +819,14 @@
     },
     "scale": {
       "h1": "44px"
+    },
+    "layout": {
+      "hero": "fullbleed",
+      "nav": "inline",
+      "density": "sparse",
+      "sectionPlan": "feature-first",
+      "family": "Games & Interaction",
+      "fit": "1"
     }
   },
   {
@@ -881,6 +937,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "data-first",
+      "family": "Games & Interaction",
+      "fit": "1"
     }
   },
   {
@@ -992,6 +1056,14 @@
     },
     "scale": {
       "h1": "52px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "editorial",
+      "family": "Games & Interaction",
+      "fit": "1"
     }
   },
   {
@@ -1104,6 +1176,14 @@
     },
     "scale": {
       "h1": "54px"
+    },
+    "layout": {
+      "hero": "split-reverse",
+      "nav": "inline",
+      "density": "dense",
+      "sectionPlan": "feature-first",
+      "family": "Games & Interaction",
+      "fit": "1"
     }
   }
 ]

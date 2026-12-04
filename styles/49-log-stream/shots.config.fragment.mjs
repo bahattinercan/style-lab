@@ -82,9 +82,7 @@ export const CONFIG = {
         color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
       }
       /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-      [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-        border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-      }
+       
       /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
       .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
       /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */

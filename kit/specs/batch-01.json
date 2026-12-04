@@ -121,6 +121,14 @@
     },
     "scale": {
       "h1": "46px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "campaign",
+      "family": "Games & Interaction",
+      "fit": "1"
     }
   },
   {
@@ -241,6 +249,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "proof-first",
+      "family": "Games & Interaction",
+      "fit": "0"
     }
   }
 ]

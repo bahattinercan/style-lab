@@ -107,6 +107,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "rail",
+      "density": "dense",
+      "sectionPlan": "campaign",
+      "family": "Operations & Data",
+      "fit": "1"
     }
   },
   {
@@ -217,6 +225,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "utility",
+      "density": "dense",
+      "sectionPlan": "proof-first",
+      "family": "Operations & Data",
+      "fit": "1"
     }
   },
   {
@@ -327,6 +343,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "utility",
+      "density": "dense",
+      "sectionPlan": "data-first",
+      "family": "Operations & Data",
+      "fit": "1"
     }
   },
   {
@@ -437,6 +461,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "sticky",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "classic",
+      "family": "Operations & Data",
+      "fit": "3"
     }
   },
   {
@@ -547,6 +579,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "rail",
+      "density": "dense",
+      "sectionPlan": "feature-first",
+      "family": "Operations & Data",
+      "fit": "0"
     }
   },
   {
@@ -657,6 +697,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "rail",
+      "density": "dense",
+      "sectionPlan": "editorial",
+      "family": "Operations & Data",
+      "fit": "1"
     }
   },
   {
@@ -767,6 +815,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "rail",
+      "density": "dense",
+      "sectionPlan": "campaign",
+      "family": "Operations & Data",
+      "fit": "1"
     }
   },
   {
@@ -877,6 +933,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "rail",
+      "density": "dense",
+      "sectionPlan": "editorial",
+      "family": "Operations & Data",
+      "fit": "0"
     }
   },
   {
@@ -987,6 +1051,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "rail",
+      "density": "dense",
+      "sectionPlan": "editorial",
+      "family": "Operations & Data",
+      "fit": "1"
     }
   },
   {
@@ -1097,6 +1169,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "centered",
+      "nav": "pill",
+      "density": "sparse",
+      "sectionPlan": "data-first",
+      "family": "Operations & Data",
+      "fit": "1"
     }
   }
 ]

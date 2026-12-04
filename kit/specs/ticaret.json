@@ -107,6 +107,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "index",
+      "nav": "pill",
+      "density": "dense",
+      "sectionPlan": "campaign",
+      "family": "Commerce & Showcase",
+      "fit": "0"
     }
   },
   {
@@ -216,6 +224,14 @@
     },
     "scale": {
       "h1": "38px"
+    },
+    "layout": {
+      "hero": "index",
+      "nav": "split",
+      "density": "dense",
+      "sectionPlan": "classic",
+      "family": "Commerce & Showcase",
+      "fit": "0"
     }
   },
   {
@@ -327,6 +343,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "index",
+      "nav": "pill",
+      "density": "dense",
+      "sectionPlan": "editorial",
+      "family": "Commerce & Showcase",
+      "fit": "0"
     }
   },
   {
@@ -436,6 +460,14 @@
     },
     "scale": {
       "h1": "42px"
+    },
+    "layout": {
+      "hero": "fullbleed",
+      "nav": "pill",
+      "density": "sparse",
+      "sectionPlan": "data-first",
+      "family": "Commerce & Showcase",
+      "fit": "0"
     }
   },
   {
@@ -547,6 +579,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "index",
+      "nav": "split",
+      "density": "dense",
+      "sectionPlan": "data-first",
+      "family": "Commerce & Showcase",
+      "fit": "0"
     }
   },
   {
@@ -657,6 +697,14 @@
     },
     "scale": {
       "h1": "46px"
+    },
+    "layout": {
+      "hero": "fullbleed",
+      "nav": "pill",
+      "density": "sparse",
+      "sectionPlan": "proof-first",
+      "family": "Commerce & Showcase",
+      "fit": "1"
     }
   },
   {
@@ -767,6 +815,14 @@
     },
     "scale": {
       "h1": "44px"
+    },
+    "layout": {
+      "hero": "index",
+      "nav": "split",
+      "density": "dense",
+      "sectionPlan": "classic",
+      "family": "Commerce & Showcase",
+      "fit": "0"
     }
   },
   {
@@ -877,6 +933,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "utility",
+      "density": "dense",
+      "sectionPlan": "classic",
+      "family": "Commerce & Showcase",
+      "fit": "1"
     }
   },
   {
@@ -987,6 +1051,14 @@
     },
     "scale": {
       "h1": "40px"
+    },
+    "layout": {
+      "hero": "fullbleed",
+      "nav": "pill",
+      "density": "sparse",
+      "sectionPlan": "classic",
+      "family": "Commerce & Showcase",
+      "fit": "1"
     }
   },
   {
@@ -1097,6 +1169,14 @@
     },
     "scale": {
       "h1": "44px"
+    },
+    "layout": {
+      "hero": "index",
+      "nav": "split",
+      "density": "dense",
+      "sectionPlan": "data-first",
+      "family": "Commerce & Showcase",
+      "fit": "0"
     }
   }
 ]

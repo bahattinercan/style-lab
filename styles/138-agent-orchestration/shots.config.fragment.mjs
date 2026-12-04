@@ -94,9 +94,7 @@ export const CONFIG = {
       /* D3a: ghost kenarlığı --line (%13-20) koyu modda görünmüyordu;
          ink %48 karışımı iki modda da >=3:1 (WCAG 1.4.11). */
       .btn.ghost, .btn.soft { border-color: color-mix(in srgb, var(--ink) 48%, transparent); }
-      [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-        border-color: color-mix(in srgb, var(--ink) 48%, transparent);
-      }
+       
     `,
   scenes: {
     landing: `

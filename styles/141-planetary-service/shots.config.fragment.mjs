@@ -120,9 +120,7 @@ export const CONFIG = {
       /* D3a: ghost kenarlığı --line (%13-20) koyu modda görünmüyordu;
          ink %40 karışımı iki modda da >=3:1 (WCAG 1.4.11). */
       .btn.ghost, .btn.soft { border-color: color-mix(in srgb, var(--ink) 40%, transparent); }
-      [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-        border-color: color-mix(in srgb, var(--ink) 40%, transparent);
-      }
+       
 
       /* D5: etiketler --ink-faint (3.2–4.4:1) yerine --ink-soft (>=4.5:1) */
       .eyebrow, .label, .mono { color: var(--ink-soft); }

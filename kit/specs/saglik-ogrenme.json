@@ -107,6 +107,14 @@
     },
     "scale": {
       "h1": "48px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "feature-first",
+      "family": "Health & Science",
+      "fit": "1"
     }
   },
   {
@@ -217,6 +225,14 @@
     },
     "scale": {
       "h1": "48px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "editorial",
+      "family": "Health & Science",
+      "fit": "1"
     }
   },
   {
@@ -326,6 +342,14 @@
     },
     "scale": {
       "h1": "48px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "proof-first",
+      "family": "Health & Science",
+      "fit": "2"
     }
   },
   {
@@ -436,6 +460,14 @@
     },
     "scale": {
       "h1": "48px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "utility",
+      "density": "dense",
+      "sectionPlan": "proof-first",
+      "family": "Health & Science",
+      "fit": "3"
     }
   },
   {
@@ -545,6 +577,14 @@
     },
     "scale": {
       "h1": "48px"
+    },
+    "layout": {
+      "hero": "centered",
+      "nav": "pill",
+      "density": "sparse",
+      "sectionPlan": "classic",
+      "family": "Health & Science",
+      "fit": "0"
     }
   },
   {
@@ -655,6 +695,14 @@
     },
     "scale": {
       "h1": "48px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "editorial",
+      "family": "Health & Science",
+      "fit": "1"
     }
   },
   {
@@ -764,6 +812,14 @@
     },
     "scale": {
       "h1": "48px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "classic",
+      "family": "Health & Science",
+      "fit": "1"
     }
   },
   {
@@ -874,6 +930,14 @@
     },
     "scale": {
       "h1": "48px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "editorial",
+      "family": "Health & Science",
+      "fit": "1"
     }
   },
   {
@@ -984,6 +1048,14 @@
     },
     "scale": {
       "h1": "48px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "proof-first",
+      "family": "Health & Science",
+      "fit": "2"
     }
   },
   {
@@ -1093,6 +1165,14 @@
     },
     "scale": {
       "h1": "48px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "proof-first",
+      "family": "Health & Science",
+      "fit": "1"
     }
   },
   {
@@ -1202,6 +1282,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "editorial",
+      "family": "Learning & Gamification",
+      "fit": "0"
     }
   },
   {
@@ -1312,6 +1400,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "feature-first",
+      "family": "Learning & Gamification",
+      "fit": "0"
     }
   },
   {
@@ -1422,6 +1518,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "classic",
+      "family": "Learning & Gamification",
+      "fit": "0"
     }
   },
   {
@@ -1532,6 +1636,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "campaign",
+      "family": "Learning & Gamification",
+      "fit": "0"
     }
   },
   {
@@ -1641,6 +1753,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "split-reverse",
+      "nav": "utility",
+      "density": "dense",
+      "sectionPlan": "data-first",
+      "family": "Learning & Gamification",
+      "fit": "1"
     }
   },
   {
@@ -1750,6 +1870,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "data-first",
+      "family": "Learning & Gamification",
+      "fit": "0"
     }
   },
   {
@@ -1860,6 +1988,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "campaign",
+      "family": "Learning & Gamification",
+      "fit": "0"
     }
   },
   {
@@ -1970,6 +2106,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "inline",
+      "density": "balanced",
+      "sectionPlan": "proof-first",
+      "family": "Learning & Gamification",
+      "fit": "0"
     }
   },
   {
@@ -2079,6 +2223,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "split",
+      "nav": "split",
+      "density": "balanced",
+      "sectionPlan": "campaign",
+      "family": "Learning & Gamification",
+      "fit": "0"
     }
   },
   {
@@ -2189,6 +2341,14 @@
     },
     "scale": {
       "h1": "50px"
+    },
+    "layout": {
+      "hero": "product",
+      "nav": "utility",
+      "density": "dense",
+      "sectionPlan": "data-first",
+      "family": "Learning & Gamification",
+      "fit": "3"
     }
   }
 ]

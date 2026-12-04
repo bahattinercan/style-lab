@@ -107,6 +107,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "index",
+      "nav": "pill",
+      "density": "dense",
+      "sectionPlan": "campaign",
+      "family": "Culture & Publishing",
+      "fit": "1"
     }
   },
   {
@@ -217,6 +225,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "type",
+      "nav": "split",
+      "density": "sparse",
+      "sectionPlan": "classic",
+      "family": "Culture & Publishing",
+      "fit": "1"
     }
   },
   {
@@ -328,6 +344,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "split-reverse",
+      "nav": "utility",
+      "density": "dense",
+      "sectionPlan": "classic",
+      "family": "Culture & Publishing",
+      "fit": "1"
     }
   },
   {
@@ -438,6 +462,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "type",
+      "nav": "split",
+      "density": "sparse",
+      "sectionPlan": "data-first",
+      "family": "Culture & Publishing",
+      "fit": "1"
     }
   },
   {
@@ -547,6 +579,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "index",
+      "nav": "split",
+      "density": "dense",
+      "sectionPlan": "data-first",
+      "family": "Culture & Publishing",
+      "fit": "0"
     }
   },
   {
@@ -658,6 +698,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "type",
+      "nav": "split",
+      "density": "sparse",
+      "sectionPlan": "classic",
+      "family": "Culture & Publishing",
+      "fit": "1"
     }
   },
   {
@@ -768,6 +816,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "type",
+      "nav": "inline",
+      "density": "sparse",
+      "sectionPlan": "feature-first",
+      "family": "Culture & Publishing",
+      "fit": "1"
     }
   },
   {
@@ -879,6 +935,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "index",
+      "nav": "pill",
+      "density": "dense",
+      "sectionPlan": "editorial",
+      "family": "Culture & Publishing",
+      "fit": "1"
     }
   },
   {
@@ -989,6 +1053,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "type",
+      "nav": "inline",
+      "density": "sparse",
+      "sectionPlan": "campaign",
+      "family": "Culture & Publishing",
+      "fit": "1"
     }
   },
   {
@@ -1100,6 +1172,14 @@
     },
     "scale": {
       "h1": "58px"
+    },
+    "layout": {
+      "hero": "split-reverse",
+      "nav": "inline",
+      "density": "dense",
+      "sectionPlan": "editorial",
+      "family": "Culture & Publishing",
+      "fit": "1"
     }
   }
 ]
