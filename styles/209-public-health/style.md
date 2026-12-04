@@ -9,7 +9,7 @@
 | **Avoid** | luxury brand language |
 | **Difficulty** | medium · **Accessibility** | high — above AA, form errors programmatic |
 | **Family** | Health & Science (202–211) · **Token** | `kit/tokens.css` → `[data-style="public-health"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `split` · `split` · `balanced` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

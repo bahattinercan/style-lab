@@ -9,7 +9,7 @@
 | **Avoid** | dense data panels, long forms |
 | **Difficulty** | medium · **Accessibility** | medium |
 | **Family** | Games & Interaction (152–171) · **Token** | `kit/tokens.css` → `[data-style="game-card-tcg"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `split` · `split` · `balanced` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

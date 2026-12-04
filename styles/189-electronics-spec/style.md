@@ -9,7 +9,7 @@
 | **Avoid** | emotional luxury showcase |
 | **Difficulty** | medium · **Accessibility** | iyi |
 | **Family** | Commerce & Showcase (182–191) · **Token** | `kit/tokens.css` → `[data-style="electronics-spec"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `product` · `utility` · `dense` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

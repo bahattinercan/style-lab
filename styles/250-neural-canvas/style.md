@@ -9,7 +9,7 @@
 | **Avoid** | muhasebe defteri |
 | **Difficulty** | hard · **Accessibility** | medium |
 | **Family** | Future & Speculative (242–251) · **Token** | `kit/tokens.css` → `[data-style="neural-canvas"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `centered` · `split` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

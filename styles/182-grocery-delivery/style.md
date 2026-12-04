@@ -9,7 +9,7 @@
 | **Avoid** | luxury boutique, dark night theme |
 | **Difficulty** | medium · **Accessibility** | iyi |
 | **Family** | Commerce & Showcase (182–191) · **Token** | `kit/tokens.css` → `[data-style="grocery-delivery"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `index` · `pill` · `dense` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

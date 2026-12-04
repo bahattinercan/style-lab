@@ -9,7 +9,7 @@
 | **Avoid** | market vitrini |
 | **Difficulty** | hard · **Accessibility** | medium |
 | **Family** | Future & Speculative (242–251) · **Token** | `kit/tokens.css` → `[data-style="orbital-logistics"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `product` · `utility` · `dense` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

@@ -1,6 +1,6 @@
 # 43 · Grand Tourer Midnight
 
-> **In one sentence:** Grand Tourer'ın gece varyantı: krem kokpit aynı kalır, nötrler maviye kayar ve vurgu gece mavisine döner — gündüz krem, gece koyu lacivert; iki zaman diliminde de aynı krom disiplini.
+> **In one sentence:** Grand Tourer'?n gece varyant?nda krem kokpit ve krom korunur; n?trler maviye, vurgu gece mavisine d?ner.
 
 | | |
 |---|---|

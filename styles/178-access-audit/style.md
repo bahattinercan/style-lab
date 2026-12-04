@@ -9,7 +9,7 @@
 | **Avoid** | creative portfolio |
 | **Difficulty** | hard · **Accessibility** | iyi |
 | **Family** | Operations & Data (172–181) · **Token** | `kit/tokens.css` → `[data-style="access-audit"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `product` · `rail` · `dense` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

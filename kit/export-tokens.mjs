@@ -8,7 +8,7 @@
  * Output (default: kit/dist/):
  * tokens.all.css all styles, :root + [data-style] — can be copied directly
  * tailwind.theme.css Tailwind v4 @theme (color/font/radius/shadow) + 8 step spacing mapping (commentline)
- * figma.variables.json Figma variables import format (Color System Light/Dark + Radius + Spacing + Typography)
+ * figma.variables.json Figma variables import format (Light-only Color System + Radius + Spacing + Typography)
  * index.json manifest: which style, which file, how many tokens
  *
  * Usage:

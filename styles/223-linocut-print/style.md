@@ -9,7 +9,7 @@
 | **Avoid** | kurumsal SaaS |
 | **Difficulty** | medium · **Accessibility** | medium |
 | **Family** | Material & Craft (222–231) · **Token** | `kit/tokens.css` → `[data-style="linocut-print"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `sticky` · `pill` · `balanced` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

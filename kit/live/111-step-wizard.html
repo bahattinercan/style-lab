@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-style="step-wizard" data-layout="centered" data-nav="split">
+<html lang="en" data-style="step-wizard" data-layout="sticky" data-nav="pill">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -87,19 +87,20 @@ h3 { font-size: 20px; line-height: 1.26; }
 
 </style>
 </head>
-<body class="scene-landing page  density-sparse" style="--type-h1: 40px; --type-h1-mobile: 26px; --type-h2: 28px; --type-h3: 20px" data-fit="1" data-fit-locked="true">
-  <header class="nav nav-split">
+<body class="scene-landing page  density-balanced" style="--type-h1: 40px; --type-h1-mobile: 26px; --type-h2: 28px; --type-h3: 20px" data-fit="0" data-fit-locked="false">
+  <header class="nav nav-pill">
     <div class="brand"><span class="mark">N</span> Northwind</div>
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#">Product</a><a href="#">Solutions</a><a href="#">Fiyatlar</a><a href="#">Docs</a>
     </nav>
     <div class="nav-actions">
-      <a class="nav-cta" href="#">Start →</a>
+      <a class="btn ghost sm" href="#">Login</a>
+      <a class="btn sm" href="#">start</a>
     </div>
   </header>
 
-  <main class="hero hero-centered">
-    <div class="hero-copy hero-copy-centered">
+  <main class="hero hero-sticky">
+    <div class="hero-copy hero-copy-sticky">
       <span class="eyebrow">Autumn term</span>
       <h1>A classroom where everyone learns</h1>
       <p class="lede">Short lessons, clear examples, real feedback. Three hours a week.</p>
@@ -114,18 +115,36 @@ h3 { font-size: 20px; line-height: 1.26; }
       </ul>
     </div>
 
-    <figure class="hero-visual hero-visual-wide" data-photo="scrim" style="--photo-strength:0.4">
-      <img class="hero-photo" src="../images/urb-02.jpg" alt="" loading="eager">
-      <div class="hero-media-scrim" aria-hidden="true"></div>
-      <div class="visual-card">
-        <div class="bar accent"></div>
-        <div class="bar w70"></div>
-        <div class="visual-rows">
-          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%82</span></div>
-          <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%47</span></div>
+    <div class="scroll-col">
+      <figure class="scroll-panel motif-grid">
+        <figcaption>01 · Reading list</figcaption>
+        <div class="visual-card">
+          <div class="bar accent"></div>
+          <div class="bar w70"></div>
+          <div class="visual-rows">
+            <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%82</span></div>
+            <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%47</span></div>
+          </div>
         </div>
-      </div>
-    </figure>
+      </figure>
+      <figure class="scroll-panel">
+        <figcaption>02 · Workshop</figcaption>
+        <div class="visual-card">
+          <div class="bar w70"></div>
+          <div class="bar w45"></div>
+          <div class="bar"></div>
+        </div>
+      </figure>
+      <figure class="scroll-panel">
+        <figcaption>03 · Feedback</figcaption>
+        <div class="visual-card">
+          <div class="bar accent"></div>
+          <div class="visual-rows">
+            <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%63</span></div>
+          </div>
+        </div>
+      </figure>
+    </div>
   </main>
 
 

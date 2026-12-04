@@ -9,7 +9,7 @@
 | **Avoid** | neon teknoloji |
 | **Difficulty** | medium · **Accessibility** | medium |
 | **Family** | Material & Craft (222–231) · **Token** | `kit/tokens.css` → `[data-style="cork-oak"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `fullbleed` · `pill` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

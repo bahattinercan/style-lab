@@ -1,6 +1,6 @@
 # 42 · Grand Tourer Oxblood
 
-> **In one sentence:** Grand Tourer sisteminin bordo deri kardeşi: aynı krem kokpit, aynı krom ve kadran, ama vurgu İngiliz kulüp derisinin bordo tonunda — üstüne gravür başlık, künye şeridi ve mat çerçeve eklenmiş "prime" katmanı.
+> **In one sentence:** Grand Tourer'?n bordo deri karde?i, krem kokpit ve krom kadran? bordo vurgu, grav?r ba?l?k ve mat ?er?eveyle tamamlar.
 
 | | |
 |---|---|

@@ -313,20 +313,6 @@
       "variant": "1280",
       "bytes": 131590
     },
-    "111-step-wizard-01-page@640.webp": {
-      "source": "111-step-wizard/shots/01-page.png",
-      "sourceSha": "9af21fefcc000ea1030e6dc41cb024164146c8f1daf6a2e9e9a294ecc024d7f1",
-      "sourceBytes": 620210,
-      "variant": "640",
-      "bytes": 46132
-    },
-    "111-step-wizard-01-page@1280.webp": {
-      "source": "111-step-wizard/shots/01-page.png",
-      "sourceSha": "9af21fefcc000ea1030e6dc41cb024164146c8f1daf6a2e9e9a294ecc024d7f1",
-      "sourceBytes": 620210,
-      "variant": "1280",
-      "bytes": 155562
-    },
     "112-zero-ui-01-page@640.webp": {
       "source": "112-zero-ui/shots/01-page.png",
       "sourceSha": "58f83b93813bdb1520d6de2d8dfa1a1e94ce87fd6b37064c75c31e5f9c3d68f5",
@@ -3253,6 +3239,20 @@
       "variant": "1280",
       "bytes": 159724
     },
+    "81-forest-bark-01-page@640.webp": {
+      "source": "81-forest-bark/shots/01-page.png",
+      "sourceSha": "f224f0e186b6e9372485743e74506c2b967944ed28d15d241b5870466a081c6e",
+      "sourceBytes": 1581297,
+      "variant": "640",
+      "bytes": 34160
+    },
+    "81-forest-bark-01-page@1280.webp": {
+      "source": "81-forest-bark/shots/01-page.png",
+      "sourceSha": "f224f0e186b6e9372485743e74506c2b967944ed28d15d241b5870466a081c6e",
+      "sourceBytes": 1581297,
+      "variant": "1280",
+      "bytes": 115780
+    },
     "82-desert-sand-01-page@640.webp": {
       "source": "82-desert-sand/shots/01-page.png",
       "sourceSha": "1352a6be2692ffd5fc0a926d9129ea1289c6e76826b05768dd14621689151210",
@@ -3505,19 +3505,19 @@
       "variant": "1280",
       "bytes": 100778
     },
-    "81-forest-bark-01-page@640.webp": {
-      "source": "81-forest-bark/shots/01-page.png",
-      "sourceSha": "f224f0e186b6e9372485743e74506c2b967944ed28d15d241b5870466a081c6e",
-      "sourceBytes": 1581297,
-      "variant": "640",
-      "bytes": 34160
-    },
-    "81-forest-bark-01-page@1280.webp": {
-      "source": "81-forest-bark/shots/01-page.png",
-      "sourceSha": "f224f0e186b6e9372485743e74506c2b967944ed28d15d241b5870466a081c6e",
-      "sourceBytes": 1581297,
+    "111-step-wizard-01-page@1280.webp": {
+      "source": "111-step-wizard/shots/01-page.png",
+      "sourceSha": "988853c33cbbe19576e430510d7d81ede71136b6a5b7377e046f54c7a6e77b23",
+      "sourceBytes": 372857,
       "variant": "1280",
-      "bytes": 115780
+      "bytes": 113602
+    },
+    "111-step-wizard-01-page@640.webp": {
+      "source": "111-step-wizard/shots/01-page.png",
+      "sourceSha": "988853c33cbbe19576e430510d7d81ede71136b6a5b7377e046f54c7a6e77b23",
+      "sourceBytes": 372857,
+      "variant": "640",
+      "bytes": 34948
     }
   }
 }

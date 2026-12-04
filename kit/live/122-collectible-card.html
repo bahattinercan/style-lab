@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-style="collectible-card" data-layout="split" data-nav="inline">
+<html lang="en" data-style="collectible-card" data-layout="split-reverse" data-nav="utility">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -71,18 +71,39 @@ body.scene-landing .sig { z-index: -1; }
 </style>
 </head>
 <body class="scene-landing page upper density-dense" style="--type-h1: 32px; --type-h1-mobile: 32px; --type-h2: 28px; --type-h3: 19px" data-fit="3" data-fit-locked="true">
-  <header class="nav nav-inline">
-    <div class="brand"><span class="mark">N</span> Northwind</div>
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="#">Product</a><a href="#">Solutions</a><a href="#">Fiyatlar</a><a href="#">Docs</a>
-    </nav>
-    <div class="nav-actions">
-      <a class="btn ghost sm" href="#">Login</a>
-      <a class="btn sm" href="#">start</a>
+  <header class="nav nav-utility">
+    <div class="nav-utility-row">
+      <span class="nav-utility-note">Sales · +90 212 000 00 00</span>
+      <nav class="nav-utility-links" aria-label="Assistant navigation">
+        <a href="#">Support</a><a href="#">Blog</a><a href="#">TR</a>
+      </nav>
+    </div>
+    <div class="nav-utility-main">
+      <div class="brand"><span class="mark">N</span> Northwind</div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#">Product</a><a href="#">Solutions</a><a href="#">Fiyatlar</a><a href="#">Docs</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="nav-search">Search · ⌘K</span>
+        <a class="btn sm" href="#">start</a>
+      </div>
     </div>
   </header>
 
-  <main class="hero hero-split">
+  <main class="hero hero-split hero-reverse">
+    <figure class="hero-visual motif-none">
+      <div class="visual-card">
+        <div class="bar accent"></div>
+        <div class="bar w70"></div>
+        <div class="bar w45"></div>
+        <div class="visual-rows">
+          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%82</span></div>
+          <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%47</span></div>
+          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%63</span></div>
+        </div>
+      </div>
+    </figure>
+
     <div class="hero-copy">
       <span class="eyebrow">Version 2.4</span>
       <h1>A quiet workspace for product teams</h1>
@@ -97,19 +118,6 @@ body.scene-landing .sig { z-index: -1; }
         <li>SSO included</li>
       </ul>
     </div>
-
-    <figure class="hero-visual motif-none">
-      <div class="visual-card">
-        <div class="bar accent"></div>
-        <div class="bar w70"></div>
-        <div class="bar w45"></div>
-        <div class="visual-rows">
-          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%82</span></div>
-          <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%47</span></div>
-          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%63</span></div>
-        </div>
-      </div>
-    </figure>
   </main>
 
 

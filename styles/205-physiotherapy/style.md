@@ -9,7 +9,7 @@
 | **Avoid** | a dark technical panel, an aggressive competition screen |
 | **Difficulty** | medium · **Accessibility** | high — above AA, form errors programmatic |
 | **Family** | Health & Science (202–211) · **Token** | `kit/tokens.css` → `[data-style="physiotherapy"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `product` · `utility` · `dense` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

@@ -207,8 +207,8 @@
     "dev tipografi"
    ],
    "layout": {
-    "hero": "type",
-    "nav": "inline",
+    "hero": "centered",
+    "nav": "split",
     "density": "sparse"
    },
    "compatible": [
@@ -234,8 +234,8 @@
     "drop cap"
    ],
    "layout": {
-    "hero": "type",
-    "nav": "inline",
+    "hero": "centered",
+    "nav": "split",
     "density": "sparse"
    },
    "compatible": [
@@ -261,7 +261,7 @@
     "hairline"
    ],
    "layout": {
-    "hero": "fullbleed",
+    "hero": "centered",
     "nav": "pill",
     "density": "sparse"
    },
@@ -1097,7 +1097,7 @@
     "asimetri"
    ],
    "layout": {
-    "hero": "split",
+    "hero": "sticky",
     "nav": "inline",
     "density": "balanced"
    },
@@ -1124,9 +1124,9 @@
     "aşırı tipografi"
    ],
    "layout": {
-    "hero": "sticky",
-    "nav": "inline",
-    "density": "balanced"
+    "hero": "centered",
+    "nav": "pill",
+    "density": "sparse"
    },
    "compatible": [
     "bauhaus",
@@ -1201,7 +1201,7 @@
    "slug": "ai-native-mesh",
    "name": "AI-native Mesh",
    "family": "New Wave",
-   "tag": "Koyu nötr bir zeminin üstünde iki katmanlı mesh gradyanın atmosfer kurduğu, içeriğin ise cam yüzeyler ve sakin geometrik tipografiyle taşındığı \"AI konsolu\" arayüzü — parlama gösteri değil, sadece ışığın yönü.",
+   "tag": "Koyu zeminde iki katmanl? mesh atmosfer kurar; cam y?zeyler ve sakin geometrik tipografi, AI konsolunun i?eri?ini ta??r.",
    "tags": [
     "mesh gradyan",
     "cam yüzey",
@@ -1290,16 +1290,16 @@
    "slug": "grand-tourer-oxblood",
    "name": "Grand Tourer Oxblood",
    "family": "Timeless",
-   "tag": "Grand Tourer sisteminin bordo deri kardeşi: aynı krem kokpit, aynı krom ve kadran, ama vurgu İngiliz kulüp derisinin bordo tonunda — üstüne gravür başlık, künye şeridi ve mat çerçeve eklenmiş \"prime\" katmanı.",
+   "tag": "Grand Tourer'?n bordo deri karde?i, krem kokpit ve krom kadran? bordo vurgu, grav?r ba?l?k ve mat ?er?eveyle tamamlar.",
    "tags": [
     "bordo deri",
     "kulüp lüksü",
     "krom + kadran"
    ],
    "layout": {
-    "hero": "sticky",
-    "nav": "pill",
-    "density": "balanced"
+    "hero": "fullbleed",
+    "nav": "inline",
+    "density": "sparse"
    },
    "compatible": [
     "grand-tourer",
@@ -1320,7 +1320,7 @@
    "slug": "grand-tourer-midnight",
    "name": "Grand Tourer Midnight",
    "family": "Timeless",
-   "tag": "Grand Tourer'ın gece varyantı: krem kokpit aynı kalır, nötrler maviye kayar ve vurgu gece mavisine döner — gündüz krem, gece koyu lacivert; iki zaman diliminde de aynı krom disiplini.",
+   "tag": "Grand Tourer'?n gece varyant?nda krem kokpit ve krom korunur; n?trler maviye, vurgu gece mavisine d?ner.",
    "tags": [
     "gece mavisi",
     "mavi-siyah nötr",
@@ -1357,8 +1357,8 @@
     "tek accent + düz zemin"
    ],
    "layout": {
-    "hero": "sticky",
-    "nav": "pill",
+    "hero": "split",
+    "nav": "split",
     "density": "balanced"
    },
    "compatible": [
@@ -1760,8 +1760,8 @@
     "yoğun hat tablosu"
    ],
    "layout": {
-    "hero": "product",
-    "nav": "rail",
+    "hero": "split",
+    "nav": "split",
     "density": "dense"
    },
    "compatible": [
@@ -2243,8 +2243,8 @@
     "bulut kütlesi"
    ],
    "layout": {
-    "hero": "split",
-    "nav": "inline",
+    "hero": "fullbleed",
+    "nav": "pill",
     "density": "sparse"
    },
    "compatible": [
@@ -2321,8 +2321,8 @@
     "pas turuncusu"
    ],
    "layout": {
-    "hero": "split",
-    "nav": "inline",
+    "hero": "fullbleed",
+    "nav": "pill",
     "density": "sparse"
    },
    "compatible": [
@@ -2347,8 +2347,8 @@
     "tür künyesi"
    ],
    "layout": {
-    "hero": "split",
-    "nav": "split",
+    "hero": "fullbleed",
+    "nav": "inline",
     "density": "sparse"
    },
    "compatible": [
@@ -2374,8 +2374,8 @@
     "mor alacakaranlık accent"
    ],
    "layout": {
-    "hero": "split",
-    "nav": "split",
+    "hero": "fullbleed",
+    "nav": "inline",
     "density": "sparse"
    },
    "compatible": [
@@ -2401,8 +2401,8 @@
     "ölçüm üçlüsü"
    ],
    "layout": {
-    "hero": "split",
-    "nav": "split",
+    "hero": "fullbleed",
+    "nav": "inline",
     "density": "sparse"
    },
    "compatible": [
@@ -2537,9 +2537,9 @@
     "tam kanama görsel"
    ],
    "layout": {
-    "hero": "sticky",
-    "nav": "inline",
-    "density": "balanced"
+    "hero": "centered",
+    "nav": "pill",
+    "density": "sparse"
    },
    "compatible": [
     "editorial-design",
@@ -2726,9 +2726,9 @@
     "zımba izleri"
    ],
    "layout": {
-    "hero": "index",
+    "hero": "sticky",
     "nav": "pill",
-    "density": "dense"
+    "density": "balanced"
    },
    "compatible": [
     "anti-design",
@@ -3023,9 +3023,9 @@
     "ses durumu"
    ],
    "layout": {
-    "hero": "centered",
-    "nav": "pill",
-    "density": "sparse"
+    "hero": "split",
+    "nav": "inline",
+    "density": "balanced"
    },
    "compatible": [
     "ai-native-mesh",
@@ -3153,9 +3153,9 @@
     "ilerleme sayacı"
    ],
    "layout": {
-    "hero": "centered",
-    "nav": "split",
-    "density": "sparse"
+    "hero": "sticky",
+    "nav": "pill",
+    "density": "balanced"
    },
    "compatible": [
     "utility",
@@ -3257,9 +3257,9 @@
     "odak halkası"
    ],
    "layout": {
-    "hero": "product",
-    "nav": "rail",
-    "density": "dense"
+    "hero": "split",
+    "nav": "split",
+    "density": "balanced"
    },
    "compatible": [
     "command-palette",
@@ -3393,7 +3393,7 @@
    "layout": {
     "hero": "fullbleed",
     "nav": "pill",
-    "density": "dense"
+    "density": "sparse"
    },
    "compatible": [
     "scrapbook",
@@ -3418,8 +3418,8 @@
     "folyo kurdele"
    ],
    "layout": {
-    "hero": "split",
-    "nav": "inline",
+    "hero": "split-reverse",
+    "nav": "utility",
     "density": "dense"
    },
    "compatible": [
@@ -3445,8 +3445,8 @@
     "nadirlik taşı"
    ],
    "layout": {
-    "hero": "split",
-    "nav": "inline",
+    "hero": "split-reverse",
+    "nav": "utility",
     "density": "dense"
    },
    "compatible": [
@@ -3526,8 +3526,8 @@
     "pist şeritleri"
    ],
    "layout": {
-    "hero": "split",
-    "nav": "split",
+    "hero": "split-reverse",
+    "nav": "inline",
     "density": "dense"
    },
    "compatible": [
@@ -6080,7 +6080,9 @@
     "density": "sparse"
    },
    "compatible": [
-    "raw-steel"
+    "raw-steel",
+    "cork-oak",
+    "recycled-paper"
    ],
    "forbidden": [
     "boutique-hotel",

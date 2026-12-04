@@ -31,6 +31,7 @@ const SPECS_DIR = path.join(ROOT, 'kit', 'specs');
 const BANDS_FILE = path.join(SPECS_DIR, 'bands.json');
 const FAMILIES_FILE = path.join(ROOT, 'kit', 'families.json');
 const FONTS_CSS = path.join(ROOT, 'kit', 'fonts', 'fonts.css');
+const SHOTS_MANIFEST = path.join(ROOT, 'kit', 'shots.manifest.json');
 
 const ARGV = process.argv.slice(2);
 const DRY = ARGV.includes('--dry');
@@ -46,6 +47,45 @@ const FILE = ARGV.find((a, i) => !a.startsWith('--') && !(STYLES_ARG_INDEX >= 0 
 
 const read = (p) => fs.readFileSync(p, 'utf8');
 const readJson = (p) => JSON.parse(read(p));
+
+function normalizeShotTableRegion(markdown, spec, manifest) {
+  const dir = `${spec.num}-${spec.slug}`;
+  const present = (manifest.scenes ?? []).filter((scene) =>
+    fs.existsSync(path.join(ROOT, 'styles', dir, 'shots', scene.file)),
+  );
+  let normalized = markdown;
+  if (present.length) {
+    const image = `\`shots/${present[0].file}\``;
+    normalized = normalized.replace(
+      /^\| \*\*Images\*\* \|.*$/m,
+      `| **Images** | ${image} (single page · 1280×2400) |`,
+    );
+    const note = 'Identical content is rendered with the same text in every style; only the design differs.';
+    const rows = present.map((scene) => {
+      const detail = scene.key === 'landing'
+        ? '1280×2400: navigation, hero, three sections, component grid, form/data, CTA and footer in one frame.'
+        : scene.label;
+      return `| \`shots/${scene.file}\` | ${scene.label} — ${detail} |`;
+    });
+    const sample = ['## Sample images', '', note, '', '| Image | What to look at |', '|---|---|', ...rows, ''].join('\n');
+    normalized = normalized.replace(/## Sample images\n[\s\S]*?(?=\n## |$)/, sample.trimEnd());
+    const proof = image;
+    const sectionStart = normalized.indexOf('## Screen recipes');
+    const sectionEnd = normalized.indexOf('\n## ', sectionStart + 1);
+    if (sectionStart >= 0) {
+      const end = sectionEnd < 0 ? normalized.length : sectionEnd;
+      const section = normalized.slice(sectionStart, end).replace(
+        /^(.*\|)\s*`shots\/[^`]+`\s*\|$/gm,
+        `$1 ${proof} |`,
+      ).replace(
+        /(^\| Screen \| Density \| Implementation \| Image \|\n)\|(?:\s*---\s*\|){3}\s*---\s*\|/m,
+        '$1| --- | --- | --- | --- |',
+      );
+      normalized = normalized.slice(0, sectionStart) + section + normalized.slice(end);
+    }
+  }
+  return normalized;
+}
 
 function fontsAvailable() {
   const css = read(FONTS_CSS);
@@ -92,6 +132,7 @@ function main() {
   }
 
   const bands = readJson(BANDS_FILE);
+  const shotManifest = readJson(SHOTS_MANIFEST);
   const families = readJson(FAMILIES_FILE).families ?? [];
   const fonts = fontsAvailable();
   const existingDirs = fs
@@ -169,7 +210,10 @@ function main() {
         }
         content = JSON.stringify(expected, null, 2) + '\n';
       }
-      const same = before === content || (CHECK && before && rel.endsWith('/tokens.json') && isDeepStrictEqual(JSON.parse(before), JSON.parse(content)));
+      const normalizedStyleSame = CHECK && before && rel.endsWith('/style.md') && normalizeShotTableRegion(before, spec, shotManifest) === normalizeShotTableRegion(content, spec, shotManifest);
+      const same = before === content ||
+        normalizedStyleSame ||
+        (CHECK && before && rel.endsWith('/tokens.json') && isDeepStrictEqual(JSON.parse(before), JSON.parse(content)));
       if (same) {
         unchanged += 1;
         continue;

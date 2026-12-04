@@ -9,7 +9,7 @@
 | **Avoid** | youth brand, drop culture |
 | **Difficulty** | medium · **Accessibility** | iyi |
 | **Family** | Culture & Publishing (192–201) · **Token** | `kit/tokens.css` → `[data-style="opera-house"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `type` · `inline` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

@@ -9,7 +9,7 @@
 | **Avoid** | fast consumption campaign |
 | **Difficulty** | medium · **Accessibility** | iyi |
 | **Family** | Commerce & Showcase (182–191) · **Token** | `kit/tokens.css` → `[data-style="wine-cellar"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `fullbleed` · `pill` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

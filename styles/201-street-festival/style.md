@@ -9,7 +9,7 @@
 | **Avoid** | corporate annual report |
 | **Difficulty** | medium · **Accessibility** | iyi |
 | **Family** | Culture & Publishing (192–201) · **Token** | `kit/tokens.css` → `[data-style="street-festival"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `split-reverse` · `inline` · `dense` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

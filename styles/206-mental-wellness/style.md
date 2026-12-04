@@ -9,7 +9,7 @@
 | **Avoid** | a competitive league, red warning language |
 | **Difficulty** | medium · **Accessibility** | high — above AA, form errors programmatic |
 | **Family** | Health & Science (202–211) · **Token** | `kit/tokens.css` → `[data-style="mental-wellness"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `centered` · `pill` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

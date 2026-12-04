@@ -9,7 +9,7 @@
 | **Avoid** | corporate finance panel |
 | **Difficulty** | medium · **Accessibility** | iyi |
 | **Family** | Culture & Publishing (192–201) · **Token** | `kit/tokens.css` → `[data-style="comic-bookstore"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `index` · `pill` · `dense` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

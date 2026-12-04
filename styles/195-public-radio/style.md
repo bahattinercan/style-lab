@@ -9,7 +9,7 @@
 | **Avoid** | hype music campaign |
 | **Difficulty** | medium · **Accessibility** | iyi |
 | **Family** | Culture & Publishing (192–201) · **Token** | `kit/tokens.css` → `[data-style="public-radio"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `type` · `split` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

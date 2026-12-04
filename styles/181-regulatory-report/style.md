@@ -9,7 +9,7 @@
 | **Avoid** | campaign page neon |
 | **Difficulty** | hard · **Accessibility** | iyi |
 | **Family** | Operations & Data (172–181) · **Token** | `kit/tokens.css` → `[data-style="regulatory-report"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `centered` · `pill` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

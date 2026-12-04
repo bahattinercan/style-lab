@@ -9,7 +9,7 @@
 | **Avoid** | a dark technical panel, finance tables |
 | **Difficulty** | easy · **Accessibility** | iyi |
 | **Family** | Learning & Gamification (212–221) · **Token** | `kit/tokens.css` → `[data-style="kids-classroom"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `split-reverse` · `utility` · `dense` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

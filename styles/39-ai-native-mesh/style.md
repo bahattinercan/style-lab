@@ -1,6 +1,6 @@
 # 39 · AI-native Mesh
 
-> **In one sentence:** Koyu nötr bir zeminin üstünde iki katmanlı mesh gradyanın atmosfer kurduğu, içeriğin ise cam yüzeyler ve sakin geometrik tipografiyle taşındığı "AI konsolu" arayüzü — parlama gösteri değil, sadece ışığın yönü.
+> **In one sentence:** Koyu zeminde iki katmanl? mesh atmosfer kurar; cam y?zeyler ve sakin geometrik tipografi, AI konsolunun i?eri?ini ta??r.
 
 | | |
 |---|---|

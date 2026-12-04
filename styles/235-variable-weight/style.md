@@ -9,7 +9,7 @@
 | **Avoid** | an official audit report |
 | **Difficulty** | hard · **Accessibility** | medium |
 | **Family** | Typography Experiments (232–241) · **Token** | `kit/tokens.css` → `[data-style="variable-weight"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `type` · `split` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

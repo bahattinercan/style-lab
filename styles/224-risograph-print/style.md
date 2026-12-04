@@ -9,7 +9,7 @@
 | **Avoid** | kurumsal banka |
 | **Difficulty** | medium · **Accessibility** | medium |
 | **Family** | Material & Craft (222–231) · **Token** | `kit/tokens.css` → `[data-style="risograph-print"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `index` · `split` · `dense` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

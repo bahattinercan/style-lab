@@ -9,7 +9,7 @@
 | **Avoid** | a consumer storefront |
 | **Difficulty** | hard · **Accessibility** | medium |
 | **Family** | Future & Speculative (242–251) · **Token** | `kit/tokens.css` → `[data-style="quantum-dashboard"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `product` · `rail` · `dense` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

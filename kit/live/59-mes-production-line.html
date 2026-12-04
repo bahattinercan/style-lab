@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-style="mes-production-line" data-layout="product" data-nav="rail">
+<html lang="en" data-style="mes-production-line" data-layout="split" data-nav="split">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -64,8 +64,6 @@ body { font-variant-numeric: tabular-nums; }
 .sig { border-left: 3px solid var(--accent); }
 .btn[aria-disabled="true"] { opacity: 1 !important; background: var(--surface-2) !important; color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important; }
 .btn[aria-disabled="true"]:hover { opacity: 1 !important; background: var(--surface-2) !important; color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important; }
-[data-theme="dark"] .btn.ghost { border-color: color-mix(in srgb, var(--ink) 62%, transparent); }
-[data-theme="dark"] .btn.soft { border-color: color-mix(in srgb, var(--ink) 62%, transparent); }
 .logo-strip { color: var(--ink-soft); }
 .logo-strip span { color: var(--ink-soft); }
 .foot-demo .col-h { color: var(--ink-soft); }
@@ -80,54 +78,44 @@ footer .label { color: var(--ink-soft); }
 </style>
 </head>
 <body class="scene-landing page  density-dense" style="--type-h1: 34px; --type-h1-mobile: 24px; --type-h2: 24px; --type-h3: 18px" data-fit="1" data-fit-locked="true">
-  <header class="nav nav-rail">
+  <header class="nav nav-split">
     <div class="brand"><span class="mark">N</span> Northwind</div>
-    <nav class="nav-links nav-links-vertical" aria-label="Main navigation">
+    <nav class="nav-links" aria-label="Main navigation">
       <a href="#">Product</a><a href="#">Solutions</a><a href="#">Fiyatlar</a><a href="#">Docs</a>
     </nav>
-    <div class="nav-actions nav-actions-vertical">
-      <a class="btn sm" href="#">start</a>
-      <a class="nav-cta" href="#">Login</a>
+    <div class="nav-actions">
+      <a class="nav-cta" href="#">Start →</a>
     </div>
   </header>
 
-  <main class="hero hero-product">
-    <div class="hero-product-head">
-      <div class="hero-copy">
-        <span class="eyebrow">Strategy · 2026</span>
-        <h1>Decide on evidence, not guesswork</h1>
+  <main class="hero hero-split">
+    <div class="hero-copy">
+      <span class="eyebrow">Strategy · 2026</span>
+      <h1>Decide on evidence, not guesswork</h1>
+      <p class="lede">A measurable plan in six weeks: steps, not slides.</p>
+      <div class="cta-row">
+        <a class="btn" href="#">Book a meeting</a>
+        <a class="btn ghost" href="#">Case files →</a>
       </div>
-      <div class="hero-product-side">
-        <p class="lede">A measurable plan in six weeks: steps, not slides.</p>
-        <div class="cta-row">
-          <a class="btn" href="#">Book a meeting</a>
-          <a class="btn ghost" href="#">Case files →</a>
-        </div>
-      </div>
+      <ul class="proof">
+        <li>6 week plan</li>
+        <li>Fixed team</li>
+        <li>Measured output</li>
+      </ul>
     </div>
 
-    <figure class="hero-visual hero-visual-giant motif-dots">
-      <div class="visual-card visual-card-wide">
-        <div class="visual-card-row">
-          <div class="bar accent"></div>
-          <div class="bar w70"></div>
-          <div class="bar w45"></div>
-        </div>
-        <div class="visual-rows visual-rows-4">
+    <figure class="hero-visual motif-dots">
+      <div class="visual-card">
+        <div class="bar accent"></div>
+        <div class="bar w70"></div>
+        <div class="bar w45"></div>
+        <div class="visual-rows">
           <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%82</span></div>
           <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%47</span></div>
           <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%63</span></div>
-          <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%28</span></div>
         </div>
       </div>
     </figure>
-
-    <ul class="proof proof-inline">
-      <li>6 week plan</li>
-      <li>Fixed team</li>
-      <li>Measured output</li>
-      <li>6 week plan</li>
-    </ul>
   </main>
 
 

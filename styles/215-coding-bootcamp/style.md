@@ -9,7 +9,7 @@
 | **Avoid** | a luxury showcase |
 | **Difficulty** | easy · **Accessibility** | iyi |
 | **Family** | Learning & Gamification (212–221) · **Token** | `kit/tokens.css` → `[data-style="coding-bootcamp"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `split` · `split` · `balanced` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

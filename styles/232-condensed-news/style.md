@@ -9,7 +9,7 @@
 | **Avoid** | a slow luxury showcase |
 | **Difficulty** | hard · **Accessibility** | medium |
 | **Family** | Typography Experiments (232–241) · **Token** | `kit/tokens.css` → `[data-style="condensed-news"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `centered` · `pill` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence

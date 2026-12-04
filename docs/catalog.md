@@ -91,7 +91,7 @@ The family bands 1–251 are contiguous.
 
 | # | Style | Tags | One sentence |
 |---|---|---|---|
-| 39 | [AI-native Mesh](../styles/39-ai-native-mesh/style.md) | mesh gradyan · cam yüzey · nötr geometrik tipografi | Koyu nötr bir zeminin üstünde iki katmanlı mesh gradyanın atmosfer kurduğu, içeriğin ise cam yüzeyler ve sakin geometrik tipografiyle taşındığı "AI konsolu" arayüzü — parlama gösteri değil, sadece ışığın yönü. |
+| 39 | [AI-native Mesh](../styles/39-ai-native-mesh/style.md) | mesh gradyan · cam yüzey · nötr geometrik tipografi | Koyu zeminde iki katmanl? mesh atmosfer kurar; cam y?zeyler ve sakin geometrik tipografi, AI konsolunun i?eri?ini ta??r. |
 | 40 | [Scandinavian Dark](../styles/40-scandinavian-dark/style.md) | kuzey ışığı · mat koyu yüzey · hairline + boşluk | Kuzey ışığının mat hâli: düşük doygunluklu koyu yüzeyler, 1px hairline ile ayrılmış geniş boşluk ve süs yerine ışığın kendisiyle kurulan sakin bir arayüz. |
 
 ## Timeless (41–44) · 4 styles
@@ -99,8 +99,8 @@ The family bands 1–251 are contiguous.
 | # | Style | Tags | One sentence |
 |---|---|---|---|
 | 41 | [Grand Tourer](../styles/41-grand-tourer/style.md) | krem deri + krom · yarış yeşili · kadran + sayaç | Krem deri, krom hairline ve kadran: 1960'ların klasik GT kokpiti gibi davranan, lüksü süsle değil malzemeyle anlatan bir arayüz. |
-| 42 | [Grand Tourer Oxblood](../styles/42-grand-tourer-oxblood/style.md) | bordo deri · kulüp lüksü · krom + kadran | Grand Tourer sisteminin bordo deri kardeşi: aynı krem kokpit, aynı krom ve kadran, ama vurgu İngiliz kulüp derisinin bordo tonunda — üstüne gravür başlık, künye şeridi ve mat çerçeve eklenmiş "prime" katmanı. |
-| 43 | [Grand Tourer Midnight](../styles/43-grand-tourer-midnight/style.md) | gece mavisi · mavi-siyah nötr · krom + kadran | Grand Tourer'ın gece varyantı: krem kokpit aynı kalır, nötrler maviye kayar ve vurgu gece mavisine döner — gündüz krem, gece koyu lacivert; iki zaman diliminde de aynı krom disiplini. |
+| 42 | [Grand Tourer Oxblood](../styles/42-grand-tourer-oxblood/style.md) | bordo deri · kulüp lüksü · krom + kadran | Grand Tourer'?n bordo deri karde?i, krem kokpit ve krom kadran? bordo vurgu, grav?r ba?l?k ve mat ?er?eveyle tamamlar. |
+| 43 | [Grand Tourer Midnight](../styles/43-grand-tourer-midnight/style.md) | gece mavisi · mavi-siyah nötr · krom + kadran | Grand Tourer'?n gece varyant?nda krem kokpit ve krom korunur; n?trler maviye, vurgu gece mavisine d?ner. |
 | 44 | [Utility](../styles/44-utility/style.md) | hairline disiplin · isimli metin stili · tek accent + düz zemin | Süsün sıfıra çekildiği, hiyerarşiyi yalnız punto, boşluk ve tek vurgu renginin taşıdığı ölçülü ürün arayüzü. |
 
 ## Technical (45–45) · 1 styles

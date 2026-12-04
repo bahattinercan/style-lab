@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-style="sports-energy" data-layout="split" data-nav="split">
+<html lang="en" data-style="sports-energy" data-layout="split-reverse" data-nav="inline">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -85,17 +85,31 @@ body.scene-landing .sig { z-index: -1; }
 </style>
 </head>
 <body class="scene-landing page upper density-dense" style="--type-h1: 36px; --type-h1-mobile: 36px; --type-h2: 32px; --type-h3: 20px" data-fit="0" data-fit-locked="true">
-  <header class="nav nav-split">
+  <header class="nav nav-inline">
     <div class="brand"><span class="mark">N</span> Northwind</div>
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#">Product</a><a href="#">Solutions</a><a href="#">Fiyatlar</a><a href="#">Docs</a>
     </nav>
     <div class="nav-actions">
-      <a class="nav-cta" href="#">Start →</a>
+      <a class="btn ghost sm" href="#">Login</a>
+      <a class="btn sm" href="#">start</a>
     </div>
   </header>
 
-  <main class="hero hero-split">
+  <main class="hero hero-split hero-reverse">
+    <figure class="hero-visual motif-bars">
+      <div class="visual-card">
+        <div class="bar accent"></div>
+        <div class="bar w70"></div>
+        <div class="bar w45"></div>
+        <div class="visual-rows">
+          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%82</span></div>
+          <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%47</span></div>
+          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%63</span></div>
+        </div>
+      </div>
+    </figure>
+
     <div class="hero-copy">
       <span class="eyebrow">Version 2.4</span>
       <h1>A quiet workspace for product teams</h1>
@@ -110,19 +124,6 @@ body.scene-landing .sig { z-index: -1; }
         <li>SSO included</li>
       </ul>
     </div>
-
-    <figure class="hero-visual motif-bars">
-      <div class="visual-card">
-        <div class="bar accent"></div>
-        <div class="bar w70"></div>
-        <div class="bar w45"></div>
-        <div class="visual-rows">
-          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%82</span></div>
-          <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%47</span></div>
-          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%63</span></div>
-        </div>
-      </div>
-    </figure>
   </main>
 
 

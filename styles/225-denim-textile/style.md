@@ -9,7 +9,7 @@
 | **Avoid** | luxury jewellery |
 | **Difficulty** | medium · **Accessibility** | medium |
 | **Family** | Material & Craft (222–231) · **Token** | `kit/tokens.css` → `[data-style="denim-textile"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `fullbleed` · `pill` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence
@@ -191,6 +191,8 @@ Identical content is rendered with the same text in every style; only the design
 | Direction | Style | Why |
 | --- | --- | --- |
 | garnish | `raw-steel` | Same level of seriousness; accent sharing is not allowed |
+| garnish | `cork-oak` | Same level of seriousness; accent sharing is not allowed |
+| garnish | `recycled-paper` | Same level of seriousness; accent sharing is not allowed |
 | Mixing | `boutique-hotel` | Two different ornamental languages compete on the same screen |
 | Mixing | `ethereal` | Two different ornamental languages compete on the same screen |
 

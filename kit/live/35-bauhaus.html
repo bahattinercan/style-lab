@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-style="bauhaus" data-layout="split" data-nav="inline">
+<html lang="en" data-style="bauhaus" data-layout="sticky" data-nav="inline">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -36,8 +36,8 @@ body.scene-landing .sig::after { content: ''; position: absolute; left: 47vw; to
     </div>
   </header>
 
-  <main class="hero hero-split">
-    <div class="hero-copy">
+  <main class="hero hero-sticky">
+    <div class="hero-copy hero-copy-sticky">
       <span class="eyebrow">Version 2.4</span>
       <h1>A quiet workspace for product teams</h1>
       <p class="lede">Plan, write and ship in one place, without the noise.</p>
@@ -52,18 +52,36 @@ body.scene-landing .sig::after { content: ''; position: absolute; left: 47vw; to
       </ul>
     </div>
 
-    <figure class="hero-visual motif-bars">
-      <div class="visual-card">
-        <div class="bar accent"></div>
-        <div class="bar w70"></div>
-        <div class="bar w45"></div>
-        <div class="visual-rows">
-          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%82</span></div>
-          <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%47</span></div>
-          <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%63</span></div>
+    <div class="scroll-col">
+      <figure class="scroll-panel motif-bars">
+        <figcaption>01 · Sprint plan</figcaption>
+        <div class="visual-card">
+          <div class="bar accent"></div>
+          <div class="bar w70"></div>
+          <div class="visual-rows">
+            <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%82</span></div>
+            <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%47</span></div>
+          </div>
         </div>
-      </div>
-    </figure>
+      </figure>
+      <figure class="scroll-panel">
+        <figcaption>02 · Design review</figcaption>
+        <div class="visual-card">
+          <div class="bar w70"></div>
+          <div class="bar w45"></div>
+          <div class="bar"></div>
+        </div>
+      </figure>
+      <figure class="scroll-panel">
+        <figcaption>03 · Release notes</figcaption>
+        <div class="visual-card">
+          <div class="bar accent"></div>
+          <div class="visual-rows">
+            <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%63</span></div>
+          </div>
+        </div>
+      </figure>
+    </div>
   </main>
 
 

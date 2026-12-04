@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-style="punk-fanzine" data-layout="index" data-nav="pill">
+<html lang="en" data-style="punk-fanzine" data-layout="sticky" data-nav="pill">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -92,7 +92,7 @@ main { position: relative; z-index: 1; }
 
 </style>
 </head>
-<body class="scene-landing page upper density-dense" style="--type-h1: 30px; --type-h1-mobile: 30px; --type-h2: 28px; --type-h3: 19px" data-fit="0" data-fit-locked="true">
+<body class="scene-landing page upper density-balanced" style="--type-h1: 30px; --type-h1-mobile: 30px; --type-h2: 28px; --type-h3: 19px" data-fit="0" data-fit-locked="true">
   <header class="nav nav-pill">
     <div class="brand"><span class="mark">N</span> Northwind</div>
     <nav class="nav-links" aria-label="Main navigation">
@@ -104,8 +104,8 @@ main { position: relative; z-index: 1; }
     </div>
   </header>
 
-  <main class="hero hero-index">
-    <div class="hero-copy">
+  <main class="hero hero-sticky">
+    <div class="hero-copy hero-copy-sticky">
       <span class="eyebrow">Issue 14 · Winter</span>
       <h1>Long reads, short sentences</h1>
       <p class="lede">Three files on the city, work and silence.</p>
@@ -113,13 +113,42 @@ main { position: relative; z-index: 1; }
         <a class="btn" href="#">Read the issue</a>
         <a class="btn ghost" href="#">Archive →</a>
       </div>
+      <ul class="proof">
+        <li>4 issues a year</li>
+        <li>Print + digital</li>
+        <li>Ad-free</li>
+      </ul>
     </div>
 
-    <div class="index-grid">
-      <a class="index-tile motif-paper" href="#"><span class="index-num">01</span><span class="index-cap">File: City</span></a>
-      <a class="index-tile" href="#"><span class="index-num">02</span><span class="index-cap">Interview</span></a>
-      <a class="index-tile" href="#"><span class="index-num">03</span><span class="index-cap">Photo</span></a>
-      <a class="index-tile" href="#"><span class="index-num">04</span><span class="index-cap">Book notes</span></a>
+    <div class="scroll-col">
+      <figure class="scroll-panel motif-paper">
+        <figcaption>01 · File: City</figcaption>
+        <div class="visual-card">
+          <div class="bar accent"></div>
+          <div class="bar w70"></div>
+          <div class="visual-rows">
+            <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%82</span></div>
+            <div class="visual-row"><span class="sq"></span><span class="line short"></span><span class="num">%47</span></div>
+          </div>
+        </div>
+      </figure>
+      <figure class="scroll-panel">
+        <figcaption>02 · Interview</figcaption>
+        <div class="visual-card">
+          <div class="bar w70"></div>
+          <div class="bar w45"></div>
+          <div class="bar"></div>
+        </div>
+      </figure>
+      <figure class="scroll-panel">
+        <figcaption>03 · Photo</figcaption>
+        <div class="visual-card">
+          <div class="bar accent"></div>
+          <div class="visual-rows">
+            <div class="visual-row"><span class="sq"></span><span class="line"></span><span class="num">%63</span></div>
+          </div>
+        </div>
+      </figure>
     </div>
   </main>
 

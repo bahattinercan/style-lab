@@ -1234,9 +1234,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -1350,9 +1348,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -1450,9 +1446,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -1558,9 +1552,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -1675,9 +1667,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -1810,9 +1800,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -1921,9 +1909,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -2041,9 +2027,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -2160,9 +2144,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -2307,9 +2289,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -2396,9 +2376,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -2506,9 +2484,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -2605,9 +2581,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -2706,9 +2680,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -2816,9 +2788,7 @@ export const STYLES = {
           color: var(--ink-soft) !important; border-color: var(--line) !important; box-shadow: none !important;
         }
         /* ghost/soft kenarlığı koyu modda görünür kalır (>=3:1 non-text) */
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 62%, transparent);
-        }
+
         /* footer / logo şeridi etiketleri: ink-faint -> ink-soft */
         .logo-strip, .logo-strip span, .foot-demo .col-h, footer .label { color: var(--ink-soft); }
         /* motif katmanı içeriğin arkasında kalsın (kit z-index:-1 üstüne güvence) */
@@ -7213,7 +7183,7 @@ export const STYLES = {
         border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
       }
       .foot-demo::before { color: var(--ink-soft); }
-      .hero::after:hover, .foot-demo::before:hover { animation-play-state: paused; }
+      .hero::after:hover, .foot-demo::before:hover {   }
 
       /* kart: 2px accent üst çizgi, hover'da 24px'e uzar */
       .panel, .card, .kpi, .visual-card, .comp-card-demo, .state-card, .m-tile {
@@ -11807,9 +11777,7 @@ export const STYLES = {
         /* D3a: ghost kenarlığı --line (%13-20) koyu modda görünmüyordu;
            ink %48 karışımı iki modda da >=3:1 (WCAG 1.4.11). */
         .btn.ghost, .btn.soft { border-color: color-mix(in srgb, var(--ink) 48%, transparent); }
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 48%, transparent);
-        }
+
       `,
     scenes: {
       landing: `
@@ -12039,9 +12007,7 @@ export const STYLES = {
         /* D3a: ghost kenarlığı --line (%13-20) koyu modda görünmüyordu;
            ink %48 karışımı iki modda da >=3:1 (WCAG 1.4.11). */
         .btn.ghost, .btn.soft { border-color: color-mix(in srgb, var(--ink) 48%, transparent); }
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 48%, transparent);
-        }
+
       `,
     scenes: {
       landing: `
@@ -12178,9 +12144,7 @@ export const STYLES = {
         /* D3a: ghost kenarlığı --line (%13-20) koyu modda görünmüyordu;
            ink %36 karışımı iki modda da >=3:1 (WCAG 1.4.11). */
         .btn.ghost, .btn.soft { border-color: color-mix(in srgb, var(--ink) 36%, transparent); }
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 36%, transparent);
-        }
+
       `,
     scenes: {
       landing: `
@@ -12307,9 +12271,7 @@ export const STYLES = {
         /* D3a: ghost kenarlığı --line (%13-20) koyu modda görünmüyordu;
            ink %48 karışımı iki modda da >=3:1 (WCAG 1.4.11). */
         .btn.ghost, .btn.soft { border-color: color-mix(in srgb, var(--ink) 48%, transparent); }
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 48%, transparent);
-        }
+
 
         /* D3b: nav aktif göstergesi metnin altına iner (inset gölge için alt padding) */
         .nav-links a { padding-bottom: 4px; }
@@ -12454,9 +12416,7 @@ export const STYLES = {
         /* D3a: ghost kenarlığı --line (%13-20) koyu modda görünmüyordu;
            ink %40 karışımı iki modda da >=3:1 (WCAG 1.4.11). */
         .btn.ghost, .btn.soft { border-color: color-mix(in srgb, var(--ink) 40%, transparent); }
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 40%, transparent);
-        }
+
 
         /* D5: etiketler --ink-faint (3.2–4.4:1) yerine --ink-soft (>=4.5:1) */
         .eyebrow, .label, .mono { color: var(--ink-soft); }
@@ -12877,9 +12837,7 @@ export const STYLES = {
         /* D3a: ghost kenarlığı --line (%13-20) koyu modda görünmüyordu;
            ink %40 karışımı iki modda da >=3:1 (WCAG 1.4.11). */
         .btn.ghost, .btn.soft { border-color: color-mix(in srgb, var(--ink) 40%, transparent); }
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 40%, transparent);
-        }
+
 
         /* D5: etiketler --ink-faint (3.2–4.4:1) yerine --ink-soft (>=4.5:1) */
         .eyebrow, .label, .mono { color: var(--ink-soft); }
@@ -13040,9 +12998,7 @@ export const STYLES = {
         /* D3a: ghost kenarlığı --line (%13-20) koyu modda görünmüyordu;
            ink %48 karışımı iki modda da >=3:1 (WCAG 1.4.11). */
         .btn.ghost, .btn.soft { border-color: color-mix(in srgb, var(--ink) 48%, transparent); }
-        [data-theme="dark"] .btn.ghost, [data-theme="dark"] .btn.soft {
-          border-color: color-mix(in srgb, var(--ink) 48%, transparent);
-        }
+
 
         /* D5: etiketler --ink-faint (3.2–4.4:1) yerine --ink-soft (>=4.5:1) */
         .eyebrow, .label, .mono { color: var(--ink-soft); }

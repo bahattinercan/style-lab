@@ -9,7 +9,7 @@
 | **Avoid** | luxury showcase, fine editorial layout |
 | **Difficulty** | medium · **Accessibility** | medium |
 | **Family** | Games & Interaction (152–171) · **Token** | `kit/tokens.css` → `[data-style="game-survival-craft"]` |
-| **Composition** | `split` · `inline` · `balanced` (see `kit/render/layouts.json`) |
+| **Composition** | `fullbleed` · `inline` · `sparse` (see `kit/render/layouts.json`) |
 | **Images** | `shots/01-page.png` (single page · 1280×2400) |
 
 ## Essence
