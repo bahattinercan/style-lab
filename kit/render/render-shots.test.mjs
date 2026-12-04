@@ -125,3 +125,32 @@ test('visual content assertion rejects blank, uniform, and mostly empty captures
   }
   assert.throws(() => context.assertVisualContent(mostlyEmpty, 'mostly empty'), /blank or near-blank/);
 });
+
+test('measurement detects unlisted bottom clipping and overflow-hidden ancestor clipping', async () => {
+  const match = source.match(/^const MEASURE_EXPR = `([\s\S]*?)`;$/m);
+  assert.ok(match, 'Measurement expression must remain available for fixture coverage');
+  const fit = source.match(/^const FIT_BODY = `([\s\S]*?)`;$/m);
+  assert.ok(fit, 'Fit stage must remain available for measurement');
+  const clippedElement = (top, bottom, parent = null) => ({
+    childElementCount: 0, textContent: '', parentElement: parent,
+    getBoundingClientRect: () => ({ top, bottom, left: 0, right: 10, width: 10, height: bottom - top }),
+  });
+  const hiddenAncestor = clippedElement(20, 40);
+  hiddenAncestor.parentElement = null;
+  const overflowChild = clippedElement(35, 60, hiddenAncestor);
+  const viewportChild = clippedElement(90, 120);
+  const elements = [overflowChild, viewportChild];
+  const doc = {
+    documentElement: { clientHeight: 100, scrollHeight: 100, clientWidth: 100, scrollWidth: 100 },
+    body: { dataset: { fit: '0', fitLocked: 'true' } },
+    querySelectorAll: (selector) => selector === 'body *' ? elements : [],
+    querySelector: () => null,
+  };
+  const expression = match[1].replace('${FIT_BODY}', fit[1]);
+  const result = await vm.runInNewContext(expression, {
+    document: doc,
+    getComputedStyle: (el) => el === hiddenAncestor ? { overflowY: 'hidden', fontSize: '12px', paddingLeft: '0px', position: 'static' } : { overflowY: 'visible', fontSize: '12px', paddingLeft: '0px', position: 'static' },
+    setTimeout,
+  });
+  assert.equal(result.clipped, 2);
+});

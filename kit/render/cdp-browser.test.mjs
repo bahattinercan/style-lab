@@ -26,3 +26,9 @@ for (const platform of ['linux', 'win32', 'darwin']) {
     assert.equal(args.includes('--disable-dev-shm-usage'), platform === 'linux');
   });
 }
+
+test('font readiness evaluation errors and timeout fail page preparation explicitly', () => {
+  assert.match(source, /font readiness evaluation failed:/);
+  assert.match(source, /font readiness timed out after 1800ms/);
+  assert.doesNotMatch(source, /document\.fonts\.status['"].*?\.catch\(\(\) => null\)/s);
+});

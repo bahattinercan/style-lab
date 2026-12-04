@@ -349,8 +349,18 @@ const MEASURE_EXPR = `(async () => {
   const vh = de.clientHeight;
   const pageOverflow = de.scrollHeight - vh;
   const contentHeight = de.scrollHeight;
-  const clipped = [...document.querySelectorAll('.panel, .comp-head, .plans, .intg-grid, .search-results, .feed-main, table.tbl')]
-    .filter((el) => { const r = el.getBoundingClientRect(); return r.bottom > vh + 2 && r.height > 40; }).length;
+  const clipped = [...document.querySelectorAll('body *')].filter((el) => {
+    const r = el.getBoundingClientRect();
+    if (r.width <= 0 || r.height <= 0) return false;
+    let boundary = vh;
+    for (let ancestor = el.parentElement; ancestor && ancestor !== document.body; ancestor = ancestor.parentElement) {
+      const overflowY = getComputedStyle(ancestor).overflowY;
+      if (overflowY === 'hidden' || overflowY === 'clip') {
+        boundary = Math.min(boundary, ancestor.getBoundingClientRect().bottom);
+      }
+    }
+    return r.bottom > boundary + 2 && r.top < boundary && r.height > 2;
+  }).length;
   let tiny = 0;
   let tinyVisual = 0;
   let texts = 0;

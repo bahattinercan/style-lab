@@ -217,11 +217,14 @@ export async function launch({ profileDir, browserPath, timeoutMs = 30_000, tabs
     const loaded = tab.once('Page.loadEventFired');
     await tab.send('Page.navigate', { url: fileUrl(target) + (query ? `?${query}` : '') });
     await Promise.race([loaded, sleep(15_000)]);
+    let fontsReady = false;
     for (let i = 0; i < 60; i += 1) {
-      const r = await tab.send('Runtime.evaluate', { expression: 'document.fonts ? document.fonts.status : "loaded"', returnByValue: true }).catch(() => null);
-      if (r?.result?.value === 'loaded') break;
+      const r = await tab.send('Runtime.evaluate', { expression: 'document.fonts ? document.fonts.status : "loaded"', returnByValue: true });
+      if (r?.exceptionDetails) throw new Error(`font readiness evaluation failed: ${r.exceptionDetails.text ?? 'unknown evaluation error'}`);
+      if (r?.result?.value === 'loaded') { fontsReady = true; break; }
       await sleep(30);
     }
+    if (!fontsReady) throw new Error('font readiness timed out after 1800ms; document.fonts.status remained loading');
     if (freeze) {
       await tab.send('Runtime.evaluate', { expression: `(() => { for (const a of document.getAnimations()) { try { a.currentTime = ${freezeAtMs}; a.pause(); } catch {} } return document.getAnimations().length; })()` }).catch(() => {});
       await sleep(30);
