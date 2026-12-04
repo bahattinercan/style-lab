@@ -20,6 +20,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parsePairs, readBlock } from './lib/css-block.mjs';
+import { launch } from './render/cdp-browser.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const STYLES_DIR = path.join(ROOT, 'styles');
@@ -133,81 +134,7 @@ async function browserCheck() {
     if (!selected.includes(p)) selected.push(p);
   }
 
-  const CANDIDATES = [
-    process.env.BROWSER,
-    'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
-    'C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe',
-    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
-    'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
-    '/usr/bin/chromium',
-    '/usr/bin/google-chrome',
-    '/usr/bin/microsoft-edge',
-  ].filter(Boolean);
-  const browser = CANDIDATES.find((p) => fs.existsSync(p));
-  if (!browser) {
-    errors.push('browser not found; DOM inspection could not start (set BROWSER=/path/to/browser)');
-    return;
-  }
-
-  const { spawn } = await import('node:child_process');
-  const port = 9800 + Math.floor(Math.random() * 150);
-  const profile = path.join(process.env.TEMP ?? '/tmp', `cdp-compose-${Date.now()}`);
-  const proc = spawn(browser, [
-    '--headless=new',
-    `--remote-debugging-port=${port}`,
-    `--user-data-dir=${profile}`,
-    '--no-first-run',
-    '--disable-gpu',
-    'about:blank',
-  ], { stdio: 'ignore' });
-
-  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  let target = null;
-  let lastCdpError;
-  for (let i = 0; i < 60 && !target; i++) {
-    try {
-      const list = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
-      target = list.find((t) => t.type === 'page' && t.webSocketDebuggerUrl);
-    } catch (error) {
-      lastCdpError = error;
-    }
-    if (!target) await sleep(250);
-  }
-  if (!target) {
-    proc.kill();
-    errors.push(`CDP target did not open; DOM inspection could not start${lastCdpError ? `: ${lastCdpError.message}` : ''}`);
-    return;
-  }
-
-  const ws = new WebSocket(target.webSocketDebuggerUrl);
-  await new Promise((res, rej) => {
-    ws.onopen = res;
-    ws.onerror = rej;
-  });
-  let id = 0;
-  const pending = new Map();
-  ws.onmessage = (ev) => {
-    const msg = JSON.parse(ev.data);
-    if (msg.id && pending.has(msg.id)) {
-      const { resolve, reject } = pending.get(msg.id);
-      pending.delete(msg.id);
-      msg.error ? reject(new Error(JSON.stringify(msg.error))) : resolve(msg.result);
-    }
-  };
-  const send = (method, params = {}) =>
-    new Promise((resolve, reject) => {
-      const mid = ++id;
-      pending.set(mid, { resolve, reject });
-      ws.send(JSON.stringify({ id: mid, method, params }));
-    });
-  const evaluate = async (expression) => {
-    const r = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true });
-    if (r.exceptionDetails) throw new Error(r.exceptionDetails.text);
-    return r.result.value;
-  };
-
-  await send('Runtime.enable');
-  await send('Page.enable');
+  const browser = await launch({ tabs: 1 });
 
   const probe = (styleA, styleB, theme) => `(() => {
     const html = document.documentElement;
@@ -228,8 +155,7 @@ async function browserCheck() {
   const file = path.join(process.env.TEMP ?? '/tmp', `stylelab-compose-${Date.now()}.html`);
   fs.writeFileSync(file, page);
 
-  await send('Page.navigate', { url: `file:///${file.replace(/\\/g, '/')}` });
-  await sleep(600);
+  console.log(`  browser launched: ${browser.browser}`);
 
   const tokens = new Map(styleDirs().map((d) => {
     const t = readStyle(d);
@@ -241,7 +167,7 @@ async function browserCheck() {
     const tb = tokens.get(b);
     for (const theme of ['light', 'dark']) {
       if (theme === 'dark' && (!ta.palette.dark || !tb.palette.dark)) continue;
-      const res = await evaluate(probe(a, b, theme));
+      const res = await browser.evaluate(file, { expression: probe(a, b, theme), width: 1280, height: 900 });
       const palA = theme === 'dark' ? ta.palette.dark : ta.palette;
       const palB = theme === 'dark' ? tb.palette.dark : tb.palette;
       const expectOut = { bg: palA.bg, accent: palA.accent, radius: String(ta.shape?.radius ?? '') };
@@ -258,8 +184,7 @@ async function browserCheck() {
   }
 
   console.log(`  ✓ DOM isolation: ${selected.length} compatible pairs (${selected.map((p) => `${p.a}+${p.b}`).join(', ')})`);
-  ws.close();
-  proc.kill();
+  await browser.close();
   try {
     fs.unlinkSync(file);
   } catch {}
