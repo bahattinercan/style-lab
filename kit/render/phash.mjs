@@ -24,7 +24,7 @@ import { decodePng } from './png.mjs';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '../..');
 const STYLES_DIR = path.join(ROOT, 'styles');
-const BASELINE = path.join(HERE, 'visual-baseline.json');
+const BASELINE = process.env.PHASH_BASELINE ?? path.join(HERE, 'visual-baseline.json');
 /** --cache: also scan generated scenes under kit/.shots-cache/ (default: kernel in repo only).*/
 const WITH_CACHE = process.argv.includes('--cache') || process.env.PHASH_CACHE === '1';
 const CACHE_DIR = path.join(ROOT, 'kit', '.shots-cache');
@@ -137,6 +137,26 @@ export function signature(img) {
   return { hash: hex(bits), mean: hex(mean) };
 }
 
+export function assertVisualContent(img, label = 'image') {
+  const { width, height, channels, pixels } = img;
+  const step = Math.max(1, Math.floor(Math.sqrt((width * height) / 50_000)));
+  const luminance = [];
+  for (let y = 0; y < height; y += step) {
+    for (let x = 0; x < width; x += step) {
+      const i = (y * width + x) * channels;
+      luminance.push(0.2126 * pixels[i] + 0.7152 * pixels[i + 1] + 0.0722 * pixels[i + 2]);
+    }
+  }
+  const sorted = [...luminance].sort((a, b) => a - b);
+  const median = sorted[Math.floor(sorted.length / 2)];
+  const mean = luminance.reduce((sum, value) => sum + value, 0) / luminance.length;
+  const variance = luminance.reduce((sum, value) => sum + (value - mean) ** 2, 0) / luminance.length;
+  const varied = luminance.filter((value) => Math.abs(value - median) >= 12).length / luminance.length;
+  if (Math.sqrt(variance) < 5 || varied < 0.015) {
+    throw new Error(`${label}: blank or near-blank image (luminance spread ${Math.sqrt(variance).toFixed(1)}, varied ${(varied * 100).toFixed(1)}%)`);
+  }
+}
+
 function distance(a, b) {
   const [ha, ma] = a.split(':');
   const [hb, mb] = b.split(':');
@@ -190,6 +210,7 @@ function computeAll({ verbose = false } = {}) {
     out[slug] = {};
     for (const { file, path: shotPath } of files) {
       const img = decodePng(fs.readFileSync(shotPath));
+      assertVisualContent(img, `${slug}/shots/${file}`);
       const sig = signature(img);
       out[slug][file] = `${sig.hash}:${sig.mean}`;
       done++;
@@ -279,8 +300,8 @@ if (WRITE) {
 }
 
 if (!fs.existsSync(BASELINE)) {
-  console.log('↷ visual signature regression (no baseline, omitted) — to install: node kit/render/phash.mjs --write');
-  process.exit(0);
+  console.error(`visual signature baseline missing: ${path.relative(ROOT, BASELINE)} — run node kit/render/phash.mjs --write to install`);
+  process.exit(1);
 }
 
 const baseline = JSON.parse(fs.readFileSync(BASELINE, 'utf8'));

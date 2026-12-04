@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -80,4 +81,47 @@ test('imagery.art, imagery.photo takes priority over __PHOTO__ if present', () =
   assert.match(html, /\.\.\/images\/gen\/demo\.svg/);
   assert.doesNotMatch(html, /\.\.\/images\/photo\.jpg/);
   fs.rmSync(fixture, { recursive: true, force: true });
+});
+
+test('failed capture removes a stale screenshot before returning the browser error', async () => {
+  const declaration = source.match(/^async function captureFresh\(png, capture\) \{[\s\S]*?^\}/m);
+  assert.ok(declaration, 'Capture must clear prior output before invoking the browser');
+  const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'render-stale-'));
+  const png = path.join(fixture, 'old.png');
+  fs.writeFileSync(png, 'stale screenshot');
+  const context = vm.createContext({ fs });
+  vm.runInContext(declaration[0], context);
+  await assert.rejects(context.captureFresh(png, async () => { throw new Error('browser failed'); }), /browser failed/);
+  assert.equal(fs.existsSync(png), false);
+  fs.rmSync(fixture, { recursive: true, force: true });
+});
+
+test('check mode fails when its baseline fixture is missing', () => {
+  const fixtureDir = 'C:/Orca/style-lab-audit/scratch/L2';
+  fs.mkdirSync(fixtureDir, { recursive: true });
+  const baseline = path.join(fixtureDir, 'missing-visual-baseline.json');
+  fs.rmSync(baseline, { force: true });
+  const result = spawnSync(process.execPath, ['kit/render/phash.mjs', '--check'], {
+    cwd: path.resolve('.'), env: { ...process.env, PHASH_BASELINE: baseline }, encoding: 'utf8',
+  });
+  assert.equal(result.status, 1, result.stdout + result.stderr);
+  assert.match(result.stderr, /visual signature baseline missing/);
+});
+
+test('visual content assertion rejects blank, uniform, and mostly empty captures', () => {
+  const phashSource = fs.readFileSync(new URL('./phash.mjs', import.meta.url), 'utf8');
+  const declaration = phashSource.match(/^export function assertVisualContent\([\s\S]*?^\}/m);
+  assert.ok(declaration, 'Signature comparison must have a separate content assertion');
+  const context = vm.createContext({});
+  vm.runInContext(declaration[0].replace(/^export /, ''), context);
+  const image = (value = 240) => ({ width: 100, height: 100, channels: 3, pixels: Buffer.alloc(30_000, value) });
+  assert.throws(() => context.assertVisualContent(image(), 'blank'), /blank or near-blank/);
+  const uniform = image(80);
+  assert.throws(() => context.assertVisualContent(uniform, 'uniform'), /blank or near-blank/);
+  const mostlyEmpty = image();
+  for (let y = 0; y < 5; y++) for (let x = 0; x < 5; x++) {
+    const i = (y * mostlyEmpty.width + x) * mostlyEmpty.channels;
+    mostlyEmpty.pixels.fill(0, i, i + 3);
+  }
+  assert.throws(() => context.assertVisualContent(mostlyEmpty, 'mostly empty'), /blank or near-blank/);
 });

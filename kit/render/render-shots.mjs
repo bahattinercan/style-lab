@@ -308,7 +308,7 @@ async function shootSpawn(browser, htmlPath, png, scene, slug) {
     'file:///' + encodeURI(htmlPath.replace(/\\/g, '/')),
   ];
   await run(browser, args, { timeout: 90_000, windowsHide: true }).catch((err) => {
-    if (!fs.existsSync(png)) throw new Error(`${path.basename(png)}: ${err.message.split('\n')[0]}`);
+    throw new Error(`${path.basename(png)}: ${err.message.split('\n')[0]}`);
   });
   if (!fs.existsSync(png)) throw new Error(`could not produce ${path.basename(png)}`);
   cropPngTop(png, scene.height);
@@ -533,6 +533,11 @@ async function shoot(cdp, htmlPath, png, scene, slug) {
       await new Promise((r) => setTimeout(r, 200 * (i + 1)));
     }
   }
+}
+
+async function captureFresh(png, capture) {
+  fs.rmSync(png, { force: true });
+  await capture();
 }
 
 async function pool(items, limit, worker) {
@@ -845,7 +850,7 @@ async function runAll(getCdp, browser) {
   const started = Date.now();
   let done = 0;
   await pool(jobs, cols, async (job) => {
-    await shoot(cdp, job.htmlPath, job.png, job.scene, job.slug);
+    await captureFresh(job.png, () => shoot(cdp, job.htmlPath, job.png, job.scene, job.slug));
     done++;
     process.stdout.write(
       `\r${String(done).padStart(3)}/${jobs.length}  ${job.num} ${job.slug} · ${job.scene.label}      `,
