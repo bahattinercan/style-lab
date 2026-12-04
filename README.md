@@ -2,7 +2,7 @@
 
 > **Languages:** [English](README.md) · [Turkish](README.tr.md)
 > **Repository:** https://github.com/bahattinercan/style-lab
-> **Gates:** `bash kit/gates.sh` (27 steps) · **Install hook:** `bash kit/install-hooks.sh`
+> **Gates:** `bash kit/gates.sh`  · **Install hook:** `bash kit/install-hooks.sh`
 > **Interactive:** `kit/gallery.html` (search · filter · drawer · compare) · `kit/live.html?style=<slug>`
 > **Live site:** <https://bahattinercan.github.io/style-lab/> · **Catalog index:** [`docs/catalog.md`](docs/catalog.md) (251 styles, 31 families) · **Report:** `kit/dist/report.md`
 
@@ -84,7 +84,7 @@ style-lab/
 │   │   ├── render-shots.mjs      # page renderer (CDP, overflow measurement, empty-frame retry)
 │   │   └── optimize-shots.mjs    # PNG quantisation (pixel-preserving)
 │   ├── migrations/v6-*.mjs       # one-shot source migrations (v5 → v6)
-│   └── gates.sh                  # 27-step verification gate
+│   └── gates.sh                  # verification gate
 └── styles/<nn-slug>/
     ├── style.md                  # document (≥18 sections + AI brief)
     ├── tokens.json               # machine source (palette, typography, shape, spacing, components, refs)
@@ -171,7 +171,7 @@ Three copies must stay in parity (`check-schema.mjs`): `tokens.json` ⇄ `token-
 ## Verification (gates)
 
 ```bash
-bash kit/gates.sh        # 31 steps: parity → catalog → assignments → measurement → exports → site → visual signature
+bash kit/gates.sh        # parity → catalog → assignments → measurement → exports → site → visual signature
 ```
 
 Fast subsets:
@@ -198,7 +198,7 @@ node kit/export-tokens.mjs --check    # gate: are dist files current?
 |---|---|
 | `kit/dist/tokens.all.css` | all 251 `[data-style]` blocks + `:root` fallback |
 | `kit/dist/tailwind.theme.css` | `@theme` per style (Tailwind v4) |
-| `kit/dist/figma.variables.json` | Figma variable collections (colour / radius / spacing / type) |
+| `kit/dist/figma.variables.json` | Figma variables: Light-only Color System; single-mode Radius / Spacing / Typography |
 | `kit/dist/index.json`, `index.slim.json` | machine-readable catalog (slim = agent-friendly) |
 | `kit/dist/report.md`, `composition.md` | measured catalog report |
 

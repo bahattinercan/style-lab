@@ -148,7 +148,7 @@ breaks the identity.
 node kit/render/render-shots.mjs --styles <slug> --force     # single page (1280×2400)
 node kit/render/optimize-shots.mjs --styles <slug>           # lossless compression
 node kit/render/render-shots.mjs --styles <slug> --measure    # overflow / clipped block / small text
-bash kit/gates.sh                                            # 27 steps: parity → catalog → assignment → measurement → export → signature
+bash kit/gates.sh                                            # parity → catalog → assignment → measurement → export → signature
 ```
 
 Individually: `node kit/check-schema.mjs` · `node kit/check-contrast.mjs --strict-soft` ·

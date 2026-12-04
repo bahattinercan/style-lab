@@ -366,7 +366,7 @@ if it drops below, add a row to this table and state why.
 |---|---|
 | `tokens.all.css` | `:root` fallback + `[data-style]` per style + `[data-theme=dark]` where present; variable names identical to `kit/tokens.css` |
 | `tailwind.theme.css` | Tailwind v4 `@theme`: `--color-*`, `--font-*`, `--radius-control/card`, `--shadow-control`; the 8-step spacing maps to `p-1…p-16` (4px base) |
-| `figma.variables.json` | `collections[]`: `Color System` (with Light/Dark modes), `Radius`, `Spacing`, `Typography`; every variable is `{ name, type, values: { <mode>: value } }` |
+| `figma.variables.json` | `collections[]`: `Color System` (Light-only), `Radius`, `Spacing`, `Typography` (each single-mode); every variable is `{ name, type, values: { <mode>: value } }` |
 | `index.json` | Per style: `dark` status, token count, file paths |
 
 Rule: when a token is added, first update `kit/tokens.css` + `styles/<slug>/tokens.json`, then run the

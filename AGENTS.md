@@ -55,7 +55,7 @@ TESTING.md           opening + testing the site
    `node kit/build-gallery.mjs` → `node kit/export-tokens.mjs` → `node kit/build-catalog-doc.mjs`.
    If `shots/01-page.png` was regenerated, **additionally** run `node kit/build-thumbs.mjs` (WebP
    derivatives); otherwise `build-thumbs --check` fails the gate with stale derivatives.
-3. **The token contract is fixed.** The v7 generator enforces 28 variables / 34 declarations: the 20 existing declarations (`--bg` through `--grain`), eight `--space-1…8` rhythm values, and six status declarations (`--danger`, `--danger-ink`, `--ok`, `--ok-ink`, `--warn`, `--warn-ink`). Status values come from `statusOf` / `deriveStatusColors`; spacing values come from `SPACE_SCALE` unless the SPEC supplies `space`. Do **not** add variables to the contract for a new style — fill in the missing ones.
+3. **The token contract is fixed.** The v7 generator enforces 28 variables / 34 declarations: the 20 existing declarations (`--bg` through `--grain`), eight `--space-1…8` rhythm values, and six status declarations (`--danger`, `--danger-ink`, `--ok`, `--ok-ink`, `--warn`, `--warn-ink`). Status values come from `statusOf` / `deriveStatusColors`; spacing values come from `SPACE_SCALE` unless the SPEC supplies `space`. Do **not** add variables to the contract for a new style — fill in the missing ones. The Figma Color System collection is Light-only; Radius, Spacing, and Typography each have one Mode 1.
 4. **No dark mode (v6).** No `palette.dark`, no `[data-theme="dark"]` block, no dark scene.
    `check-schema` **errors** if it sees these fields. Do not add a theme switcher.
 5. **No animation (v6).** The `motion` field, `@keyframes` and `animation:` declarations are forbidden;
@@ -136,7 +136,7 @@ node kit/style-lint.mjs src --style <slug>
 This repo has no `package.json`; the verification gate is `kit/gates.sh`:
 
 ```bash
-bash kit/gates.sh          # 38 steps, a few minutes: parity → catalog → assignments → measurement → export → site → visual signature
+bash kit/gates.sh          # a few minutes: parity → catalog → assignments → measurement → export → site → visual signature
 ```
 
 Quick subsets (by kind of change, not the full set):
@@ -180,7 +180,7 @@ hook with `--no-verify`, run `gates.sh` in a separate long run, show the output,
 - **`neighbors` slugs must exist in the catalog or in the same batch** (`check-schema` looks them up).
 - **Headless rendering runs WebGL on SwiftShader** — it does not measure GPU FPS; not enough for a performance claim.
 - **`replaceState` is blocked under `file://`** — testing URL state (filter/share) needs a server.
-- **The pre-commit hook runs 38 steps (>120 s)** and hits the tool timeout; run the gate in a separate
+- **The pre-commit hook runs can exceed the 120 s tool timeout** and hits the tool timeout; run the gate in a separate
   long command, show the clean output, then commit.
 - **Blank-frame risk:** viewport races are possible in the CDP tab pool; `render-shots` now verifies
   `innerWidth`, checks the PNG dimensions, and re-captures a blank frame once (`kit/render/cdp-browser.mjs`).
@@ -202,5 +202,5 @@ hook with `--no-verify`, run `gates.sh` in a separate long run, show the output,
 | Opening, testing, troubleshooting the site | `TESTING.md` | When a page does not open / an image is blank |
 
 ---
-_Verified (v6): `bash kit/gates.sh` → `gates: clean` (38 steps) · 251 styles · 251 single-page PNGs ·
+_Verified (v6): `bash kit/gates.sh` → `gates: clean`  · 251 styles · 251 single-page PNGs ·
 31 families · 16 distinct hero|nav fingerprints · contrast 0 errors / 19 soft warnings · phash 251/251 diff 0._

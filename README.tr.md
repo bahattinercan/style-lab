@@ -183,7 +183,7 @@ node kit/export-tokens.mjs --check    # kapı: dist güncel mi?
 |---|---|
 | `kit/dist/tokens.all.css` | 251 `[data-style]` bloğu + `:root` fallback |
 | `kit/dist/tailwind.theme.css` | stil başına `@theme` (Tailwind v4) |
-| `kit/dist/figma.variables.json` | Figma değişken koleksiyonları (renk / radius / boşluk / tipografi) |
+| `kit/dist/figma.variables.json` | Figma değişkenleri: yalnızca Light renk sistemi; radius / boşluk / tipografi tek mod |
 | `kit/dist/index.json`, `index.slim.json` | makine-okur katalog (slim = ajan dostu) |
 | `kit/dist/report.md`, `composition.md` | ölçümlü katalog raporu |
 
