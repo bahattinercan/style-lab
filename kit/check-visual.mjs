@@ -56,6 +56,18 @@ function validateMotif(css, motif) {
 
 function scan(root, entries) {
   const errors = [];
+  const renderInputs = [
+    ['kit/render/scene.css', path.join(root, 'kit', 'render', 'scene.css')],
+    ['kit/render/page.html', path.join(root, 'kit', 'render', 'page.html')],
+  ];
+  for (const entry of entries) {
+    renderInputs.push([`styles/${entry.dirName}/shots.config.fragment.mjs`, path.join(root, 'styles', entry.dirName, 'shots.config.fragment.mjs')]);
+  }
+  const motionPattern = /@keyframes\b|\banimation(?:-[\w-]+)?\s*:[^;{}]+|(?:^|[,{\s])(?:[^{}]*?\s)?\[data-theme\s*=\s*["']dark["']\s*\]|\[data-theme\s*=\s*["']dark["']\s*\]/i;
+  for (const [label, file] of renderInputs) {
+    if (!fs.existsSync(file)) { errors.push(`${label}: render input missing`); continue; }
+    if (motionPattern.test(fs.readFileSync(file, 'utf8'))) errors.push(`${label}: v6 forbids keyframes, animation declarations, and dark-mode selectors`);
+  }
   const artworks = new Map();
   const activeStyles = new Set();
   for (const entry of entries) {
@@ -96,6 +108,10 @@ function selfTest() {
     const gen = path.join(temp, 'kit', 'images', 'gen');
     fs.mkdirSync(path.join(styles, '001-test'), { recursive: true });
     fs.mkdirSync(gen, { recursive: true });
+    fs.mkdirSync(path.join(temp, 'kit/render'), { recursive: true });
+    fs.writeFileSync(path.join(temp, 'kit/render/scene.css'), '/* clean */');
+    fs.writeFileSync(path.join(temp, 'kit/render/page.html'), '<style>/* clean */</style>');
+    fs.writeFileSync(path.join(styles, '001-test/shots.config.fragment.mjs'), 'export const config = {};');
     fs.writeFileSync(path.join(styles, '001-test', 'tokens.json'), JSON.stringify({ imagery: { art: 'gen/sample.svg' } }));
     fs.writeFileSync(path.join(styles, '001-test', 'motif.css'), '.motif-rays::before { color: var(--accent); }');
     fs.writeFileSync(path.join(gen, 'sample.svg'), '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="var(--accent)"/></svg>');
@@ -105,6 +121,17 @@ function selfTest() {
     fs.writeFileSync(path.join(gen, 'sample.svg'), '<svg viewBox="0 0 10 10"><script/></svg>');
     const bad = scan(temp, [{ dirName: '001-test', motif: 'rays' }]);
     if (bad.errors.length < 4) throw new Error('invalid synthetic fixture was not rejected');
+    for (const [label, file, css] of [
+      ['kit/render/scene.css', path.join(temp, 'kit/render/scene.css'), '.x { animation-duration: 1s; }'],
+      ['kit/render/page.html', path.join(temp, 'kit/render/page.html'), '<style>@keyframes x {}</style>'],
+      ['styles/001-test/shots.config.fragment.mjs', path.join(styles, '001-test/shots.config.fragment.mjs'), '[data-theme="dark"] {}'],
+    ]) {
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, css);
+      const result = scan(temp, [{ dirName: '001-test', motif: 'rays' }]);
+      if (!result.errors.some((issue) => issue.includes(label) && issue.includes('v6 forbids'))) throw new Error(`${label} motion fixture was not rejected`);
+      fs.writeFileSync(file, '/* clean */');
+    }
     return true;
   } finally {
     fs.rmSync(temp, { recursive: true, force: true });

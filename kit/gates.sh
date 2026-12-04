@@ -84,8 +84,12 @@ run_gate "scheme gate" node kit/check-schema.mjs
 run_gate "encoding check" node kit/check-encoding.mjs
 run_gate "language check" node kit/check-language.mjs
 run_gate "visual motif and artwork" node kit/check-visual.mjs
+run_gate "visual checker self-test" node kit/check-visual.mjs --self-test
 run_gate "live pages" node kit/build-live.mjs --check
-run_gate "legacy SPEC parity" node kit/add-style.mjs kit/specs/legacy-01-151.json --check
+while IFS= read -r spec; do
+  batch="${spec##*/}"
+  run_gate "SPEC parity: $batch" node kit/add-style.mjs "$spec" --check
+done < <(find kit/specs -maxdepth 1 -type f -name '*.json' ! -name 'bands.json' | LC_ALL=C sort)
 run_gate "contrast check" node kit/check-contrast.mjs --strict-soft
 
 # --- catalog (gallery, index, document tables) ----------------------------

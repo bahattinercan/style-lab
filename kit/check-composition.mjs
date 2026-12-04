@@ -145,7 +145,7 @@ async function browserCheck() {
   ].filter(Boolean);
   const browser = CANDIDATES.find((p) => fs.existsSync(p));
   if (!browser) {
-    console.log('↷ browser not found, DOM inspection skipped (BROWSER=/path/ver)');
+    errors.push('browser not found; DOM inspection could not start (set BROWSER=/path/to/browser)');
     return;
   }
 
@@ -163,16 +163,19 @@ async function browserCheck() {
 
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   let target = null;
+  let lastCdpError;
   for (let i = 0; i < 60 && !target; i++) {
     try {
       const list = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
       target = list.find((t) => t.type === 'page' && t.webSocketDebuggerUrl);
-    } catch {}
+    } catch (error) {
+      lastCdpError = error;
+    }
     if (!target) await sleep(250);
   }
   if (!target) {
     proc.kill();
-    console.log('↷ CDP target not opened, DOM inspection skipped');
+    errors.push(`CDP target did not open; DOM inspection could not start${lastCdpError ? `: ${lastCdpError.message}` : ''}`);
     return;
   }
 

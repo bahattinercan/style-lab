@@ -59,7 +59,11 @@ function generate(style) {
   html = html.replace('</body>', `${bar}\n</body>`);
   return html;
 }
-fs.mkdirSync(OUT, { recursive: true });
+if (CHECK && !fs.existsSync(OUT)) {
+  console.error('missing: kit/live/');
+  process.exit(1);
+}
+if (!CHECK) fs.mkdirSync(OUT, { recursive: true });
 const expected = new Set(); let drift = 0;
 for (const style of requested) {
   const file = path.join(OUT, `${style.num}-${style.slug}.html`); expected.add(path.basename(file));

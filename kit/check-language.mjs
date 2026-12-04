@@ -126,15 +126,18 @@ function isSkipped(rel) {
 }
 
 const findings = [];
+const readErrors = [];
 for (const rel of trackedFiles()) {
   if (isSkipped(rel)) continue;
   const abs = path.join(ROOT, rel);
   let text;
   try {
+    if (!fs.existsSync(abs)) continue;
     if (!fs.statSync(abs).isFile()) continue;
     if (fs.statSync(abs).size > 4_000_000) continue;
     text = fs.readFileSync(abs, 'utf8');
-  } catch {
+  } catch (error) {
+    readErrors.push({ file: rel, message: error.message });
     continue;
   }
   if (text.includes('\u0000')) continue;
@@ -152,7 +155,7 @@ for (const rel of trackedFiles()) {
 }
 
 if (JSON_OUT) {
-  console.log(JSON.stringify({ findings: findings.length, files: new Set(findings.map((f) => f.file)).size, list: findings }, null, 2));
+  console.log(JSON.stringify({ findings: findings.length, files: new Set(findings.map((f) => f.file)).size, readErrors, list: findings }, null, 2));
 } else if (findings.length) {
   const byFile = new Map();
   for (const f of findings) byFile.set(f.file, [...(byFile.get(f.file) ?? []), f]);
@@ -165,4 +168,7 @@ if (JSON_OUT) {
   console.log('check-language: clean');
 }
 
-process.exitCode = findings.length ? 1 : 0;
+for (const item of readErrors) console.error(`read error: ${item.file}: ${item.message}`);
+if (readErrors.length) console.error(`check-language: ${readErrors.length} eligible files could not be read`);
+
+process.exitCode = findings.length || readErrors.length ? 1 : 0;
