@@ -55,8 +55,7 @@ TESTING.md           opening + testing the site
    `node kit/build-gallery.mjs` → `node kit/export-tokens.mjs` → `node kit/build-catalog-doc.mjs`.
    If `shots/01-page.png` was regenerated, **additionally** run `node kit/build-thumbs.mjs` (WebP
    derivatives); otherwise `build-thumbs --check` fails the gate with stale derivatives.
-3. **The token contract is fixed.** Every style fills the same 20 variables (`--bg … --grain`, `--space-1…8`).
-   Do **not** add variables to the contract for a new style — fill in the missing ones.
+3. **The token contract is fixed.** The v7 generator enforces 28 variables / 34 declarations: the 20 existing declarations (`--bg` through `--grain`), eight `--space-1…8` rhythm values, and six status declarations (`--danger`, `--danger-ink`, `--ok`, `--ok-ink`, `--warn`, `--warn-ink`). Status values come from `statusOf` / `deriveStatusColors`; spacing values come from `SPACE_SCALE` unless the SPEC supplies `space`. Do **not** add variables to the contract for a new style — fill in the missing ones.
 4. **No dark mode (v6).** No `palette.dark`, no `[data-theme="dark"]` block, no dark scene.
    `check-schema` **errors** if it sees these fields. Do not add a theme switcher.
 5. **No animation (v6).** The `motion` field, `@keyframes` and `animation:` declarations are forbidden;
