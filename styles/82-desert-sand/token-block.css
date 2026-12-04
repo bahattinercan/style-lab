@@ -14,8 +14,7 @@
   --ink-faint: #857a62;
   --accent: #5f4a8a;
   --accent-ink: #f7f1e4;
-  --line: rgba(36,31,24,.16);
-  /* --- sözleşme: biçim ve gölge --- */
+  --line: rgba(36,31,24,.16); --danger: #8f2f22; --danger-ink: #fbf0e6; --ok: #46603a; --ok-ink: #ffffff; --warn: #8a5a1e; --warn-ink: #ffffff; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  /* --- sözleşme: biçim ve gölge --- */
   --radius: 24px;
   --radius-lg: 44px;
   --shadow: 0 14px 30px -18px rgba(76,58,34,.45);
@@ -28,8 +27,4 @@
   --blur: 0px;
   --grain: .05;
   /* --- stil ekleri (durum renkleri) --- */
-  --danger: #8f2f22;
-  --danger-ink: #fbf0e6;
-  --ok: #46603a;
-  --warn: #8a5a1e;
-}
+  }

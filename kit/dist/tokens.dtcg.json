@@ -1075,6 +1075,18 @@
           "value": 24,
           "unit": "px"
         }
+      },
+      "h1": {
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        }
+      },
+      "h1Mobile": {
+        "$value": {
+          "value": 26,
+          "unit": "px"
+        }
       }
     }
   },
@@ -3689,6 +3701,12 @@
       "h1Mobile": {
         "$value": {
           "value": 36,
+          "unit": "px"
+        }
+      },
+      "h3": {
+        "$value": {
+          "value": 20,
           "unit": "px"
         }
       }
@@ -7815,6 +7833,12 @@
           "value": 34,
           "unit": "px"
         }
+      },
+      "small": {
+        "$value": {
+          "value": 13,
+          "unit": "px"
+        }
       }
     }
   },
@@ -8025,6 +8049,12 @@
           "value": 28,
           "unit": "px"
         }
+      },
+      "small": {
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        }
       }
     }
   },
@@ -8233,6 +8263,12 @@
       "h1Mobile": {
         "$value": {
           "value": 32,
+          "unit": "px"
+        }
+      },
+      "small": {
+        "$value": {
+          "value": 14,
           "unit": "px"
         }
       }
@@ -8447,6 +8483,12 @@
           "value": 28,
           "unit": "px"
         }
+      },
+      "small": {
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        }
       }
     }
   },
@@ -8656,6 +8698,12 @@
       "h1Mobile": {
         "$value": {
           "value": 30,
+          "unit": "px"
+        }
+      },
+      "small": {
+        "$value": {
+          "value": 14,
           "unit": "px"
         }
       }
@@ -8877,6 +8925,12 @@
           "value": 26,
           "unit": "px"
         }
+      },
+      "small": {
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        }
       }
     }
   },
@@ -9096,6 +9150,12 @@
           "value": 26,
           "unit": "px"
         }
+      },
+      "small": {
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        }
       }
     }
   },
@@ -9313,6 +9373,12 @@
       "counter": {
         "$value": {
           "value": 26,
+          "unit": "px"
+        }
+      },
+      "small": {
+        "$value": {
+          "value": 14,
           "unit": "px"
         }
       }

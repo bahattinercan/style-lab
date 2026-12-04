@@ -5,8 +5,7 @@
   --surface: #29366f; --surface-2: #3b5dc9;
   --ink: #f4f4f4; --ink-soft: #c2c3c7; --ink-faint: #8b8d98;
   --accent: #ffcd75; --accent-ink: #1a1c2c;
-  --line: #f4f4f4;
-  --radius: 0px; --radius-lg: 0px;
+  --line: #f4f4f4; --danger: #f04636; --danger-ink: #0b0d10; --ok: #12b76a; --ok-ink: #0b0d10; --warn: #f79009; --warn-ink: #0b0d10; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 0px; --radius-lg: 0px;
   --shadow: 0 0 0 2px #f4f4f4, 0 0 0 4px #1a1c2c; --shadow-hard: 4px 4px 0 #0d0e17;
   --font-display: "Press Start 2P", "Silkscreen", monospace;
   --font-body: "Inter", system-ui, sans-serif;

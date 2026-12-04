@@ -125,7 +125,7 @@ function extract(dir) {
     feeling: meta(md, 'Feeling'), best: meta(md, 'Best for'), avoid: meta(md, 'Avoid'),
     difficulty: meta(md, 'Difficulty').split(' · ')[0] ?? '',
     a11y: meta(md, 'Accessibility'),
-    palette, fonts, radius: [tokens.shape.radius, tokens.shape.radiusLg],
+    palette, status: tokens.status, fonts, radius: [tokens.shape.radius, tokens.shape.radiusLg],
     upper: tokens.typography.case === 'upper',
     tracking: cssTracking,
     shadow: tokens.elevation?.shadow ?? 'none',

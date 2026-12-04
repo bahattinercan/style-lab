@@ -5,8 +5,7 @@
   --surface: #e4e8ef; --surface-2: #e9edf3;
   --ink: #333a45; --ink-soft: #5d6674; --ink-faint: #7e8593;
   --accent: #4262e8; --accent-ink: #ffffff;
-  --line: transparent;
-  --radius: 16px; --radius-lg: 24px;
+  --line: transparent; --danger: #cd1d12; --danger-ink: #ffffff; --ok: #007931; --ok-ink: #ffffff; --warn: #ad4b00; --warn-ink: #ffffff; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 16px; --radius-lg: 24px;
   --shadow: 6px 6px 12px #cfd4dd, -6px -6px 12px #f8fbff;
   --shadow-hard: inset 6px 6px 12px #cfd4dd, inset -6px -6px 12px #f8fbff;
   --font-display: "Nunito Sans", "Inter", system-ui, sans-serif;

@@ -20,6 +20,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pairsToMap, parsePairs, readBlock } from './lib/css-block.mjs';
 import { CORE_PALETTE_TARGETS, deriveCorePalette } from './lib/palette.mjs';
+import { CSS_KEYS as TOKEN_CSS_KEYS, STATUS_KEYS, SPACE_SCALE } from './lib/style-spec.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const STYLES_DIR = path.join(ROOT, 'styles');
@@ -60,6 +61,13 @@ const CSS_KEY = {
   line: 'line',
 };
 const SPACING_STEPS = ['4px', '8px', '12px', '16px', '24px', '32px', '48px', '64px'];
+const REQUIRED_TOKEN_DECLARATIONS = [
+  ...TOKEN_CSS_KEYS.map(([, css]) => `--${css}`),
+  ...STATUS_KEYS.map((key) => `--${key.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`)}`),
+  ...SPACE_SCALE.map((_, index) => `--space-${index + 1}`),
+  '--radius', '--radius-lg', '--shadow', '--shadow-hard', '--font-display', '--font-body', '--font-mono',
+  '--tracking', '--blur', '--grain',
+];
 const REQUIRED_PALETTE = ['bg', 'bg2', 'surface', 'surface2', 'ink', 'inkSoft', 'inkFaint', 'accent', 'accentInk', 'line'];
 const REQUIRED_SCALE = ['label', 'caption', 'body', 'h2'];
 const EXPECTED_SCALE = ['small', 'h3', 'h1', 'h1Mobile'];
@@ -278,6 +286,16 @@ function checkStyle(dirName, ctx) {
     E(`${tag}: token-block.css missing or the light block is incomplete — the fragment must be the single source`);
   } else {
     // 1) tokens.json palette (machine source) ⇄ fragment
+    for (const [label, source] of [
+      ['token-block.css', src.fragmentLight],
+      ['tokens.json.css', src.jsonCssLight],
+      ['kit/tokens.css', src.cssLight],
+    ]) {
+      if (!source) continue;
+      for (const key of REQUIRED_TOKEN_DECLARATIONS) {
+        if (!(key in source)) E(`${tag}: ${label} missing required token declaration ${key}`);
+      }
+    }
     const paletteVars = {};
     for (const key of Object.keys(CSS_KEY)) {
       const value = palette[key];
@@ -310,13 +328,13 @@ function checkStyle(dirName, ctx) {
   const ty = t.typography ?? {};
   for (const k of ['display', 'body', 'mono']) if (!ty[k]) E(`${tag}: typography.${k} missing`);
   for (const k of REQUIRED_SCALE) if (!(ty.scale ?? {})[k]) E(`${tag}: typography.scale.${k} missing`);
-  for (const k of EXPECTED_SCALE) if (!(ty.scale ?? {})[k]) W(`${tag}: typography.scale.${k} missing (expected scale)`);
-  if (!Array.isArray(ty.forbidden) || ty.forbidden.length < 1) W(`${tag}: typography.forbidden is empty (the bans list must be written)`);
-  if (!ty.measure) W(`${tag}: typography.measure missing`);
+  for (const k of EXPECTED_SCALE) if (!(ty.scale ?? {})[k]) E(`${tag}: typography.scale.${k} missing (expected scale)`);
+  if (!Array.isArray(ty.forbidden) || ty.forbidden.length < 1) E(`${tag}: typography.forbidden is empty (the bans list must be written)`);
+  if (!ty.measure) E(`${tag}: typography.measure missing`);
 
   const spacingScale = (t.spacing?.scale ?? []).map((s) => String(s).replace(/\s/g, ''));
   if (spacingScale.length !== SPACING_STEPS.length || spacingScale.some((v, i) => v !== SPACING_STEPS[i])) {
-    W(`${tag}: spacing.scale differs from the eight-step contract (${spacingScale.join('/') || 'empty'})`);
+    E(`${tag}: spacing.scale differs from the eight-step contract (${spacingScale.join('/') || 'empty'})`);
   }
 
   const radius = String(t.shape?.radius ?? '');
@@ -325,7 +343,7 @@ function checkStyle(dirName, ctx) {
 
   const comps = t.components ?? {};
   for (const k of REQUIRED_COMPONENTS) if (!comps[k]) E(`${tag}: components.${k} missing`);
-  for (const k of EXPECTED_COMPONENTS) if (!comps[k]) W(`${tag}: components.${k} missing (recipe incomplete)`);
+  for (const k of EXPECTED_COMPONENTS) if (!comps[k]) E(`${tag}: components.${k} missing (recipe incomplete)`);
 
   for (const key of ['must', 'mustNot']) {
     const arr = t[key];

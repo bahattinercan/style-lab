@@ -26,7 +26,8 @@ export const CSS_KEYS = [
 ];
 
 /**
- * v7 contract: token block increases from 20 variables to 28.
+ * v7 contract: 28 variables / 34 declarations: 20 existing variables, eight spacing variables,
+ * and six status declarations.
  * · --space-1…8 : vertical rhythm; Same eight steps in all styles (band can crush).
  * · --danger/-ok/-warn (+ -ink): status colors. Values from `kit/lib/palette.mjs` decoder
  * comes (4.5:1 target against the floor), can be crushed by the SPEC `status` field.
@@ -191,7 +192,7 @@ export function tokensJson(spec, ctx) {
     },
     spacing: {
       unit: '4px',
-      scale: b.spacing,
+      scale: SPACE_SCALE,
       sectionY: b.sectionY,
       cardPadding: b.cardPadding,
     },

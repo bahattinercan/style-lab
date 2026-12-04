@@ -5,8 +5,7 @@
   --surface: #ffffff; --surface-2: #ffe3ec;
   --ink: #16121f; --ink-soft: #4a4358; --ink-faint: #837b93;
   --accent: #ff3d71; --accent-ink: #16121f;
-  --line: rgba(22,18,31,.10);
-  --radius: 18px; --radius-lg: 24px;
+  --line: rgba(22,18,31,.10); --danger: #d92d20; --danger-ink: #ffffff; --ok: #00873e; --ok-ink: #ffffff; --warn: #bc5900; --warn-ink: #ffffff; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 18px; --radius-lg: 24px;
   --shadow: 0 10px 24px rgba(255,61,113,.18); --shadow-hard: none;
   --font-display: "Poppins", "Inter", system-ui, sans-serif;
   --font-body: "Poppins", "Inter", system-ui, sans-serif;

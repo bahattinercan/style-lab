@@ -5,8 +5,7 @@
   --surface: #14161d; --surface-2: #1b1e27;
   --ink: #f2f4f8; --ink-soft: #a9b0c0; --ink-faint: #7a8294;
   --accent: #7c8cff; --accent-ink: #0b0c10;
-  --line: rgba(242,244,248,.12);
-  --radius: 14px; --radius-lg: 22px;
+  --line: rgba(242,244,248,.12); --danger: #e3382a; --danger-ink: #0b0d10; --ok: #12b76a; --ok-ink: #0b0d10; --warn: #f79009; --warn-ink: #0b0d10; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 14px; --radius-lg: 22px;
   --shadow: 0 8px 30px rgba(0,0,0,.45); --shadow-hard: none;
   --font-display: "Geist", "Inter", system-ui, sans-serif;
   --font-body: "Inter", "Segoe UI", system-ui, sans-serif;

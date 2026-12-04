@@ -5,8 +5,7 @@
   --surface: rgba(20,20,28,.85); --surface-2: #1b1b26;
   --ink: #f2f5f7; --ink-soft: rgba(242,245,247,.76); --ink-faint: rgba(242,245,247,.5);
   --accent: #f9f002; --accent-ink: #0b0b0f;
-  --line: rgba(5,217,232,.55);
-  --radius: 2px; --radius-lg: 6px;
+  --line: rgba(5,217,232,.55); --danger: #e23729; --danger-ink: #000000; --ok: #12b76a; --ok-ink: #0b0d10; --warn: #f79009; --warn-ink: #0b0d10; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 2px; --radius-lg: 6px;
   --shadow: 0 0 16px rgba(5,217,232,.35); --shadow-hard: none;
   --font-display: "Chakra Petch", "Rajdhani", system-ui, sans-serif;
   --font-body: "IBM Plex Mono", ui-monospace, monospace;

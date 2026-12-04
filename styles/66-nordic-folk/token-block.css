@@ -14,8 +14,7 @@
   --ink-faint: #6f7d71;
   --accent: #9c2b21;
   --accent-ink: #fdf6e8;
-  --line: rgba(29,42,36,.16);
-  /* --- sözleşme: biçim ve gölge --- */
+  --line: rgba(29,42,36,.16); --danger: #d12318; --danger-ink: #ffffff; --ok: #007c34; --ok-ink: #ffffff; --warn: #b04f00; --warn-ink: #ffffff; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  /* --- sözleşme: biçim ve gölge --- */
   --radius: 6px;
   --radius-lg: 10px;
   --shadow: 0 1px 2px rgba(29,42,36,.10);

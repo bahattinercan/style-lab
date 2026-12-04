@@ -5,8 +5,7 @@
   --surface: #f7f1e3; --surface-2: #eae0cb;
   --ink: #1c1a17; --ink-soft: #4f4940; --ink-faint: #857c6e;
   --accent: #5a1e2b; --accent-ink: #f7f1e3;
-  --line: rgba(28,26,23,.45);
-  --radius: 0px; --radius-lg: 0px;
+  --line: rgba(28,26,23,.45); --danger: #cd1d12; --danger-ink: #ffffff; --ok: #007931; --ok-ink: #ffffff; --warn: #ad4b00; --warn-ink: #ffffff; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 0px; --radius-lg: 0px;
   --shadow: none; --shadow-hard: none;
   --font-display: "Playfair Display", "Baskerville", Georgia, serif;
   --font-body: "EB Garamond", Georgia, serif;

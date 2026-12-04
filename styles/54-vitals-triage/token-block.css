@@ -8,13 +8,10 @@
   --surface: #ffffff; --surface-2: #eef5f3;
   --ink: #10201f; --ink-soft: #47605d; --ink-faint: #7d938f;
   --accent: #b3341f; --accent-ink: #ffffff;
-  --line: rgba(16,32,31,.11);
-  --radius: 14px; --radius-lg: 22px;
+  --line: rgba(16,32,31,.11); --danger: #a52a1c; --danger-ink: #ffffff; --ok: #1c6b4f; --ok-ink: #ffffff; --warn: #8a5a06; --warn-ink: #ffffff; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 14px; --radius-lg: 22px;
   --shadow: 0 16px 32px -26px rgba(16,32,31,.35); --shadow-hard: 0 0 0 2px var(--surface-2);
   --font-display: "Baloo 2", ui-rounded, "Nunito", ui-sans-serif, sans-serif;
   --font-body: "Nunito", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
   --tracking: -0.015em; --blur: 6px; --grain: 0;
-  --danger: #a52a1c; --danger-ink: #ffffff;
-  --ok: #1c6b4f; --warn: #8a5a06;
-}
+  }

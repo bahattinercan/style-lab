@@ -5,8 +5,7 @@
   --surface: #fffaf3; --surface-2: #f2c14e;
   --ink: #221410; --ink-soft: #57403a; --ink-faint: #8f7a72;
   --accent: #7a1f3d; --accent-ink: #f6e7d8;
-  --line: rgba(34,20,16,.2);
-  --radius: 6px; --radius-lg: 14px;
+  --line: rgba(34,20,16,.2); --danger: #ce1f14; --danger-ink: #ffffff; --ok: #007a32; --ok-ink: #ffffff; --warn: #ae4c00; --warn-ink: #ffffff; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 6px; --radius-lg: 14px;
   --shadow: 6px 6px 0 rgba(34,20,16,.85); --shadow-hard: none;
   --font-display: "Playfair Display", "Fraunces", Georgia, serif;
   --font-body: "Inter", system-ui, sans-serif;

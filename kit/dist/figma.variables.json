@@ -37046,6 +37046,22 @@
           }
         },
         {
+          "name": "bento-grid/type-h1",
+          "description": "05 Bento Grid · h1",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "40px"
+          }
+        },
+        {
+          "name": "bento-grid/type-h1Mobile",
+          "description": "05 Bento Grid · h1Mobile",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "26px"
+          }
+        },
+        {
           "name": "japandi/type-label",
           "description": "06 Japandi · label",
           "type": "STRING",
@@ -37819,6 +37835,14 @@
           "type": "STRING",
           "values": {
             "Mode 1": "36px"
+          }
+        },
+        {
+          "name": "maximalism/type-h3",
+          "description": "17 Maximalism · h3",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "20px"
           }
         },
         {
@@ -39046,6 +39070,14 @@
           }
         },
         {
+          "name": "constructivism/type-small",
+          "description": "36 Constructivism · small",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "13px"
+          }
+        },
+        {
           "name": "kinetic-type/type-label",
           "description": "37 Kinetic Type · label",
           "type": "STRING",
@@ -39099,6 +39131,14 @@
           "type": "STRING",
           "values": {
             "Mode 1": "28px"
+          }
+        },
+        {
+          "name": "kinetic-type/type-small",
+          "description": "37 Kinetic Type · small",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "14px"
           }
         },
         {
@@ -39158,6 +39198,14 @@
           }
         },
         {
+          "name": "organic-bio/type-small",
+          "description": "38 Organic / Biophilic · small",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "14px"
+          }
+        },
+        {
           "name": "ai-native-mesh/type-label",
           "description": "39 AI-native Mesh · label",
           "type": "STRING",
@@ -39214,6 +39262,14 @@
           }
         },
         {
+          "name": "ai-native-mesh/type-small",
+          "description": "39 AI-native Mesh · small",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "14px"
+          }
+        },
+        {
           "name": "scandinavian-dark/type-label",
           "description": "40 Scandinavian Dark · label",
           "type": "STRING",
@@ -39267,6 +39323,14 @@
           "type": "STRING",
           "values": {
             "Mode 1": "30px"
+          }
+        },
+        {
+          "name": "scandinavian-dark/type-small",
+          "description": "40 Scandinavian Dark · small",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "14px"
           }
         },
         {
@@ -39334,6 +39398,14 @@
           }
         },
         {
+          "name": "grand-tourer/type-small",
+          "description": "41 Grand Tourer · small",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "14px"
+          }
+        },
+        {
           "name": "grand-tourer-oxblood/type-label",
           "description": "42 Grand Tourer Oxblood · label",
           "type": "STRING",
@@ -39398,6 +39470,14 @@
           }
         },
         {
+          "name": "grand-tourer-oxblood/type-small",
+          "description": "42 Grand Tourer Oxblood · small",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "14px"
+          }
+        },
+        {
           "name": "grand-tourer-midnight/type-label",
           "description": "43 Grand Tourer Midnight · label",
           "type": "STRING",
@@ -39459,6 +39539,14 @@
           "type": "STRING",
           "values": {
             "Mode 1": "26px"
+          }
+        },
+        {
+          "name": "grand-tourer-midnight/type-small",
+          "description": "43 Grand Tourer Midnight · small",
+          "type": "STRING",
+          "values": {
+            "Mode 1": "14px"
           }
         },
         {

@@ -5,7 +5,7 @@
       "num": "01",
       "slug": "minimalism",
       "name": "Minimalism",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -17,7 +17,7 @@
       "num": "02",
       "slug": "swiss-design",
       "name": "Swiss Design",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -29,7 +29,7 @@
       "num": "03",
       "slug": "editorial-design",
       "name": "Editorial Design",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -41,7 +41,7 @@
       "num": "04",
       "slug": "luxury-typography",
       "name": "Luxury Typography",
-      "tokens": 21,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -53,7 +53,7 @@
       "num": "05",
       "slug": "bento-grid",
       "name": "Bento Grid",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -65,7 +65,7 @@
       "num": "06",
       "slug": "japandi",
       "name": "Japandi",
-      "tokens": 21,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -77,7 +77,7 @@
       "num": "07",
       "slug": "wabi-sabi",
       "name": "Wabi-Sabi",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -89,7 +89,7 @@
       "num": "08",
       "slug": "glassmorphism",
       "name": "Glassmorphism",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -101,7 +101,7 @@
       "num": "09",
       "slug": "liquid-glass",
       "name": "Liquid Glass",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -113,7 +113,7 @@
       "num": "10",
       "slug": "neumorphism",
       "name": "Neumorphism",
-      "tokens": 21,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -125,7 +125,7 @@
       "num": "11",
       "slug": "claymorphism",
       "name": "Claymorphism",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -137,7 +137,7 @@
       "num": "12",
       "slug": "aurora-ui",
       "name": "Aurora UI",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -149,7 +149,7 @@
       "num": "13",
       "slug": "neo-brutalism",
       "name": "Neo-Brutalism",
-      "tokens": 21,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -161,7 +161,7 @@
       "num": "14",
       "slug": "anti-design",
       "name": "Anti-Design",
-      "tokens": 21,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -173,7 +173,7 @@
       "num": "15",
       "slug": "acid-graphics",
       "name": "Acid Graphics",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -185,7 +185,7 @@
       "num": "16",
       "slug": "memphis",
       "name": "Memphis",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -197,7 +197,7 @@
       "num": "17",
       "slug": "maximalism",
       "name": "Maximalism",
-      "tokens": 21,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -209,7 +209,7 @@
       "num": "18",
       "slug": "dopamine-ui",
       "name": "Dopamine UI",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -221,7 +221,7 @@
       "num": "19",
       "slug": "y2k",
       "name": "Y2K",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -233,7 +233,7 @@
       "num": "20",
       "slug": "vaporwave",
       "name": "Vaporwave",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -245,7 +245,7 @@
       "num": "21",
       "slug": "synthwave",
       "name": "Synthwave",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -257,7 +257,7 @@
       "num": "22",
       "slug": "cyberpunk",
       "name": "Cyberpunk",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -269,7 +269,7 @@
       "num": "23",
       "slug": "cybercore",
       "name": "Cybercore",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -281,7 +281,7 @@
       "num": "24",
       "slug": "pixel-art",
       "name": "Pixel Art",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -293,7 +293,7 @@
       "num": "25",
       "slug": "frutiger-aero",
       "name": "Frutiger Aero",
-      "tokens": 21,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -305,7 +305,7 @@
       "num": "26",
       "slug": "art-deco",
       "name": "Art Deco",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -317,7 +317,7 @@
       "num": "27",
       "slug": "victorian",
       "name": "Victorian",
-      "tokens": 21,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -329,7 +329,7 @@
       "num": "28",
       "slug": "surrealism",
       "name": "Surrealism",
-      "tokens": 21,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -341,7 +341,7 @@
       "num": "29",
       "slug": "ethereal",
       "name": "Ethereal",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -353,7 +353,7 @@
       "num": "30",
       "slug": "bohemian",
       "name": "Bohemian",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -365,7 +365,7 @@
       "num": "31",
       "slug": "scrapbook",
       "name": "Scrapbook",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -377,7 +377,7 @@
       "num": "32",
       "slug": "conceptual-sketch",
       "name": "Conceptual Sketch",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -389,7 +389,7 @@
       "num": "33",
       "slug": "dark-academia",
       "name": "Dark Academia",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -401,7 +401,7 @@
       "num": "34",
       "slug": "skeuomorphism",
       "name": "Skeuomorphism",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -413,7 +413,7 @@
       "num": "35",
       "slug": "bauhaus",
       "name": "Bauhaus",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -425,7 +425,7 @@
       "num": "36",
       "slug": "constructivism",
       "name": "Constructivism",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -437,7 +437,7 @@
       "num": "37",
       "slug": "kinetic-type",
       "name": "Kinetic Type",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -449,7 +449,7 @@
       "num": "38",
       "slug": "organic-bio",
       "name": "Organic / Biophilic",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -461,7 +461,7 @@
       "num": "39",
       "slug": "ai-native-mesh",
       "name": "AI-native Mesh",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -473,7 +473,7 @@
       "num": "40",
       "slug": "scandinavian-dark",
       "name": "Scandinavian Dark",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -485,7 +485,7 @@
       "num": "41",
       "slug": "grand-tourer",
       "name": "Grand Tourer",
-      "tokens": 28,
+      "tokens": 38,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -497,7 +497,7 @@
       "num": "42",
       "slug": "grand-tourer-oxblood",
       "name": "Grand Tourer Oxblood",
-      "tokens": 28,
+      "tokens": 38,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -509,7 +509,7 @@
       "num": "43",
       "slug": "grand-tourer-midnight",
       "name": "Grand Tourer Midnight",
-      "tokens": 28,
+      "tokens": 38,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -521,7 +521,7 @@
       "num": "44",
       "slug": "utility",
       "name": "Utility",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -533,7 +533,7 @@
       "num": "45",
       "slug": "terminal-ui",
       "name": "Terminal UI",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -545,7 +545,7 @@
       "num": "46",
       "slug": "telemetry-grid",
       "name": "Telemetry Grid",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -557,7 +557,7 @@
       "num": "47",
       "slug": "trading-desk",
       "name": "Trading Desk",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -569,7 +569,7 @@
       "num": "48",
       "slug": "executive-kpi",
       "name": "Executive KPI",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -581,7 +581,7 @@
       "num": "49",
       "slug": "log-stream",
       "name": "Log Stream",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -593,7 +593,7 @@
       "num": "50",
       "slug": "lab-instrument",
       "name": "Lab Instrument",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -605,7 +605,7 @@
       "num": "51",
       "slug": "atlas-console",
       "name": "Atlas Console",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -617,7 +617,7 @@
       "num": "52",
       "slug": "experiment-split",
       "name": "Experiment Split",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -629,7 +629,7 @@
       "num": "53",
       "slug": "ledger-meter",
       "name": "Ledger Meter",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -641,7 +641,7 @@
       "num": "54",
       "slug": "vitals-triage",
       "name": "Vitals Triage",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -653,7 +653,7 @@
       "num": "55",
       "slug": "fleet-telemetry",
       "name": "Fleet Telemetry",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -665,7 +665,7 @@
       "num": "56",
       "slug": "blueprint-drawing",
       "name": "Blueprint Çizimi",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -677,7 +677,7 @@
       "num": "57",
       "slug": "machined-metal-panel",
       "name": "İşlenmiş Metal Panel",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -689,7 +689,7 @@
       "num": "58",
       "slug": "safety-signage",
       "name": "Güvenlik Tabelası",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -701,7 +701,7 @@
       "num": "59",
       "slug": "mes-production-line",
       "name": "Üretim Hattı · MES",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -713,7 +713,7 @@
       "num": "60",
       "slug": "energy-grid",
       "name": "Enerji Şebekesi",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -725,7 +725,7 @@
       "num": "61",
       "slug": "calibration-lab",
       "name": "Calibration Lab",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -737,7 +737,7 @@
       "num": "62",
       "slug": "warehouse-flow",
       "name": "Warehouse Flow",
-      "tokens": 25,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -749,7 +749,7 @@
       "num": "63",
       "slug": "maintenance-cmms",
       "name": "Maintenance CMMS",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -761,7 +761,7 @@
       "num": "64",
       "slug": "construction-site",
       "name": "Construction Site",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -773,7 +773,7 @@
       "num": "65",
       "slug": "cockpit-avionics",
       "name": "Cockpit Avionics",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -785,7 +785,7 @@
       "num": "66",
       "slug": "nordic-folk",
       "name": "Nordic Folk",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -797,7 +797,7 @@
       "num": "67",
       "slug": "japanese-ma",
       "name": "Japanese Ma",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -809,7 +809,7 @@
       "num": "68",
       "slug": "levant-calligraphy",
       "name": "Levant Calligraphy",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -821,7 +821,7 @@
       "num": "69",
       "slug": "andalusian-azulejo",
       "name": "Andalusian Azulejo",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -833,7 +833,7 @@
       "num": "70",
       "slug": "slavic-late-brutalist",
       "name": "Slavic Late Brutalist",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -845,7 +845,7 @@
       "num": "71",
       "slug": "west-african-pattern",
       "name": "West African Pattern",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -857,7 +857,7 @@
       "num": "72",
       "slug": "andean-textile",
       "name": "Andean Textile",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -869,7 +869,7 @@
       "num": "73",
       "slug": "indian-block-print",
       "name": "Indian Block Print",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -881,7 +881,7 @@
       "num": "74",
       "slug": "persian-miniature",
       "name": "Persian Miniature",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -893,7 +893,7 @@
       "num": "75",
       "slug": "aegean-island",
       "name": "Aegean Island",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -905,7 +905,7 @@
       "num": "76",
       "slug": "biophilic-botanical",
       "name": "Biyofilik Botanik",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -917,7 +917,7 @@
       "num": "77",
       "slug": "weather-atmosphere",
       "name": "Hava Durumu & Atmosfer",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -929,7 +929,7 @@
       "num": "78",
       "slug": "topographic-terrain",
       "name": "Topografya & Arazi",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -941,7 +941,7 @@
       "num": "79",
       "slug": "ocean-current",
       "name": "Deniz & Akıntı",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -953,7 +953,7 @@
       "num": "80",
       "slug": "seasonal-shift",
       "name": "Mevsim Geçişi",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -965,7 +965,7 @@
       "num": "81",
       "slug": "forest-bark",
       "name": "Forest Bark",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -977,7 +977,7 @@
       "num": "82",
       "slug": "desert-sand",
       "name": "Desert Sand",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -989,7 +989,7 @@
       "num": "83",
       "slug": "polar-ice",
       "name": "Polar Ice",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1001,7 +1001,7 @@
       "num": "84",
       "slug": "volcanic-mineral",
       "name": "Volcanic Mineral",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1013,7 +1013,7 @@
       "num": "85",
       "slug": "coral-reef",
       "name": "Coral Reef",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1025,7 +1025,7 @@
       "num": "86",
       "slug": "literary-hardcover",
       "name": "Literary Hardcover",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1037,7 +1037,7 @@
       "num": "87",
       "slug": "broadsheet-daily",
       "name": "Broadsheet Daily",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1049,7 +1049,7 @@
       "num": "88",
       "slug": "magazine-feature",
       "name": "Magazine Feature",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1061,7 +1061,7 @@
       "num": "89",
       "slug": "academic-paper",
       "name": "Academic Paper",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1073,7 +1073,7 @@
       "num": "90",
       "slug": "poetry-chapbook",
       "name": "Poetry Chapbook",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1085,7 +1085,7 @@
       "num": "91",
       "slug": "product-catalog",
       "name": "Product Catalog",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1097,7 +1097,7 @@
       "num": "92",
       "slug": "museum-thesis",
       "name": "Museum & Thesis",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1109,7 +1109,7 @@
       "num": "93",
       "slug": "type-experiment",
       "name": "Type Experiment",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1121,7 +1121,7 @@
       "num": "94",
       "slug": "encyclopedia",
       "name": "Encyclopedia",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1133,7 +1133,7 @@
       "num": "95",
       "slug": "punk-fanzine",
       "name": "Punk Fanzine",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1145,7 +1145,7 @@
       "num": "96",
       "slug": "kinetic-marquee",
       "name": "Kinetic Marquee",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1157,7 +1157,7 @@
       "num": "97",
       "slug": "optical-illusion",
       "name": "Optical Illusion",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1169,7 +1169,7 @@
       "num": "98",
       "slug": "generative-grid",
       "name": "Generative Grid",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1181,7 +1181,7 @@
       "num": "99",
       "slug": "depth-parallax",
       "name": "Depth Parallax",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1193,7 +1193,7 @@
       "num": "100",
       "slug": "fluid-simulation",
       "name": "Fluid Simulation",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1205,7 +1205,7 @@
       "num": "101",
       "slug": "shadow-stage",
       "name": "Shadow Stage",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1217,7 +1217,7 @@
       "num": "102",
       "slug": "moire-field",
       "name": "Moiré Field",
-      "tokens": 25,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1229,7 +1229,7 @@
       "num": "103",
       "slug": "motion-trail",
       "name": "Motion Trail",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1241,7 +1241,7 @@
       "num": "104",
       "slug": "stepped-mechanism",
       "name": "Stepped Mechanism",
-      "tokens": 25,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1253,7 +1253,7 @@
       "num": "105",
       "slug": "holographic-layer",
       "name": "Holographic Layer",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1265,7 +1265,7 @@
       "num": "106",
       "slug": "voice-first",
       "name": "Ses-Öncelikli",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1277,7 +1277,7 @@
       "num": "107",
       "slug": "spatial-ar-layer",
       "name": "Uzamsal AR Katman",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1289,7 +1289,7 @@
       "num": "108",
       "slug": "command-palette",
       "name": "Komut Paleti",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1301,7 +1301,7 @@
       "num": "109",
       "slug": "timeline-editor",
       "name": "Zaman Çizelgesi Editörü",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1313,7 +1313,7 @@
       "num": "110",
       "slug": "kanban-flow",
       "name": "Kanban Akışı",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1325,7 +1325,7 @@
       "num": "111",
       "slug": "step-wizard",
       "name": "Adım Sihirbazı",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1337,7 +1337,7 @@
       "num": "112",
       "slug": "zero-ui",
       "name": "Sıfır Arayüz",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1349,7 +1349,7 @@
       "num": "113",
       "slug": "notebook-repl",
       "name": "Notebook / REPL",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1361,7 +1361,7 @@
       "num": "114",
       "slug": "multiplayer-presence",
       "name": "Eşzamanlı İşbirlikçi",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1373,7 +1373,7 @@
       "num": "115",
       "slug": "keyboard-first",
       "name": "Klavye-Öncelikli Komut Arayüzü",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1385,7 +1385,7 @@
       "num": "116",
       "slug": "kids-playground",
       "name": "Kids Playground",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1397,7 +1397,7 @@
       "num": "117",
       "slug": "carnival-festival",
       "name": "Carnival Festival",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1409,7 +1409,7 @@
       "num": "118",
       "slug": "sticker-sheet",
       "name": "Sticker Sheet",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1421,7 +1421,7 @@
       "num": "119",
       "slug": "arcade-8bit",
       "name": "Arcade 8-bit",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1433,7 +1433,7 @@
       "num": "120",
       "slug": "craft-handmade",
       "name": "Craft Handmade",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1445,7 +1445,7 @@
       "num": "121",
       "slug": "celebration-card",
       "name": "Celebration Card",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1457,7 +1457,7 @@
       "num": "122",
       "slug": "collectible-card",
       "name": "Collectible Card",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1469,7 +1469,7 @@
       "num": "123",
       "slug": "comic-story",
       "name": "Comic Story",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1481,7 +1481,7 @@
       "num": "124",
       "slug": "album-sleeve",
       "name": "Album Sleeve",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1493,7 +1493,7 @@
       "num": "125",
       "slug": "sports-energy",
       "name": "Sports Energy",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1505,7 +1505,7 @@
       "num": "126",
       "slug": "marble-vein",
       "name": "Marble Vein",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1517,7 +1517,7 @@
       "num": "127",
       "slug": "silk-drape",
       "name": "Silk Drape",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1529,7 +1529,7 @@
       "num": "128",
       "slug": "brass-copper",
       "name": "Brass Copper",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1541,7 +1541,7 @@
       "num": "129",
       "slug": "porcelain-glaze",
       "name": "Porcelain Glaze",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1553,7 +1553,7 @@
       "num": "130",
       "slug": "leather-craft",
       "name": "Leather Craft",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1565,7 +1565,7 @@
       "num": "131",
       "slug": "optic-prism",
       "name": "Optic Prism",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1577,7 +1577,7 @@
       "num": "132",
       "slug": "wood-joinery",
       "name": "Wood Joinery",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1589,7 +1589,7 @@
       "num": "133",
       "slug": "letterpress-print",
       "name": "Letterpress Print",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1601,7 +1601,7 @@
       "num": "134",
       "slug": "concrete-monolith",
       "name": "Concrete Monolith",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1613,7 +1613,7 @@
       "num": "135",
       "slug": "enamel-porcelain",
       "name": "Enamel Porcelain",
-      "tokens": 20,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1625,7 +1625,7 @@
       "num": "136",
       "slug": "speculative-scifi",
       "name": "Spekülatif Bilim-Kurgu",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1637,7 +1637,7 @@
       "num": "137",
       "slug": "volumetric-data",
       "name": "Hologram & Uzamsal Veri",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1649,7 +1649,7 @@
       "num": "138",
       "slug": "agent-orchestration",
       "name": "AI-native Ajan Arayüzü",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1661,7 +1661,7 @@
       "num": "139",
       "slug": "bio-synthetic",
       "name": "Biyo & Sentetik",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1673,7 +1673,7 @@
       "num": "140",
       "slug": "nanotech",
       "name": "Nanoteknik",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1685,7 +1685,7 @@
       "num": "141",
       "slug": "planetary-service",
       "name": "Planetary Service",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1697,7 +1697,7 @@
       "num": "142",
       "slug": "quantum-lab",
       "name": "Quantum Lab",
-      "tokens": 25,
+      "tokens": 35,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1709,7 +1709,7 @@
       "num": "143",
       "slug": "retro-future",
       "name": "Retro Future",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1721,7 +1721,7 @@
       "num": "144",
       "slug": "virtual-engine",
       "name": "Virtual Engine",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1733,7 +1733,7 @@
       "num": "145",
       "slug": "zero-gravity",
       "name": "Zero Gravity",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1745,7 +1745,7 @@
       "num": "146",
       "slug": "noir-estate",
       "name": "Noir Estate",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1757,7 +1757,7 @@
       "num": "147",
       "slug": "agency-portfolio",
       "name": "Agency Portfolio",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1769,7 +1769,7 @@
       "num": "148",
       "slug": "product-launch",
       "name": "Product Launch",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1781,7 +1781,7 @@
       "num": "149",
       "slug": "boutique-hotel",
       "name": "Boutique Hotel",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1793,7 +1793,7 @@
       "num": "150",
       "slug": "lookbook-editorial",
       "name": "Lookbook Editorial",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -1805,7 +1805,7 @@
       "num": "151",
       "slug": "dark-dashboard",
       "name": "Dark Dashboard",
-      "tokens": 24,
+      "tokens": 34,
       "files": {
         "css": "tokens.all.css",
         "tailwind": "tailwind.theme.css",
@@ -3016,6 +3016,6 @@
   ],
   "counts": {
     "styles": 251,
-    "variables": 20
+    "variables": 34
   }
 }

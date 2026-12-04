@@ -5,8 +5,7 @@
   --surface: #262019; --surface-2: #2f2820;
   --ink: #e8dfce; --ink-soft: #b8ac97; --ink-faint: #8a7f6d;
   --accent: #b0863f; --accent-ink: #1b1714;
-  --line: rgba(176,134,63,.32);
-  --radius: 2px; --radius-lg: 4px;
+  --line: rgba(176,134,63,.32); --danger: #eb4131; --danger-ink: #0b0d10; --ok: #12b76a; --ok-ink: #0b0d10; --warn: #f79009; --warn-ink: #0b0d10; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 2px; --radius-lg: 4px;
   --shadow: 0 12px 32px rgba(0,0,0,.5); --shadow-hard: none;
   --font-display: "Cormorant Garamond", "EB Garamond", Georgia, serif;
   --font-body: "EB Garamond", Georgia, serif;

@@ -5,8 +5,7 @@
   --surface: linear-gradient(180deg, #ffffff, #d6ecff); --surface-2: #eaf6ff;
   --ink: #0d2b45; --ink-soft: #365a75; --ink-faint: #6e8da6;
   --accent: #2090d5; --accent-ink: #06243e;
-  --line: rgba(255,255,255,.85);
-  --radius: 14px; --radius-lg: 22px;
+  --line: rgba(255,255,255,.85); --danger: #d22519; --danger-ink: #ffffff; --ok: #007e35; --ok-ink: #ffffff; --warn: #b15000; --warn-ink: #ffffff; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 14px; --radius-lg: 22px;
   --shadow: 0 8px 20px rgba(47,155,224,.28), inset 0 1px 0 #ffffff;
   --shadow-hard: none;
   --font-display: "Segoe UI", "Frutiger", system-ui, sans-serif;

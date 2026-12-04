@@ -5,8 +5,7 @@
   --surface: #fbf8f2; --surface-2: #e9e2d5;
   --ink: #11100f; --ink-soft: #5a5349; --ink-faint: #847d6f;
   --accent: #c1121f; --accent-ink: #fbf8f2;
-  --line: #11100f;
-  --radius: 0px; --radius-lg: 0px;
+  --line: #11100f; --danger: #cf2015; --danger-ink: #ffffff; --ok: #007b33; --ok-ink: #ffffff; --warn: #af4d00; --warn-ink: #ffffff; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 0px; --radius-lg: 0px;
   --shadow: none; --shadow-hard: 6px 6px 0 #11100f;
   --font-display: "Archivo Black", "Inter", sans-serif;
   --font-body: "Jost", "Inter", sans-serif;

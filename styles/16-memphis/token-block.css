@@ -5,8 +5,7 @@
   --surface: #ffffff; --surface-2: #ffd400;
   --ink: #111111; --ink-soft: #3d3d3d; --ink-faint: #767676;
   --accent: #ff4e50; --accent-ink: #111111;
-  --line: #111111;
-  --radius: 10px; --radius-lg: 18px;
+  --line: #111111; --danger: #d92d20; --danger-ink: #ffffff; --ok: #00833a; --ok-ink: #ffffff; --warn: #b75600; --warn-ink: #ffffff; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;  --radius: 10px; --radius-lg: 18px;
   --shadow: 3px 3px 0 #111111; --shadow-hard: 0 0 0 #111111;
   --font-display: "Poppins", "Baloo 2", system-ui, sans-serif;
   --font-body: "Poppins", "Inter", system-ui, sans-serif;
