@@ -4,6 +4,7 @@ name: gates
 # old version was calling v5 scripts (motion, render-sections, export/react) and in v6
 # it was broken. The same command runs locally as well.
 on:
+  workflow_call:
   push:
     branches: [main]
   pull_request:

@@ -19,8 +19,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gates:
+    name: catalog gates
+    uses: ./.github/workflows/gates.yml
+
   build:
     name: site derle
+    needs: gates
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -38,6 +43,9 @@ jobs:
 
       - name: siteyi derle
         run: node kit/build-site.mjs --clean
+
+      - name: site smoke test
+        run: node kit/check-site.mjs --no-build
 
       - uses: actions/configure-pages@v5
 
