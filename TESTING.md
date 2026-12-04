@@ -61,6 +61,13 @@ In the built site card images are `thumbs/<dir>-01-page@640.webp`, the lightbox 
 the download link points at the original `styles/<dir>/shots/01-page.png`. `site-config.js` communicates
 this mapping to `gallery.js`.
 
+After deployment, the Pages workflow requests the landing page, gallery, catalog page, and a thumbnail
+from the URL exposed by `actions/deploy-pages`. Each request retries briefly and fails with its URL and
+HTTP status if the route does not return a successful response. To check manually, substitute the
+`page_url` shown on the deploy step (for example, `https://example.github.io/project/`) and request
+`/`, `/kit/gallery.html`, `/catalog.html`, and `/thumbs/01-minimalism-01-page@640.webp`; each should return
+HTTP 2xx.
+
 ## 4 · Gallery shortcuts
 
 | Key | Action |
