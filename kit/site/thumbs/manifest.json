@@ -12,6 +12,13 @@
       "variant": "640",
       "bytes": 45610
     },
+    "01-minimalism-01-page@1280.webp": {
+      "source": "01-minimalism/shots/01-page.png",
+      "sourceSha": "2a884fdd77139cb5dd3000206553f109c414639c4412582a51296fc39a1d7247",
+      "sourceBytes": 521139,
+      "variant": "1280",
+      "bytes": 141966
+    },
     "02-swiss-design-01-page@640.webp": {
       "source": "02-swiss-design/shots/01-page.png",
       "sourceSha": "acd057abb4e4b48bf602d2e129e7f6cace18c4d251c9c7ddcb5b62ac7047b01c",
@@ -26,33 +33,12 @@
       "variant": "1280",
       "bytes": 134142
     },
-    "01-minimalism-01-page@1280.webp": {
-      "source": "01-minimalism/shots/01-page.png",
-      "sourceSha": "2a884fdd77139cb5dd3000206553f109c414639c4412582a51296fc39a1d7247",
-      "sourceBytes": 521139,
-      "variant": "1280",
-      "bytes": 141966
-    },
     "03-editorial-design-01-page@640.webp": {
       "source": "03-editorial-design/shots/01-page.png",
       "sourceSha": "3905b46ac81e0a07cab52904d1b4a53acf222bb052cad9948ef8c63c7ae15123",
       "sourceBytes": 607810,
       "variant": "640",
       "bytes": 39036
-    },
-    "04-luxury-typography-01-page@1280.webp": {
-      "source": "04-luxury-typography/shots/01-page.png",
-      "sourceSha": "6cf3c3b872b8ee9879df65848bb7aaa800d6377aeb78229db54eb5248daa7edc",
-      "sourceBytes": 1028662,
-      "variant": "1280",
-      "bytes": 132294
-    },
-    "04-luxury-typography-01-page@640.webp": {
-      "source": "04-luxury-typography/shots/01-page.png",
-      "sourceSha": "6cf3c3b872b8ee9879df65848bb7aaa800d6377aeb78229db54eb5248daa7edc",
-      "sourceBytes": 1028662,
-      "variant": "640",
-      "bytes": 39830
     },
     "03-editorial-design-01-page@1280.webp": {
       "source": "03-editorial-design/shots/01-page.png",
@@ -61,12 +47,33 @@
       "variant": "1280",
       "bytes": 129020
     },
+    "04-luxury-typography-01-page@640.webp": {
+      "source": "04-luxury-typography/shots/01-page.png",
+      "sourceSha": "6cf3c3b872b8ee9879df65848bb7aaa800d6377aeb78229db54eb5248daa7edc",
+      "sourceBytes": 1028662,
+      "variant": "640",
+      "bytes": 39830
+    },
+    "04-luxury-typography-01-page@1280.webp": {
+      "source": "04-luxury-typography/shots/01-page.png",
+      "sourceSha": "6cf3c3b872b8ee9879df65848bb7aaa800d6377aeb78229db54eb5248daa7edc",
+      "sourceBytes": 1028662,
+      "variant": "1280",
+      "bytes": 132294
+    },
     "05-bento-grid-01-page@640.webp": {
       "source": "05-bento-grid/shots/01-page.png",
       "sourceSha": "c5646888d519efa01309e48c5d9528b2ff4b550510786b624eb3c57c51ee9707",
       "sourceBytes": 378889,
       "variant": "640",
       "bytes": 39892
+    },
+    "05-bento-grid-01-page@1280.webp": {
+      "source": "05-bento-grid/shots/01-page.png",
+      "sourceSha": "c5646888d519efa01309e48c5d9528b2ff4b550510786b624eb3c57c51ee9707",
+      "sourceBytes": 378889,
+      "variant": "1280",
+      "bytes": 128970
     },
     "06-japandi-01-page@640.webp": {
       "source": "06-japandi/shots/01-page.png",
@@ -82,26 +89,12 @@
       "variant": "1280",
       "bytes": 136702
     },
-    "05-bento-grid-01-page@1280.webp": {
-      "source": "05-bento-grid/shots/01-page.png",
-      "sourceSha": "c5646888d519efa01309e48c5d9528b2ff4b550510786b624eb3c57c51ee9707",
-      "sourceBytes": 378889,
-      "variant": "1280",
-      "bytes": 128970
-    },
     "07-wabi-sabi-01-page@640.webp": {
       "source": "07-wabi-sabi/shots/01-page.png",
       "sourceSha": "ffecc9eefa68e617b8fc64411bfd66ab0ff4d4422b79e91656db5beef637f726",
       "sourceBytes": 1515371,
       "variant": "640",
       "bytes": 43708
-    },
-    "09-liquid-glass-01-page@640.webp": {
-      "source": "09-liquid-glass/shots/01-page.png",
-      "sourceSha": "4facf724620af52e90e9c781df82ce2ec79ad3b63ab44259efb131f4aac1b822",
-      "sourceBytes": 1233984,
-      "variant": "640",
-      "bytes": 43982
     },
     "07-wabi-sabi-01-page@1280.webp": {
       "source": "07-wabi-sabi/shots/01-page.png",
@@ -110,13 +103,6 @@
       "variant": "1280",
       "bytes": 145920
     },
-    "08-glassmorphism-01-page@1280.webp": {
-      "source": "08-glassmorphism/shots/01-page.png",
-      "sourceSha": "033c3b7aefe3137a36f00b1030b653be1a6cf681b42ce2fd7bd6b77431a047db",
-      "sourceBytes": 3529276,
-      "variant": "1280",
-      "bytes": 126534
-    },
     "08-glassmorphism-01-page@640.webp": {
       "source": "08-glassmorphism/shots/01-page.png",
       "sourceSha": "033c3b7aefe3137a36f00b1030b653be1a6cf681b42ce2fd7bd6b77431a047db",
@@ -124,19 +110,26 @@
       "variant": "640",
       "bytes": 43238
     },
+    "08-glassmorphism-01-page@1280.webp": {
+      "source": "08-glassmorphism/shots/01-page.png",
+      "sourceSha": "033c3b7aefe3137a36f00b1030b653be1a6cf681b42ce2fd7bd6b77431a047db",
+      "sourceBytes": 3529276,
+      "variant": "1280",
+      "bytes": 126534
+    },
+    "09-liquid-glass-01-page@640.webp": {
+      "source": "09-liquid-glass/shots/01-page.png",
+      "sourceSha": "4facf724620af52e90e9c781df82ce2ec79ad3b63ab44259efb131f4aac1b822",
+      "sourceBytes": 1233984,
+      "variant": "640",
+      "bytes": 43982
+    },
     "09-liquid-glass-01-page@1280.webp": {
       "source": "09-liquid-glass/shots/01-page.png",
       "sourceSha": "4facf724620af52e90e9c781df82ce2ec79ad3b63ab44259efb131f4aac1b822",
       "sourceBytes": 1233984,
       "variant": "1280",
       "bytes": 125318
-    },
-    "100-fluid-simulation-01-page@640.webp": {
-      "source": "100-fluid-simulation/shots/01-page.png",
-      "sourceSha": "94240cdbf5875aee4da35727b592ef97daed061508d8bb31e9224f11b8a6eada",
-      "sourceBytes": 296288,
-      "variant": "640",
-      "bytes": 35608
     },
     "10-neumorphism-01-page@640.webp": {
       "source": "10-neumorphism/shots/01-page.png",
@@ -152,6 +145,13 @@
       "variant": "1280",
       "bytes": 111740
     },
+    "100-fluid-simulation-01-page@640.webp": {
+      "source": "100-fluid-simulation/shots/01-page.png",
+      "sourceSha": "94240cdbf5875aee4da35727b592ef97daed061508d8bb31e9224f11b8a6eada",
+      "sourceBytes": 296288,
+      "variant": "640",
+      "bytes": 35608
+    },
     "100-fluid-simulation-01-page@1280.webp": {
       "source": "100-fluid-simulation/shots/01-page.png",
       "sourceSha": "94240cdbf5875aee4da35727b592ef97daed061508d8bb31e9224f11b8a6eada",
@@ -166,13 +166,6 @@
       "variant": "640",
       "bytes": 29180
     },
-    "102-moire-field-01-page@640.webp": {
-      "source": "102-moire-field/shots/01-page.png",
-      "sourceSha": "ee619232c4b3827c34aaa981d434e289ac33ea927a8202df46850cad2a1a992b",
-      "sourceBytes": 589564,
-      "variant": "640",
-      "bytes": 59856
-    },
     "101-shadow-stage-01-page@1280.webp": {
       "source": "101-shadow-stage/shots/01-page.png",
       "sourceSha": "6a52b77ee6e6d32a1883d40494c551c7dc27e3a2cb003e00fea7e8d34e85dd66",
@@ -180,12 +173,12 @@
       "variant": "1280",
       "bytes": 96064
     },
-    "103-motion-trail-01-page@640.webp": {
-      "source": "103-motion-trail/shots/01-page.png",
-      "sourceSha": "98ef36723b1d320cba8a5413a162cd40d796afe6fa3774a1b0b955b65076f80b",
-      "sourceBytes": 228187,
+    "102-moire-field-01-page@640.webp": {
+      "source": "102-moire-field/shots/01-page.png",
+      "sourceSha": "ee619232c4b3827c34aaa981d434e289ac33ea927a8202df46850cad2a1a992b",
+      "sourceBytes": 589564,
       "variant": "640",
-      "bytes": 34296
+      "bytes": 59856
     },
     "102-moire-field-01-page@1280.webp": {
       "source": "102-moire-field/shots/01-page.png",
@@ -193,6 +186,13 @@
       "sourceBytes": 589564,
       "variant": "1280",
       "bytes": 292498
+    },
+    "103-motion-trail-01-page@640.webp": {
+      "source": "103-motion-trail/shots/01-page.png",
+      "sourceSha": "98ef36723b1d320cba8a5413a162cd40d796afe6fa3774a1b0b955b65076f80b",
+      "sourceBytes": 228187,
+      "variant": "640",
+      "bytes": 34296
     },
     "103-motion-trail-01-page@1280.webp": {
       "source": "103-motion-trail/shots/01-page.png",
@@ -207,13 +207,6 @@
       "sourceBytes": 945834,
       "variant": "640",
       "bytes": 33898
-    },
-    "106-voice-first-01-page@640.webp": {
-      "source": "106-voice-first/shots/01-page.png",
-      "sourceSha": "5cfe9f737adeebf211e75eca793e700f0d6534a72ba402eac93b29fa97be3f99",
-      "sourceBytes": 945180,
-      "variant": "640",
-      "bytes": 52580
     },
     "104-stepped-mechanism-01-page@1280.webp": {
       "source": "104-stepped-mechanism/shots/01-page.png",
@@ -235,6 +228,13 @@
       "sourceBytes": 1208875,
       "variant": "1280",
       "bytes": 233546
+    },
+    "106-voice-first-01-page@640.webp": {
+      "source": "106-voice-first/shots/01-page.png",
+      "sourceSha": "5cfe9f737adeebf211e75eca793e700f0d6534a72ba402eac93b29fa97be3f99",
+      "sourceBytes": 945180,
+      "variant": "640",
+      "bytes": 52580
     },
     "106-voice-first-01-page@1280.webp": {
       "source": "106-voice-first/shots/01-page.png",
@@ -264,20 +264,6 @@
       "variant": "640",
       "bytes": 35594
     },
-    "109-timeline-editor-01-page@640.webp": {
-      "source": "109-timeline-editor/shots/01-page.png",
-      "sourceSha": "68c8a1eb276f7a057deb924f5ea22d6c1e2f34ec94f1a0ff69270f28b4542731",
-      "sourceBytes": 1453595,
-      "variant": "640",
-      "bytes": 33304
-    },
-    "11-claymorphism-01-page@640.webp": {
-      "source": "11-claymorphism/shots/01-page.png",
-      "sourceSha": "fde66994b81b21f3f04df17e547e4af087b955aba24c7faa344b64e5f6892aa3",
-      "sourceBytes": 567109,
-      "variant": "640",
-      "bytes": 37868
-    },
     "108-command-palette-01-page@1280.webp": {
       "source": "108-command-palette/shots/01-page.png",
       "sourceSha": "daf1ed1c67a521f6d7d9a7103a8e6bbc08764b5c9034aee12f348cd21a7ab704",
@@ -285,12 +271,26 @@
       "variant": "1280",
       "bytes": 114088
     },
+    "109-timeline-editor-01-page@640.webp": {
+      "source": "109-timeline-editor/shots/01-page.png",
+      "sourceSha": "68c8a1eb276f7a057deb924f5ea22d6c1e2f34ec94f1a0ff69270f28b4542731",
+      "sourceBytes": 1453595,
+      "variant": "640",
+      "bytes": 33304
+    },
     "109-timeline-editor-01-page@1280.webp": {
       "source": "109-timeline-editor/shots/01-page.png",
       "sourceSha": "68c8a1eb276f7a057deb924f5ea22d6c1e2f34ec94f1a0ff69270f28b4542731",
       "sourceBytes": 1453595,
       "variant": "1280",
       "bytes": 127820
+    },
+    "11-claymorphism-01-page@640.webp": {
+      "source": "11-claymorphism/shots/01-page.png",
+      "sourceSha": "fde66994b81b21f3f04df17e547e4af087b955aba24c7faa344b64e5f6892aa3",
+      "sourceBytes": 567109,
+      "variant": "640",
+      "bytes": 37868
     },
     "11-claymorphism-01-page@1280.webp": {
       "source": "11-claymorphism/shots/01-page.png",
@@ -306,13 +306,6 @@
       "variant": "640",
       "bytes": 38196
     },
-    "111-step-wizard-01-page@640.webp": {
-      "source": "111-step-wizard/shots/01-page.png",
-      "sourceSha": "9af21fefcc000ea1030e6dc41cb024164146c8f1daf6a2e9e9a294ecc024d7f1",
-      "sourceBytes": 620210,
-      "variant": "640",
-      "bytes": 46132
-    },
     "110-kanban-flow-01-page@1280.webp": {
       "source": "110-kanban-flow/shots/01-page.png",
       "sourceSha": "51a57c22b1341b77df8bd5906b6c7787149048abff26261f3ba432d02478f591",
@@ -320,12 +313,12 @@
       "variant": "1280",
       "bytes": 131590
     },
-    "112-zero-ui-01-page@640.webp": {
-      "source": "112-zero-ui/shots/01-page.png",
-      "sourceSha": "58f83b93813bdb1520d6de2d8dfa1a1e94ce87fd6b37064c75c31e5f9c3d68f5",
-      "sourceBytes": 299278,
+    "111-step-wizard-01-page@640.webp": {
+      "source": "111-step-wizard/shots/01-page.png",
+      "sourceSha": "9af21fefcc000ea1030e6dc41cb024164146c8f1daf6a2e9e9a294ecc024d7f1",
+      "sourceBytes": 620210,
       "variant": "640",
-      "bytes": 36352
+      "bytes": 46132
     },
     "111-step-wizard-01-page@1280.webp": {
       "source": "111-step-wizard/shots/01-page.png",
@@ -333,6 +326,13 @@
       "sourceBytes": 620210,
       "variant": "1280",
       "bytes": 155562
+    },
+    "112-zero-ui-01-page@640.webp": {
+      "source": "112-zero-ui/shots/01-page.png",
+      "sourceSha": "58f83b93813bdb1520d6de2d8dfa1a1e94ce87fd6b37064c75c31e5f9c3d68f5",
+      "sourceBytes": 299278,
+      "variant": "640",
+      "bytes": 36352
     },
     "112-zero-ui-01-page@1280.webp": {
       "source": "112-zero-ui/shots/01-page.png",
@@ -362,6 +362,13 @@
       "variant": "640",
       "bytes": 31766
     },
+    "114-multiplayer-presence-01-page@1280.webp": {
+      "source": "114-multiplayer-presence/shots/01-page.png",
+      "sourceSha": "6023e7c88553f53cebb43942e87a2fad8279e1101f4f7b2be38e5fecef135641",
+      "sourceBytes": 343089,
+      "variant": "1280",
+      "bytes": 101118
+    },
     "115-keyboard-first-01-page@640.webp": {
       "source": "115-keyboard-first/shots/01-page.png",
       "sourceSha": "1a594d0fbeb05200265f8101a61264f9b668aa3d47dd0f5d863ef07526b248d4",
@@ -369,12 +376,12 @@
       "variant": "640",
       "bytes": 37782
     },
-    "114-multiplayer-presence-01-page@1280.webp": {
-      "source": "114-multiplayer-presence/shots/01-page.png",
-      "sourceSha": "6023e7c88553f53cebb43942e87a2fad8279e1101f4f7b2be38e5fecef135641",
-      "sourceBytes": 343089,
+    "115-keyboard-first-01-page@1280.webp": {
+      "source": "115-keyboard-first/shots/01-page.png",
+      "sourceSha": "1a594d0fbeb05200265f8101a61264f9b668aa3d47dd0f5d863ef07526b248d4",
+      "sourceBytes": 350304,
       "variant": "1280",
-      "bytes": 101118
+      "bytes": 125826
     },
     "116-kids-playground-01-page@640.webp": {
       "source": "116-kids-playground/shots/01-page.png",
@@ -390,26 +397,12 @@
       "variant": "1280",
       "bytes": 108312
     },
-    "115-keyboard-first-01-page@1280.webp": {
-      "source": "115-keyboard-first/shots/01-page.png",
-      "sourceSha": "1a594d0fbeb05200265f8101a61264f9b668aa3d47dd0f5d863ef07526b248d4",
-      "sourceBytes": 350304,
-      "variant": "1280",
-      "bytes": 125826
-    },
     "117-carnival-festival-01-page@640.webp": {
       "source": "117-carnival-festival/shots/01-page.png",
       "sourceSha": "54a05b135056d6404ee5d0e41b2353ee5ec58c3fe307889ac96bf3047caa83db",
       "sourceBytes": 336655,
       "variant": "640",
       "bytes": 47606
-    },
-    "119-arcade-8bit-01-page@640.webp": {
-      "source": "119-arcade-8bit/shots/01-page.png",
-      "sourceSha": "07ef38dbb4e21c77bf042c65d7f3ad45629d0b09dc3673db3981626e8e0bc7de",
-      "sourceBytes": 293597,
-      "variant": "640",
-      "bytes": 47898
     },
     "117-carnival-festival-01-page@1280.webp": {
       "source": "117-carnival-festival/shots/01-page.png",
@@ -431,6 +424,13 @@
       "sourceBytes": 378057,
       "variant": "1280",
       "bytes": 145106
+    },
+    "119-arcade-8bit-01-page@640.webp": {
+      "source": "119-arcade-8bit/shots/01-page.png",
+      "sourceSha": "07ef38dbb4e21c77bf042c65d7f3ad45629d0b09dc3673db3981626e8e0bc7de",
+      "sourceBytes": 293597,
+      "variant": "640",
+      "bytes": 47898
     },
     "119-arcade-8bit-01-page@1280.webp": {
       "source": "119-arcade-8bit/shots/01-page.png",
@@ -474,19 +474,19 @@
       "variant": "640",
       "bytes": 44278
     },
-    "122-collectible-card-01-page@640.webp": {
-      "source": "122-collectible-card/shots/01-page.png",
-      "sourceSha": "7553339c152665ba098a031c63b5d6aa5bc68af3b2086a30662e12ad043fe96f",
-      "sourceBytes": 570375,
-      "variant": "640",
-      "bytes": 38564
-    },
     "121-celebration-card-01-page@1280.webp": {
       "source": "121-celebration-card/shots/01-page.png",
       "sourceSha": "9e2fbc7466a830c1fb6e13e4d5b8eddb11467525b32ded933a9113f4bf1aa6a8",
       "sourceBytes": 877396,
       "variant": "1280",
       "bytes": 134094
+    },
+    "122-collectible-card-01-page@640.webp": {
+      "source": "122-collectible-card/shots/01-page.png",
+      "sourceSha": "7553339c152665ba098a031c63b5d6aa5bc68af3b2086a30662e12ad043fe96f",
+      "sourceBytes": 570375,
+      "variant": "640",
+      "bytes": 38564
     },
     "122-collectible-card-01-page@1280.webp": {
       "source": "122-collectible-card/shots/01-page.png",
@@ -558,19 +558,19 @@
       "variant": "640",
       "bytes": 40016
     },
-    "128-brass-copper-01-page@640.webp": {
-      "source": "128-brass-copper/shots/01-page.png",
-      "sourceSha": "583d2930bc8f6f9ebcdbab258141bf19914d48bd1e353f44cc9974680ceff9c2",
-      "sourceBytes": 1291347,
-      "variant": "640",
-      "bytes": 37750
-    },
     "127-silk-drape-01-page@1280.webp": {
       "source": "127-silk-drape/shots/01-page.png",
       "sourceSha": "c77e2c37e363433ccc8080ea0aa6149fb5c017797fed5a03c4d287dd682caea3",
       "sourceBytes": 743593,
       "variant": "1280",
       "bytes": 128364
+    },
+    "128-brass-copper-01-page@640.webp": {
+      "source": "128-brass-copper/shots/01-page.png",
+      "sourceSha": "583d2930bc8f6f9ebcdbab258141bf19914d48bd1e353f44cc9974680ceff9c2",
+      "sourceBytes": 1291347,
+      "variant": "640",
+      "bytes": 37750
     },
     "128-brass-copper-01-page@1280.webp": {
       "source": "128-brass-copper/shots/01-page.png",
@@ -600,19 +600,19 @@
       "variant": "640",
       "bytes": 52470
     },
-    "130-leather-craft-01-page@640.webp": {
-      "source": "130-leather-craft/shots/01-page.png",
-      "sourceSha": "2ae73d986d02a68b59a38921c3ddaa917e0e8d3826959cc3b1c4671cb0a207c0",
-      "sourceBytes": 1669222,
-      "variant": "640",
-      "bytes": 37166
-    },
     "13-neo-brutalism-01-page@1280.webp": {
       "source": "13-neo-brutalism/shots/01-page.png",
       "sourceSha": "6744880dc984e77064e8e544470cdd10ec4b4e3d9caeb7279992aeacbb95ff8f",
       "sourceBytes": 356158,
       "variant": "1280",
       "bytes": 153706
+    },
+    "130-leather-craft-01-page@640.webp": {
+      "source": "130-leather-craft/shots/01-page.png",
+      "sourceSha": "2ae73d986d02a68b59a38921c3ddaa917e0e8d3826959cc3b1c4671cb0a207c0",
+      "sourceBytes": 1669222,
+      "variant": "640",
+      "bytes": 37166
     },
     "130-leather-craft-01-page@1280.webp": {
       "source": "130-leather-craft/shots/01-page.png",
@@ -642,13 +642,6 @@
       "variant": "640",
       "bytes": 35452
     },
-    "133-letterpress-print-01-page@640.webp": {
-      "source": "133-letterpress-print/shots/01-page.png",
-      "sourceSha": "ee80bd3eac9e6eb870d114e239c51abceb86b60bffab991038585380d5cf85c6",
-      "sourceBytes": 769110,
-      "variant": "640",
-      "bytes": 39038
-    },
     "132-wood-joinery-01-page@1280.webp": {
       "source": "132-wood-joinery/shots/01-page.png",
       "sourceSha": "1a9241c69ea530e525800e942022399daf8d1ff39f9759a14f3b1ce040d8812c",
@@ -656,12 +649,12 @@
       "variant": "1280",
       "bytes": 114012
     },
-    "134-concrete-monolith-01-page@640.webp": {
-      "source": "134-concrete-monolith/shots/01-page.png",
-      "sourceSha": "133ab2d5c83b2888de559d759de22316575c2f77a3de744feb92656d9c1698ee",
-      "sourceBytes": 305542,
+    "133-letterpress-print-01-page@640.webp": {
+      "source": "133-letterpress-print/shots/01-page.png",
+      "sourceSha": "ee80bd3eac9e6eb870d114e239c51abceb86b60bffab991038585380d5cf85c6",
+      "sourceBytes": 769110,
       "variant": "640",
-      "bytes": 40260
+      "bytes": 39038
     },
     "133-letterpress-print-01-page@1280.webp": {
       "source": "133-letterpress-print/shots/01-page.png",
@@ -670,12 +663,19 @@
       "variant": "1280",
       "bytes": 125294
     },
-    "135-enamel-porcelain-01-page@1280.webp": {
-      "source": "135-enamel-porcelain/shots/01-page.png",
-      "sourceSha": "b3e8574ab9953aaf48d14554c2c5a53e79b9be5bda3cfb6fe12ea28bf177a30f",
-      "sourceBytes": 374510,
+    "134-concrete-monolith-01-page@640.webp": {
+      "source": "134-concrete-monolith/shots/01-page.png",
+      "sourceSha": "133ab2d5c83b2888de559d759de22316575c2f77a3de744feb92656d9c1698ee",
+      "sourceBytes": 305542,
+      "variant": "640",
+      "bytes": 40260
+    },
+    "134-concrete-monolith-01-page@1280.webp": {
+      "source": "134-concrete-monolith/shots/01-page.png",
+      "sourceSha": "133ab2d5c83b2888de559d759de22316575c2f77a3de744feb92656d9c1698ee",
+      "sourceBytes": 305542,
       "variant": "1280",
-      "bytes": 116286
+      "bytes": 120684
     },
     "135-enamel-porcelain-01-page@640.webp": {
       "source": "135-enamel-porcelain/shots/01-page.png",
@@ -684,19 +684,19 @@
       "variant": "640",
       "bytes": 35964
     },
+    "135-enamel-porcelain-01-page@1280.webp": {
+      "source": "135-enamel-porcelain/shots/01-page.png",
+      "sourceSha": "b3e8574ab9953aaf48d14554c2c5a53e79b9be5bda3cfb6fe12ea28bf177a30f",
+      "sourceBytes": 374510,
+      "variant": "1280",
+      "bytes": 116286
+    },
     "136-speculative-scifi-01-page@640.webp": {
       "source": "136-speculative-scifi/shots/01-page.png",
       "sourceSha": "cc4b4b0888083b336aa33e040fbce6e5cec7f50f2d2078972d4542d2a1c77bf7",
       "sourceBytes": 1652570,
       "variant": "640",
       "bytes": 45614
-    },
-    "134-concrete-monolith-01-page@1280.webp": {
-      "source": "134-concrete-monolith/shots/01-page.png",
-      "sourceSha": "133ab2d5c83b2888de559d759de22316575c2f77a3de744feb92656d9c1698ee",
-      "sourceBytes": 305542,
-      "variant": "1280",
-      "bytes": 120684
     },
     "136-speculative-scifi-01-page@1280.webp": {
       "source": "136-speculative-scifi/shots/01-page.png",
@@ -712,13 +712,6 @@
       "variant": "640",
       "bytes": 55620
     },
-    "138-agent-orchestration-01-page@640.webp": {
-      "source": "138-agent-orchestration/shots/01-page.png",
-      "sourceSha": "4eff7921a0f5aa26fd6f5f92237184b628fc6db6cb32e89e0a3de00bae182282",
-      "sourceBytes": 331344,
-      "variant": "640",
-      "bytes": 37492
-    },
     "137-volumetric-data-01-page@1280.webp": {
       "source": "137-volumetric-data/shots/01-page.png",
       "sourceSha": "f9bcbfb6e9cfa086481311fea5a592136c85e7dccde858d539bcbf038a713bca",
@@ -726,19 +719,12 @@
       "variant": "1280",
       "bytes": 374812
     },
-    "139-bio-synthetic-01-page@1280.webp": {
-      "source": "139-bio-synthetic/shots/01-page.png",
-      "sourceSha": "ee54af5f6935bc9bfe9746a942012c992077fbf26101a797c9b2188a814b5ab0",
-      "sourceBytes": 2704461,
-      "variant": "1280",
-      "bytes": 221284
-    },
-    "139-bio-synthetic-01-page@640.webp": {
-      "source": "139-bio-synthetic/shots/01-page.png",
-      "sourceSha": "ee54af5f6935bc9bfe9746a942012c992077fbf26101a797c9b2188a814b5ab0",
-      "sourceBytes": 2704461,
+    "138-agent-orchestration-01-page@640.webp": {
+      "source": "138-agent-orchestration/shots/01-page.png",
+      "sourceSha": "4eff7921a0f5aa26fd6f5f92237184b628fc6db6cb32e89e0a3de00bae182282",
+      "sourceBytes": 331344,
       "variant": "640",
-      "bytes": 49830
+      "bytes": 37492
     },
     "138-agent-orchestration-01-page@1280.webp": {
       "source": "138-agent-orchestration/shots/01-page.png",
@@ -747,26 +733,26 @@
       "variant": "1280",
       "bytes": 125026
     },
+    "139-bio-synthetic-01-page@640.webp": {
+      "source": "139-bio-synthetic/shots/01-page.png",
+      "sourceSha": "ee54af5f6935bc9bfe9746a942012c992077fbf26101a797c9b2188a814b5ab0",
+      "sourceBytes": 2704461,
+      "variant": "640",
+      "bytes": 49830
+    },
+    "139-bio-synthetic-01-page@1280.webp": {
+      "source": "139-bio-synthetic/shots/01-page.png",
+      "sourceSha": "ee54af5f6935bc9bfe9746a942012c992077fbf26101a797c9b2188a814b5ab0",
+      "sourceBytes": 2704461,
+      "variant": "1280",
+      "bytes": 221284
+    },
     "14-anti-design-01-page@640.webp": {
       "source": "14-anti-design/shots/01-page.png",
       "sourceSha": "cdc08c58e71c279e8062ed41d51dc2fde6d8f00839ace47c5c639615ecc055a7",
       "sourceBytes": 1111637,
       "variant": "640",
       "bytes": 49172
-    },
-    "140-nanotech-01-page@640.webp": {
-      "source": "140-nanotech/shots/01-page.png",
-      "sourceSha": "2bac118ac9d0ab7885c89dd2f021ebe04e6e37484f0a6de162eb6b4571a8d600",
-      "sourceBytes": 1266364,
-      "variant": "640",
-      "bytes": 43154
-    },
-    "141-planetary-service-01-page@640.webp": {
-      "source": "141-planetary-service/shots/01-page.png",
-      "sourceSha": "da310c3ab547030d8d9cb03b6ff453d6a2b053aadfae836e89fe191452b5f737",
-      "sourceBytes": 928991,
-      "variant": "640",
-      "bytes": 41712
     },
     "14-anti-design-01-page@1280.webp": {
       "source": "14-anti-design/shots/01-page.png",
@@ -775,12 +761,33 @@
       "variant": "1280",
       "bytes": 145362
     },
+    "140-nanotech-01-page@640.webp": {
+      "source": "140-nanotech/shots/01-page.png",
+      "sourceSha": "2bac118ac9d0ab7885c89dd2f021ebe04e6e37484f0a6de162eb6b4571a8d600",
+      "sourceBytes": 1266364,
+      "variant": "640",
+      "bytes": 43154
+    },
     "140-nanotech-01-page@1280.webp": {
       "source": "140-nanotech/shots/01-page.png",
       "sourceSha": "2bac118ac9d0ab7885c89dd2f021ebe04e6e37484f0a6de162eb6b4571a8d600",
       "sourceBytes": 1266364,
       "variant": "1280",
       "bytes": 265612
+    },
+    "141-planetary-service-01-page@640.webp": {
+      "source": "141-planetary-service/shots/01-page.png",
+      "sourceSha": "da310c3ab547030d8d9cb03b6ff453d6a2b053aadfae836e89fe191452b5f737",
+      "sourceBytes": 928991,
+      "variant": "640",
+      "bytes": 41712
+    },
+    "141-planetary-service-01-page@1280.webp": {
+      "source": "141-planetary-service/shots/01-page.png",
+      "sourceSha": "da310c3ab547030d8d9cb03b6ff453d6a2b053aadfae836e89fe191452b5f737",
+      "sourceBytes": 928991,
+      "variant": "1280",
+      "bytes": 128964
     },
     "142-quantum-lab-01-page@640.webp": {
       "source": "142-quantum-lab/shots/01-page.png",
@@ -796,13 +803,6 @@
       "variant": "1280",
       "bytes": 139332
     },
-    "141-planetary-service-01-page@1280.webp": {
-      "source": "141-planetary-service/shots/01-page.png",
-      "sourceSha": "da310c3ab547030d8d9cb03b6ff453d6a2b053aadfae836e89fe191452b5f737",
-      "sourceBytes": 928991,
-      "variant": "1280",
-      "bytes": 128964
-    },
     "143-retro-future-01-page@640.webp": {
       "source": "143-retro-future/shots/01-page.png",
       "sourceSha": "57ee0b47fc0b45069316aa764ebd2225cc7cd4621dfd0654fd6d18385a9f1677",
@@ -817,13 +817,6 @@
       "variant": "1280",
       "bytes": 143956
     },
-    "145-zero-gravity-01-page@640.webp": {
-      "source": "145-zero-gravity/shots/01-page.png",
-      "sourceSha": "89e4e84af3af9f66d41d285d3beeba970578660af2d6bb5d8130c1dbcad0cd4d",
-      "sourceBytes": 549468,
-      "variant": "640",
-      "bytes": 37800
-    },
     "144-virtual-engine-01-page@640.webp": {
       "source": "144-virtual-engine/shots/01-page.png",
       "sourceSha": "fa8191093ecd3d497125a0cd7a63ba9ab462a33b59f946579acd5a6c4435380b",
@@ -837,6 +830,13 @@
       "sourceBytes": 994630,
       "variant": "1280",
       "bytes": 128162
+    },
+    "145-zero-gravity-01-page@640.webp": {
+      "source": "145-zero-gravity/shots/01-page.png",
+      "sourceSha": "89e4e84af3af9f66d41d285d3beeba970578660af2d6bb5d8130c1dbcad0cd4d",
+      "sourceBytes": 549468,
+      "variant": "640",
+      "bytes": 37800
     },
     "145-zero-gravity-01-page@1280.webp": {
       "source": "145-zero-gravity/shots/01-page.png",
@@ -866,13 +866,6 @@
       "variant": "640",
       "bytes": 44278
     },
-    "148-product-launch-01-page@640.webp": {
-      "source": "148-product-launch/shots/01-page.png",
-      "sourceSha": "4dfb38ce80051924677f6fd31e465cd50579fb41a17d8078bd683b60035deb66",
-      "sourceBytes": 932700,
-      "variant": "640",
-      "bytes": 43264
-    },
     "147-agency-portfolio-01-page@1280.webp": {
       "source": "147-agency-portfolio/shots/01-page.png",
       "sourceSha": "6f9c53449d1d4928429b3396774c1785228be22d7305608754a8ca72570fd0d4",
@@ -880,12 +873,12 @@
       "variant": "1280",
       "bytes": 133176
     },
-    "149-boutique-hotel-01-page@640.webp": {
-      "source": "149-boutique-hotel/shots/01-page.png",
-      "sourceSha": "0b4681f4e679d65124470be72362e6ecdbd635fb64f0a849e418cf99db9ab4c4",
-      "sourceBytes": 1188529,
+    "148-product-launch-01-page@640.webp": {
+      "source": "148-product-launch/shots/01-page.png",
+      "sourceSha": "4dfb38ce80051924677f6fd31e465cd50579fb41a17d8078bd683b60035deb66",
+      "sourceBytes": 932700,
       "variant": "640",
-      "bytes": 41648
+      "bytes": 43264
     },
     "148-product-launch-01-page@1280.webp": {
       "source": "148-product-launch/shots/01-page.png",
@@ -894,12 +887,19 @@
       "variant": "1280",
       "bytes": 136046
     },
-    "15-acid-graphics-01-page@1280.webp": {
-      "source": "15-acid-graphics/shots/01-page.png",
-      "sourceSha": "800e95e1efe2f4ede4d8b65e1e31b224a5e82ceec2f971e308ead1ee37809961",
-      "sourceBytes": 2020604,
+    "149-boutique-hotel-01-page@640.webp": {
+      "source": "149-boutique-hotel/shots/01-page.png",
+      "sourceSha": "0b4681f4e679d65124470be72362e6ecdbd635fb64f0a849e418cf99db9ab4c4",
+      "sourceBytes": 1188529,
+      "variant": "640",
+      "bytes": 41648
+    },
+    "149-boutique-hotel-01-page@1280.webp": {
+      "source": "149-boutique-hotel/shots/01-page.png",
+      "sourceSha": "0b4681f4e679d65124470be72362e6ecdbd635fb64f0a849e418cf99db9ab4c4",
+      "sourceBytes": 1188529,
       "variant": "1280",
-      "bytes": 183772
+      "bytes": 140598
     },
     "15-acid-graphics-01-page@640.webp": {
       "source": "15-acid-graphics/shots/01-page.png",
@@ -908,12 +908,12 @@
       "variant": "640",
       "bytes": 52988
     },
-    "149-boutique-hotel-01-page@1280.webp": {
-      "source": "149-boutique-hotel/shots/01-page.png",
-      "sourceSha": "0b4681f4e679d65124470be72362e6ecdbd635fb64f0a849e418cf99db9ab4c4",
-      "sourceBytes": 1188529,
+    "15-acid-graphics-01-page@1280.webp": {
+      "source": "15-acid-graphics/shots/01-page.png",
+      "sourceSha": "800e95e1efe2f4ede4d8b65e1e31b224a5e82ceec2f971e308ead1ee37809961",
+      "sourceBytes": 2020604,
       "variant": "1280",
-      "bytes": 140598
+      "bytes": 183772
     },
     "150-lookbook-editorial-01-page@640.webp": {
       "source": "150-lookbook-editorial/shots/01-page.png",
@@ -929,13 +929,6 @@
       "variant": "1280",
       "bytes": 127234
     },
-    "152-game-hud-01-page@640.webp": {
-      "source": "152-game-hud/shots/01-page.png",
-      "sourceSha": "fd61ac76cf9bf67092da4c7dc1825d98557f3633c5f00c919d22aaf2843766b6",
-      "sourceBytes": 294313,
-      "variant": "640",
-      "bytes": 39930
-    },
     "151-dark-dashboard-01-page@640.webp": {
       "source": "151-dark-dashboard/shots/01-page.png",
       "sourceSha": "f36713ef2065bc54de9949e909b10b022d0b1c9019f44eeab6dcde54af0dd52e",
@@ -950,12 +943,12 @@
       "variant": "1280",
       "bytes": 142918
     },
-    "153-game-racing-01-page@640.webp": {
-      "source": "153-game-racing/shots/01-page.png",
-      "sourceSha": "2ce3b1b6ba20106ee0a61d93f22f636db6251fb5e73e9863dc28103ccc63c3ff",
-      "sourceBytes": 320502,
+    "152-game-hud-01-page@640.webp": {
+      "source": "152-game-hud/shots/01-page.png",
+      "sourceSha": "fd61ac76cf9bf67092da4c7dc1825d98557f3633c5f00c919d22aaf2843766b6",
+      "sourceBytes": 294313,
       "variant": "640",
-      "bytes": 40294
+      "bytes": 39930
     },
     "152-game-hud-01-page@1280.webp": {
       "source": "152-game-hud/shots/01-page.png",
@@ -964,12 +957,12 @@
       "variant": "1280",
       "bytes": 124468
     },
-    "154-game-fantasy-rpg-01-page@640.webp": {
-      "source": "154-game-fantasy-rpg/shots/01-page.png",
-      "sourceSha": "e0b8203c0bcd418a920184b94e7503dfcb6fae9c150860a622a426453b0d8a80",
-      "sourceBytes": 393937,
+    "153-game-racing-01-page@640.webp": {
+      "source": "153-game-racing/shots/01-page.png",
+      "sourceSha": "2ce3b1b6ba20106ee0a61d93f22f636db6251fb5e73e9863dc28103ccc63c3ff",
+      "sourceBytes": 320502,
       "variant": "640",
-      "bytes": 40562
+      "bytes": 40294
     },
     "153-game-racing-01-page@1280.webp": {
       "source": "153-game-racing/shots/01-page.png",
@@ -978,12 +971,12 @@
       "variant": "1280",
       "bytes": 122680
     },
-    "155-game-sci-fi-cockpit-01-page@1280.webp": {
-      "source": "155-game-sci-fi-cockpit/shots/01-page.png",
-      "sourceSha": "4755d61a789a61cefdcb6e206c1e2161d5d62187ad8781d4d91c03f05ded0950",
-      "sourceBytes": 290815,
-      "variant": "1280",
-      "bytes": 126346
+    "154-game-fantasy-rpg-01-page@640.webp": {
+      "source": "154-game-fantasy-rpg/shots/01-page.png",
+      "sourceSha": "e0b8203c0bcd418a920184b94e7503dfcb6fae9c150860a622a426453b0d8a80",
+      "sourceBytes": 393937,
+      "variant": "640",
+      "bytes": 40562
     },
     "154-game-fantasy-rpg-01-page@1280.webp": {
       "source": "154-game-fantasy-rpg/shots/01-page.png",
@@ -998,6 +991,13 @@
       "sourceBytes": 290815,
       "variant": "640",
       "bytes": 44270
+    },
+    "155-game-sci-fi-cockpit-01-page@1280.webp": {
+      "source": "155-game-sci-fi-cockpit/shots/01-page.png",
+      "sourceSha": "4755d61a789a61cefdcb6e206c1e2161d5d62187ad8781d4d91c03f05ded0950",
+      "sourceBytes": 290815,
+      "variant": "1280",
+      "bytes": 126346
     },
     "156-game-retro-console-01-page@640.webp": {
       "source": "156-game-retro-console/shots/01-page.png",
@@ -1048,19 +1048,19 @@
       "variant": "640",
       "bytes": 42688
     },
-    "16-memphis-01-page@640.webp": {
-      "source": "16-memphis/shots/01-page.png",
-      "sourceSha": "55a0a407b5719f06886896231d73ea65bee7253d8cb231339bc9a72bf8571747",
-      "sourceBytes": 381424,
-      "variant": "640",
-      "bytes": 53748
-    },
     "159-game-card-tcg-01-page@1280.webp": {
       "source": "159-game-card-tcg/shots/01-page.png",
       "sourceSha": "b020e4e720573e3d7ff3e9ea4c5a7549107cad69fbcfb18c2c1508bab01d7b15",
       "sourceBytes": 384699,
       "variant": "1280",
       "bytes": 135344
+    },
+    "16-memphis-01-page@640.webp": {
+      "source": "16-memphis/shots/01-page.png",
+      "sourceSha": "55a0a407b5719f06886896231d73ea65bee7253d8cb231339bc9a72bf8571747",
+      "sourceBytes": 381424,
+      "variant": "640",
+      "bytes": 53748
     },
     "16-memphis-01-page@1280.webp": {
       "source": "16-memphis/shots/01-page.png",
@@ -1076,19 +1076,19 @@
       "variant": "640",
       "bytes": 43524
     },
-    "161-game-mobile-casual-01-page@640.webp": {
-      "source": "161-game-mobile-casual/shots/01-page.png",
-      "sourceSha": "9ddc6ac46a61716c77e58626880d2e5fe18c522959f4dc2eb33b79c8ad66c4d2",
-      "sourceBytes": 366298,
-      "variant": "640",
-      "bytes": 40952
-    },
     "160-game-survival-craft-01-page@1280.webp": {
       "source": "160-game-survival-craft/shots/01-page.png",
       "sourceSha": "251244d15c49086e11fe8e7274f3ebdba702782dd67e70d0a784260961a376c3",
       "sourceBytes": 595480,
       "variant": "1280",
       "bytes": 138808
+    },
+    "161-game-mobile-casual-01-page@640.webp": {
+      "source": "161-game-mobile-casual/shots/01-page.png",
+      "sourceSha": "9ddc6ac46a61716c77e58626880d2e5fe18c522959f4dc2eb33b79c8ad66c4d2",
+      "sourceBytes": 366298,
+      "variant": "640",
+      "bytes": 40952
     },
     "161-game-mobile-casual-01-page@1280.webp": {
       "source": "161-game-mobile-casual/shots/01-page.png",
@@ -1104,12 +1104,12 @@
       "variant": "640",
       "bytes": 39538
     },
-    "163-game-racing-neon-01-page@1280.webp": {
-      "source": "163-game-racing-neon/shots/01-page.png",
-      "sourceSha": "216aa4a2bb6038c8b3098d4ebc6d7bff3bbee43d49f14f523bcf6286cd18205e",
-      "sourceBytes": 306556,
+    "162-game-horror-occult-01-page@1280.webp": {
+      "source": "162-game-horror-occult/shots/01-page.png",
+      "sourceSha": "ef021d97e1de18046798b1f979f4af555a83dc441a59590599d57f80191f282e",
+      "sourceBytes": 806367,
       "variant": "1280",
-      "bytes": 131920
+      "bytes": 130196
     },
     "163-game-racing-neon-01-page@640.webp": {
       "source": "163-game-racing-neon/shots/01-page.png",
@@ -1118,12 +1118,12 @@
       "variant": "640",
       "bytes": 43474
     },
-    "162-game-horror-occult-01-page@1280.webp": {
-      "source": "162-game-horror-occult/shots/01-page.png",
-      "sourceSha": "ef021d97e1de18046798b1f979f4af555a83dc441a59590599d57f80191f282e",
-      "sourceBytes": 806367,
+    "163-game-racing-neon-01-page@1280.webp": {
+      "source": "163-game-racing-neon/shots/01-page.png",
+      "sourceSha": "216aa4a2bb6038c8b3098d4ebc6d7bff3bbee43d49f14f523bcf6286cd18205e",
+      "sourceBytes": 306556,
       "variant": "1280",
-      "bytes": 130196
+      "bytes": 131920
     },
     "164-game-strategy-map-01-page@640.webp": {
       "source": "164-game-strategy-map/shots/01-page.png",
@@ -1153,13 +1153,6 @@
       "variant": "1280",
       "bytes": 126592
     },
-    "167-game-stealth-tactical-01-page@640.webp": {
-      "source": "167-game-stealth-tactical/shots/01-page.png",
-      "sourceSha": "e43021ac12fdc1a27b57c5f23d6b89bf54e72a6376f48c722450f60111eca6b6",
-      "sourceBytes": 291471,
-      "variant": "640",
-      "bytes": 38082
-    },
     "166-game-arcade-cabinet-01-page@640.webp": {
       "source": "166-game-arcade-cabinet/shots/01-page.png",
       "sourceSha": "a09e92fecd5ae91111665b0dc467c174d9882353946268f22fd309f954482f21",
@@ -1173,6 +1166,13 @@
       "sourceBytes": 328546,
       "variant": "1280",
       "bytes": 147230
+    },
+    "167-game-stealth-tactical-01-page@640.webp": {
+      "source": "167-game-stealth-tactical/shots/01-page.png",
+      "sourceSha": "e43021ac12fdc1a27b57c5f23d6b89bf54e72a6376f48c722450f60111eca6b6",
+      "sourceBytes": 291471,
+      "variant": "640",
+      "bytes": 38082
     },
     "167-game-stealth-tactical-01-page@1280.webp": {
       "source": "167-game-stealth-tactical/shots/01-page.png",
@@ -1188,19 +1188,19 @@
       "variant": "640",
       "bytes": 42070
     },
-    "169-game-mmo-guild-01-page@640.webp": {
-      "source": "169-game-mmo-guild/shots/01-page.png",
-      "sourceSha": "d2e689cfa268e39b93cc5411bcdac4a205d6731e0c2b658ee5a4e6b3e838d4ba",
-      "sourceBytes": 376595,
-      "variant": "640",
-      "bytes": 43462
-    },
     "168-game-puzzle-light-01-page@1280.webp": {
       "source": "168-game-puzzle-light/shots/01-page.png",
       "sourceSha": "fe4b3afb5af131357e8ca84ac25a30a2d4275eb34cd16bd835eda807040983f4",
       "sourceBytes": 366471,
       "variant": "1280",
       "bytes": 130670
+    },
+    "169-game-mmo-guild-01-page@640.webp": {
+      "source": "169-game-mmo-guild/shots/01-page.png",
+      "sourceSha": "d2e689cfa268e39b93cc5411bcdac4a205d6731e0c2b658ee5a4e6b3e838d4ba",
+      "sourceBytes": 376595,
+      "variant": "640",
+      "bytes": 43462
     },
     "169-game-mmo-guild-01-page@1280.webp": {
       "source": "169-game-mmo-guild/shots/01-page.png",
@@ -1216,6 +1216,13 @@
       "variant": "640",
       "bytes": 62990
     },
+    "17-maximalism-01-page@1280.webp": {
+      "source": "17-maximalism/shots/01-page.png",
+      "sourceSha": "2b2ea631ed0a8cdd6d9ba135bc4f45ef2aa7d884de1ec9cb2182a5aafcaf4732",
+      "sourceBytes": 2053695,
+      "variant": "1280",
+      "bytes": 209184
+    },
     "170-game-franchise-sports-01-page@640.webp": {
       "source": "170-game-franchise-sports/shots/01-page.png",
       "sourceSha": "1de974d61947093ae054515565c6e90c7b36e92277624da404c6398350204c20",
@@ -1229,13 +1236,6 @@
       "sourceBytes": 338817,
       "variant": "1280",
       "bytes": 126944
-    },
-    "17-maximalism-01-page@1280.webp": {
-      "source": "17-maximalism/shots/01-page.png",
-      "sourceSha": "2b2ea631ed0a8cdd6d9ba135bc4f45ef2aa7d884de1ec9cb2182a5aafcaf4732",
-      "sourceBytes": 2053695,
-      "variant": "1280",
-      "bytes": 209184
     },
     "171-game-pinball-neon-01-page@640.webp": {
       "source": "171-game-pinball-neon/shots/01-page.png",
@@ -1258,19 +1258,19 @@
       "variant": "640",
       "bytes": 38128
     },
-    "173-finops-cost-01-page@640.webp": {
-      "source": "173-finops-cost/shots/01-page.png",
-      "sourceSha": "824cd106f67ed2a3c7b3191462f7b3fe0b20a9f98ee240045405623d58a180af",
-      "sourceBytes": 346073,
-      "variant": "640",
-      "bytes": 42898
-    },
     "172-incident-response-01-page@1280.webp": {
       "source": "172-incident-response/shots/01-page.png",
       "sourceSha": "3d059f104051bdf129cfa0c573c5e8599adc3532d36c250038258e088f66c502",
       "sourceBytes": 265370,
       "variant": "1280",
       "bytes": 116072
+    },
+    "173-finops-cost-01-page@640.webp": {
+      "source": "173-finops-cost/shots/01-page.png",
+      "sourceSha": "824cd106f67ed2a3c7b3191462f7b3fe0b20a9f98ee240045405623d58a180af",
+      "sourceBytes": 346073,
+      "variant": "640",
+      "bytes": 42898
     },
     "173-finops-cost-01-page@1280.webp": {
       "source": "173-finops-cost/shots/01-page.png",
@@ -1286,13 +1286,6 @@
       "variant": "640",
       "bytes": 38074
     },
-    "175-fraud-review-01-page@640.webp": {
-      "source": "175-fraud-review/shots/01-page.png",
-      "sourceSha": "5cddd2e3e4f74823895738bc310c98083e0e0d20ab83615022271b73f50bf0d2",
-      "sourceBytes": 293832,
-      "variant": "640",
-      "bytes": 31730
-    },
     "174-fleet-dispatch-01-page@1280.webp": {
       "source": "174-fleet-dispatch/shots/01-page.png",
       "sourceSha": "2bdd625d74536ac2095a4608155b1b44182c00db71def936064ab08a2438aeba",
@@ -1300,12 +1293,12 @@
       "variant": "1280",
       "bytes": 121188
     },
-    "176-slo-budget-01-page@640.webp": {
-      "source": "176-slo-budget/shots/01-page.png",
-      "sourceSha": "9c7a58415341c1d28c30f93b16f7b0b89b60607d1036d63292bec55201c33d43",
-      "sourceBytes": 333605,
+    "175-fraud-review-01-page@640.webp": {
+      "source": "175-fraud-review/shots/01-page.png",
+      "sourceSha": "5cddd2e3e4f74823895738bc310c98083e0e0d20ab83615022271b73f50bf0d2",
+      "sourceBytes": 293832,
       "variant": "640",
-      "bytes": 40210
+      "bytes": 31730
     },
     "175-fraud-review-01-page@1280.webp": {
       "source": "175-fraud-review/shots/01-page.png",
@@ -1314,12 +1307,12 @@
       "variant": "1280",
       "bytes": 99572
     },
-    "177-data-lineage-01-page@640.webp": {
-      "source": "177-data-lineage/shots/01-page.png",
-      "sourceSha": "606a9f085e6df8c6abfd796909a8090d4edf879b79ad2010674335d073725980",
-      "sourceBytes": 317779,
+    "176-slo-budget-01-page@640.webp": {
+      "source": "176-slo-budget/shots/01-page.png",
+      "sourceSha": "9c7a58415341c1d28c30f93b16f7b0b89b60607d1036d63292bec55201c33d43",
+      "sourceBytes": 333605,
       "variant": "640",
-      "bytes": 38966
+      "bytes": 40210
     },
     "176-slo-budget-01-page@1280.webp": {
       "source": "176-slo-budget/shots/01-page.png",
@@ -1328,12 +1321,19 @@
       "variant": "1280",
       "bytes": 132074
     },
-    "178-access-audit-01-page@1280.webp": {
-      "source": "178-access-audit/shots/01-page.png",
-      "sourceSha": "94312c0b885b0c12d3bb74ff403f9c524851b66d17693f66f5011fb96d72c947",
-      "sourceBytes": 303611,
+    "177-data-lineage-01-page@640.webp": {
+      "source": "177-data-lineage/shots/01-page.png",
+      "sourceSha": "606a9f085e6df8c6abfd796909a8090d4edf879b79ad2010674335d073725980",
+      "sourceBytes": 317779,
+      "variant": "640",
+      "bytes": 38966
+    },
+    "177-data-lineage-01-page@1280.webp": {
+      "source": "177-data-lineage/shots/01-page.png",
+      "sourceSha": "606a9f085e6df8c6abfd796909a8090d4edf879b79ad2010674335d073725980",
+      "sourceBytes": 317779,
       "variant": "1280",
-      "bytes": 118506
+      "bytes": 123074
     },
     "178-access-audit-01-page@640.webp": {
       "source": "178-access-audit/shots/01-page.png",
@@ -1342,12 +1342,12 @@
       "variant": "640",
       "bytes": 37146
     },
-    "177-data-lineage-01-page@1280.webp": {
-      "source": "177-data-lineage/shots/01-page.png",
-      "sourceSha": "606a9f085e6df8c6abfd796909a8090d4edf879b79ad2010674335d073725980",
-      "sourceBytes": 317779,
+    "178-access-audit-01-page@1280.webp": {
+      "source": "178-access-audit/shots/01-page.png",
+      "sourceSha": "94312c0b885b0c12d3bb74ff403f9c524851b66d17693f66f5011fb96d72c947",
+      "sourceBytes": 303611,
       "variant": "1280",
-      "bytes": 123074
+      "bytes": 118506
     },
     "179-release-train-01-page@640.webp": {
       "source": "179-release-train/shots/01-page.png",
@@ -1363,13 +1363,6 @@
       "variant": "1280",
       "bytes": 127042
     },
-    "180-support-inbox-01-page@640.webp": {
-      "source": "180-support-inbox/shots/01-page.png",
-      "sourceSha": "91925df02c470d674cd3b327aeac455709cb63b7f76b165ef598683c0d3297c9",
-      "sourceBytes": 305109,
-      "variant": "640",
-      "bytes": 37386
-    },
     "18-dopamine-ui-01-page@640.webp": {
       "source": "18-dopamine-ui/shots/01-page.png",
       "sourceSha": "eb71780918b872dbdaf609fdbee1b0ba9537c4d1b87593bc7ea004fedfb0f570",
@@ -1383,6 +1376,13 @@
       "sourceBytes": 432306,
       "variant": "1280",
       "bytes": 149526
+    },
+    "180-support-inbox-01-page@640.webp": {
+      "source": "180-support-inbox/shots/01-page.png",
+      "sourceSha": "91925df02c470d674cd3b327aeac455709cb63b7f76b165ef598683c0d3297c9",
+      "sourceBytes": 305109,
+      "variant": "640",
+      "bytes": 37386
     },
     "180-support-inbox-01-page@1280.webp": {
       "source": "180-support-inbox/shots/01-page.png",
@@ -1398,13 +1398,6 @@
       "variant": "640",
       "bytes": 42868
     },
-    "182-grocery-delivery-01-page@640.webp": {
-      "source": "182-grocery-delivery/shots/01-page.png",
-      "sourceSha": "8ddb49aa6c59535c9bf4c15f3d7aa085d0039efff6e988c2e186f6bfdb652ea8",
-      "sourceBytes": 378406,
-      "variant": "640",
-      "bytes": 39106
-    },
     "181-regulatory-report-01-page@1280.webp": {
       "source": "181-regulatory-report/shots/01-page.png",
       "sourceSha": "3ee240074b81030bbc45f228059e4f4d85754ecc975cb6f6ccfea3b1793b92ae",
@@ -1412,12 +1405,12 @@
       "variant": "1280",
       "bytes": 142818
     },
-    "183-marketplace-multi-01-page@1280.webp": {
-      "source": "183-marketplace-multi/shots/01-page.png",
-      "sourceSha": "1bf57b795a8f576821132d100b313350d7e83c290723dedf3d9b073ada0d76a4",
-      "sourceBytes": 371579,
-      "variant": "1280",
-      "bytes": 131658
+    "182-grocery-delivery-01-page@640.webp": {
+      "source": "182-grocery-delivery/shots/01-page.png",
+      "sourceSha": "8ddb49aa6c59535c9bf4c15f3d7aa085d0039efff6e988c2e186f6bfdb652ea8",
+      "sourceBytes": 378406,
+      "variant": "640",
+      "bytes": 39106
     },
     "182-grocery-delivery-01-page@1280.webp": {
       "source": "182-grocery-delivery/shots/01-page.png",
@@ -1432,6 +1425,13 @@
       "sourceBytes": 371579,
       "variant": "640",
       "bytes": 40838
+    },
+    "183-marketplace-multi-01-page@1280.webp": {
+      "source": "183-marketplace-multi/shots/01-page.png",
+      "sourceSha": "1bf57b795a8f576821132d100b313350d7e83c290723dedf3d9b073ada0d76a4",
+      "sourceBytes": 371579,
+      "variant": "1280",
+      "bytes": 131658
     },
     "184-luxury-atelier-01-page@640.webp": {
       "source": "184-luxury-atelier/shots/01-page.png",
@@ -1454,13 +1454,6 @@
       "variant": "640",
       "bytes": 46418
     },
-    "186-sneaker-drop-01-page@640.webp": {
-      "source": "186-sneaker-drop/shots/01-page.png",
-      "sourceSha": "386f7f90461bb9d1250e5fbffb3809242ff97db836ff207927cbd3eb33ece22b",
-      "sourceBytes": 369429,
-      "variant": "640",
-      "bytes": 43158
-    },
     "185-subscription-box-01-page@1280.webp": {
       "source": "185-subscription-box/shots/01-page.png",
       "sourceSha": "a53e89952cadb22271d80cf8bc4c6bd83365d6118d9b894af6aa664f638f1e0d",
@@ -1468,12 +1461,12 @@
       "variant": "1280",
       "bytes": 151444
     },
-    "187-wine-cellar-01-page@640.webp": {
-      "source": "187-wine-cellar/shots/01-page.png",
-      "sourceSha": "91c2ccb29fa7aac4ed2014a7a6c5952b2b27fc971f0377dc95effdd4de75adf2",
-      "sourceBytes": 627265,
+    "186-sneaker-drop-01-page@640.webp": {
+      "source": "186-sneaker-drop/shots/01-page.png",
+      "sourceSha": "386f7f90461bb9d1250e5fbffb3809242ff97db836ff207927cbd3eb33ece22b",
+      "sourceBytes": 369429,
       "variant": "640",
-      "bytes": 45560
+      "bytes": 43158
     },
     "186-sneaker-drop-01-page@1280.webp": {
       "source": "186-sneaker-drop/shots/01-page.png",
@@ -1481,6 +1474,13 @@
       "sourceBytes": 369429,
       "variant": "1280",
       "bytes": 137114
+    },
+    "187-wine-cellar-01-page@640.webp": {
+      "source": "187-wine-cellar/shots/01-page.png",
+      "sourceSha": "91c2ccb29fa7aac4ed2014a7a6c5952b2b27fc971f0377dc95effdd4de75adf2",
+      "sourceBytes": 627265,
+      "variant": "640",
+      "bytes": 45560
     },
     "187-wine-cellar-01-page@1280.webp": {
       "source": "187-wine-cellar/shots/01-page.png",
@@ -1510,13 +1510,6 @@
       "variant": "640",
       "bytes": 39584
     },
-    "19-y2k-01-page@640.webp": {
-      "source": "19-y2k/shots/01-page.png",
-      "sourceSha": "97a76a3810bbdf13c35ef15e65c9a3dc88895dd4693044a8edf104086a0bb666",
-      "sourceBytes": 415028,
-      "variant": "640",
-      "bytes": 47808
-    },
     "189-electronics-spec-01-page@1280.webp": {
       "source": "189-electronics-spec/shots/01-page.png",
       "sourceSha": "7aa12825a9b41b7672e6d8c0cc9a91f7dabecae02e215fb51aa4496bf21ec2b7",
@@ -1524,19 +1517,12 @@
       "variant": "1280",
       "bytes": 129088
     },
-    "190-pharmacy-store-01-page@1280.webp": {
-      "source": "190-pharmacy-store/shots/01-page.png",
-      "sourceSha": "e47ebf7712592a1a756c279d2b51f730e38f0d80664f2b3a987d041c87199ba1",
-      "sourceBytes": 616237,
-      "variant": "1280",
-      "bytes": 150704
-    },
-    "190-pharmacy-store-01-page@640.webp": {
-      "source": "190-pharmacy-store/shots/01-page.png",
-      "sourceSha": "e47ebf7712592a1a756c279d2b51f730e38f0d80664f2b3a987d041c87199ba1",
-      "sourceBytes": 616237,
+    "19-y2k-01-page@640.webp": {
+      "source": "19-y2k/shots/01-page.png",
+      "sourceSha": "97a76a3810bbdf13c35ef15e65c9a3dc88895dd4693044a8edf104086a0bb666",
+      "sourceBytes": 415028,
       "variant": "640",
-      "bytes": 45638
+      "bytes": 47808
     },
     "19-y2k-01-page@1280.webp": {
       "source": "19-y2k/shots/01-page.png",
@@ -1545,26 +1531,26 @@
       "variant": "1280",
       "bytes": 143516
     },
+    "190-pharmacy-store-01-page@640.webp": {
+      "source": "190-pharmacy-store/shots/01-page.png",
+      "sourceSha": "e47ebf7712592a1a756c279d2b51f730e38f0d80664f2b3a987d041c87199ba1",
+      "sourceBytes": 616237,
+      "variant": "640",
+      "bytes": 45638
+    },
+    "190-pharmacy-store-01-page@1280.webp": {
+      "source": "190-pharmacy-store/shots/01-page.png",
+      "sourceSha": "e47ebf7712592a1a756c279d2b51f730e38f0d80664f2b3a987d041c87199ba1",
+      "sourceBytes": 616237,
+      "variant": "1280",
+      "bytes": 150704
+    },
     "191-farmers-market-01-page@640.webp": {
       "source": "191-farmers-market/shots/01-page.png",
       "sourceSha": "f517f77c375ed47060c63638bd20d298e1700c134d7af8edc99558ff614b0117",
       "sourceBytes": 386655,
       "variant": "640",
       "bytes": 38664
-    },
-    "193-theatre-season-01-page@640.webp": {
-      "source": "193-theatre-season/shots/01-page.png",
-      "sourceSha": "3566fddc2cd46080ea27e6cf2993fa91ea12a0f00dba338e72042ac0a9fd4a5d",
-      "sourceBytes": 341628,
-      "variant": "640",
-      "bytes": 38386
-    },
-    "192-museum-exhibition-01-page@640.webp": {
-      "source": "192-museum-exhibition/shots/01-page.png",
-      "sourceSha": "60a3cac544c5d9d73fffc720af27371844757324371629625623f1c52fbf5e5e",
-      "sourceBytes": 319600,
-      "variant": "640",
-      "bytes": 31998
     },
     "191-farmers-market-01-page@1280.webp": {
       "source": "191-farmers-market/shots/01-page.png",
@@ -1573,6 +1559,13 @@
       "variant": "1280",
       "bytes": 126936
     },
+    "192-museum-exhibition-01-page@640.webp": {
+      "source": "192-museum-exhibition/shots/01-page.png",
+      "sourceSha": "60a3cac544c5d9d73fffc720af27371844757324371629625623f1c52fbf5e5e",
+      "sourceBytes": 319600,
+      "variant": "640",
+      "bytes": 31998
+    },
     "192-museum-exhibition-01-page@1280.webp": {
       "source": "192-museum-exhibition/shots/01-page.png",
       "sourceSha": "60a3cac544c5d9d73fffc720af27371844757324371629625623f1c52fbf5e5e",
@@ -1580,12 +1573,12 @@
       "variant": "1280",
       "bytes": 104678
     },
-    "194-film-festival-01-page@640.webp": {
-      "source": "194-film-festival/shots/01-page.png",
-      "sourceSha": "81ceb7b957010f8b29042815b6591eeef8a1799417c8ec6f80a72a2059854489",
-      "sourceBytes": 343763,
+    "193-theatre-season-01-page@640.webp": {
+      "source": "193-theatre-season/shots/01-page.png",
+      "sourceSha": "3566fddc2cd46080ea27e6cf2993fa91ea12a0f00dba338e72042ac0a9fd4a5d",
+      "sourceBytes": 341628,
       "variant": "640",
-      "bytes": 40684
+      "bytes": 38386
     },
     "193-theatre-season-01-page@1280.webp": {
       "source": "193-theatre-season/shots/01-page.png",
@@ -1594,12 +1587,12 @@
       "variant": "1280",
       "bytes": 123322
     },
-    "195-public-radio-01-page@640.webp": {
-      "source": "195-public-radio/shots/01-page.png",
-      "sourceSha": "577e3b9fbaab707340738a27157d1cb8a885f8ee7a2416ea04cf84b8393bd1ec",
-      "sourceBytes": 332724,
+    "194-film-festival-01-page@640.webp": {
+      "source": "194-film-festival/shots/01-page.png",
+      "sourceSha": "81ceb7b957010f8b29042815b6591eeef8a1799417c8ec6f80a72a2059854489",
+      "sourceBytes": 343763,
       "variant": "640",
-      "bytes": 38296
+      "bytes": 40684
     },
     "194-film-festival-01-page@1280.webp": {
       "source": "194-film-festival/shots/01-page.png",
@@ -1607,6 +1600,13 @@
       "sourceBytes": 343763,
       "variant": "1280",
       "bytes": 127924
+    },
+    "195-public-radio-01-page@640.webp": {
+      "source": "195-public-radio/shots/01-page.png",
+      "sourceSha": "577e3b9fbaab707340738a27157d1cb8a885f8ee7a2416ea04cf84b8393bd1ec",
+      "sourceBytes": 332724,
+      "variant": "640",
+      "bytes": 38296
     },
     "195-public-radio-01-page@1280.webp": {
       "source": "195-public-radio/shots/01-page.png",
@@ -1636,13 +1636,6 @@
       "variant": "640",
       "bytes": 40736
     },
-    "199-comic-bookstore-01-page@640.webp": {
-      "source": "199-comic-bookstore/shots/01-page.png",
-      "sourceSha": "174e45185f9d012bccc1197365d8914a0722648e1207880f2f25ce1064192237",
-      "sourceBytes": 329534,
-      "variant": "640",
-      "bytes": 46226
-    },
     "197-indie-cinema-01-page@1280.webp": {
       "source": "197-indie-cinema/shots/01-page.png",
       "sourceSha": "6b3d6b578ed4a4ada8c51370cff241e1ebd4ba4a937af144ee7a85f1de14edb3",
@@ -1664,12 +1657,12 @@
       "variant": "1280",
       "bytes": 105212
     },
-    "20-vaporwave-01-page@640.webp": {
-      "source": "20-vaporwave/shots/01-page.png",
-      "sourceSha": "4f17e1272887e5d0969534f0361897323d3fded7923cf8df1debfbd3b793002e",
-      "sourceBytes": 2263338,
+    "199-comic-bookstore-01-page@640.webp": {
+      "source": "199-comic-bookstore/shots/01-page.png",
+      "sourceSha": "174e45185f9d012bccc1197365d8914a0722648e1207880f2f25ce1064192237",
+      "sourceBytes": 329534,
       "variant": "640",
-      "bytes": 46782
+      "bytes": 46226
     },
     "199-comic-bookstore-01-page@1280.webp": {
       "source": "199-comic-bookstore/shots/01-page.png",
@@ -1677,6 +1670,13 @@
       "sourceBytes": 329534,
       "variant": "1280",
       "bytes": 138390
+    },
+    "20-vaporwave-01-page@640.webp": {
+      "source": "20-vaporwave/shots/01-page.png",
+      "sourceSha": "4f17e1272887e5d0969534f0361897323d3fded7923cf8df1debfbd3b793002e",
+      "sourceBytes": 2263338,
+      "variant": "640",
+      "bytes": 46782
     },
     "20-vaporwave-01-page@1280.webp": {
       "source": "20-vaporwave/shots/01-page.png",
@@ -1762,6 +1762,13 @@
       "variant": "640",
       "bytes": 30954
     },
+    "205-physiotherapy-01-page@1280.webp": {
+      "source": "205-physiotherapy/shots/01-page.png",
+      "sourceSha": "f9b993d5e019b8fa29350f9f663275515e8bf944e9c4c56dfefafd06b9fda616",
+      "sourceBytes": 318942,
+      "variant": "1280",
+      "bytes": 100650
+    },
     "206-mental-wellness-01-page@640.webp": {
       "source": "206-mental-wellness/shots/01-page.png",
       "sourceSha": "f50be6a2d2e0c655168ba9cb15bfb62fa1021c24aa44dc41dcfe544909868d57",
@@ -1769,12 +1776,12 @@
       "variant": "640",
       "bytes": 40942
     },
-    "205-physiotherapy-01-page@1280.webp": {
-      "source": "205-physiotherapy/shots/01-page.png",
-      "sourceSha": "f9b993d5e019b8fa29350f9f663275515e8bf944e9c4c56dfefafd06b9fda616",
-      "sourceBytes": 318942,
+    "206-mental-wellness-01-page@1280.webp": {
+      "source": "206-mental-wellness/shots/01-page.png",
+      "sourceSha": "f50be6a2d2e0c655168ba9cb15bfb62fa1021c24aa44dc41dcfe544909868d57",
+      "sourceBytes": 520870,
       "variant": "1280",
-      "bytes": 100650
+      "bytes": 136094
     },
     "207-nutrition-plan-01-page@640.webp": {
       "source": "207-nutrition-plan/shots/01-page.png",
@@ -1796,13 +1803,6 @@
       "sourceBytes": 354772,
       "variant": "640",
       "bytes": 41360
-    },
-    "206-mental-wellness-01-page@1280.webp": {
-      "source": "206-mental-wellness/shots/01-page.png",
-      "sourceSha": "f50be6a2d2e0c655168ba9cb15bfb62fa1021c24aa44dc41dcfe544909868d57",
-      "sourceBytes": 520870,
-      "variant": "1280",
-      "bytes": 136094
     },
     "208-dental-clinic-01-page@1280.webp": {
       "source": "208-dental-clinic/shots/01-page.png",
@@ -1832,19 +1832,19 @@
       "variant": "640",
       "bytes": 58058
     },
-    "210-genomics-lab-01-page@640.webp": {
-      "source": "210-genomics-lab/shots/01-page.png",
-      "sourceSha": "4b55f3d260ad286123dad8707782eb9b0da87b1f17a1b2b6bb94d5d841d6cc9b",
-      "sourceBytes": 349577,
-      "variant": "640",
-      "bytes": 40378
-    },
     "21-synthwave-01-page@1280.webp": {
       "source": "21-synthwave/shots/01-page.png",
       "sourceSha": "cc605921027a0f1a642dc1f668a46d5a5952c416bad28e7c14d8778c87312790",
       "sourceBytes": 1481864,
       "variant": "1280",
       "bytes": 168500
+    },
+    "210-genomics-lab-01-page@640.webp": {
+      "source": "210-genomics-lab/shots/01-page.png",
+      "sourceSha": "4b55f3d260ad286123dad8707782eb9b0da87b1f17a1b2b6bb94d5d841d6cc9b",
+      "sourceBytes": 349577,
+      "variant": "640",
+      "bytes": 40378
     },
     "210-genomics-lab-01-page@1280.webp": {
       "source": "210-genomics-lab/shots/01-page.png",
@@ -1859,13 +1859,6 @@
       "sourceBytes": 360197,
       "variant": "640",
       "bytes": 38240
-    },
-    "213-skill-tree-01-page@640.webp": {
-      "source": "213-skill-tree/shots/01-page.png",
-      "sourceSha": "223f167ff3cec00a65fa1d94d4359f26aaf4731b59480d502f9ac8722cdd79e5",
-      "sourceBytes": 391574,
-      "variant": "640",
-      "bytes": 40632
     },
     "211-veterinary-care-01-page@1280.webp": {
       "source": "211-veterinary-care/shots/01-page.png",
@@ -1888,12 +1881,12 @@
       "variant": "1280",
       "bytes": 136008
     },
-    "214-university-portal-01-page@640.webp": {
-      "source": "214-university-portal/shots/01-page.png",
-      "sourceSha": "61c2b175cfb47f1dab2dd524db70923b8fd6329dec8694e6cd2894d436ee8a64",
-      "sourceBytes": 381683,
+    "213-skill-tree-01-page@640.webp": {
+      "source": "213-skill-tree/shots/01-page.png",
+      "sourceSha": "223f167ff3cec00a65fa1d94d4359f26aaf4731b59480d502f9ac8722cdd79e5",
+      "sourceBytes": 391574,
       "variant": "640",
-      "bytes": 42438
+      "bytes": 40632
     },
     "213-skill-tree-01-page@1280.webp": {
       "source": "213-skill-tree/shots/01-page.png",
@@ -1901,6 +1894,13 @@
       "sourceBytes": 391574,
       "variant": "1280",
       "bytes": 134726
+    },
+    "214-university-portal-01-page@640.webp": {
+      "source": "214-university-portal/shots/01-page.png",
+      "sourceSha": "61c2b175cfb47f1dab2dd524db70923b8fd6329dec8694e6cd2894d436ee8a64",
+      "sourceBytes": 381683,
+      "variant": "640",
+      "bytes": 42438
     },
     "214-university-portal-01-page@1280.webp": {
       "source": "214-university-portal/shots/01-page.png",
@@ -1916,19 +1916,19 @@
       "variant": "640",
       "bytes": 43202
     },
+    "215-coding-bootcamp-01-page@1280.webp": {
+      "source": "215-coding-bootcamp/shots/01-page.png",
+      "sourceSha": "1156417c805b43eb64d23f57ed8cec8da20cd50399dae293de71f21d30ebce3c",
+      "sourceBytes": 390588,
+      "variant": "1280",
+      "bytes": 137106
+    },
     "216-kids-classroom-01-page@640.webp": {
       "source": "216-kids-classroom/shots/01-page.png",
       "sourceSha": "25801c728fde06a399f6f0fda59c2296e6320faf2f1276bb34d281a86a1e92dc",
       "sourceBytes": 370032,
       "variant": "640",
       "bytes": 40812
-    },
-    "217-exam-prep-01-page@640.webp": {
-      "source": "217-exam-prep/shots/01-page.png",
-      "sourceSha": "bee1e62e4ec75339236e1d6e394ff56f5227129a345bbf9f59405923c08118ac",
-      "sourceBytes": 392379,
-      "variant": "640",
-      "bytes": 43316
     },
     "216-kids-classroom-01-page@1280.webp": {
       "source": "216-kids-classroom/shots/01-page.png",
@@ -1937,12 +1937,19 @@
       "variant": "1280",
       "bytes": 131608
     },
-    "215-coding-bootcamp-01-page@1280.webp": {
-      "source": "215-coding-bootcamp/shots/01-page.png",
-      "sourceSha": "1156417c805b43eb64d23f57ed8cec8da20cd50399dae293de71f21d30ebce3c",
-      "sourceBytes": 390588,
+    "217-exam-prep-01-page@640.webp": {
+      "source": "217-exam-prep/shots/01-page.png",
+      "sourceSha": "bee1e62e4ec75339236e1d6e394ff56f5227129a345bbf9f59405923c08118ac",
+      "sourceBytes": 392379,
+      "variant": "640",
+      "bytes": 43316
+    },
+    "217-exam-prep-01-page@1280.webp": {
+      "source": "217-exam-prep/shots/01-page.png",
+      "sourceSha": "bee1e62e4ec75339236e1d6e394ff56f5227129a345bbf9f59405923c08118ac",
+      "sourceBytes": 392379,
       "variant": "1280",
-      "bytes": 137106
+      "bytes": 139338
     },
     "218-music-lesson-01-page@640.webp": {
       "source": "218-music-lesson/shots/01-page.png",
@@ -1958,13 +1965,6 @@
       "variant": "1280",
       "bytes": 136780
     },
-    "217-exam-prep-01-page@1280.webp": {
-      "source": "217-exam-prep/shots/01-page.png",
-      "sourceSha": "bee1e62e4ec75339236e1d6e394ff56f5227129a345bbf9f59405923c08118ac",
-      "sourceBytes": 392379,
-      "variant": "1280",
-      "bytes": 139338
-    },
     "219-lab-simulation-01-page@640.webp": {
       "source": "219-lab-simulation/shots/01-page.png",
       "sourceSha": "64a3f3c75df191c93c55cd0b0d73ee44e247e438aaaf5db850475003f814c0c9",
@@ -1979,19 +1979,19 @@
       "variant": "1280",
       "bytes": 136466
     },
-    "22-cyberpunk-01-page@1280.webp": {
-      "source": "22-cyberpunk/shots/01-page.png",
-      "sourceSha": "8df599f4059ac646bb9e597f1dc302e5dd5f877fdd71ae7c111d975761639d0d",
-      "sourceBytes": 1537776,
-      "variant": "1280",
-      "bytes": 178688
-    },
     "22-cyberpunk-01-page@640.webp": {
       "source": "22-cyberpunk/shots/01-page.png",
       "sourceSha": "8df599f4059ac646bb9e597f1dc302e5dd5f877fdd71ae7c111d975761639d0d",
       "sourceBytes": 1537776,
       "variant": "640",
       "bytes": 54980
+    },
+    "22-cyberpunk-01-page@1280.webp": {
+      "source": "22-cyberpunk/shots/01-page.png",
+      "sourceSha": "8df599f4059ac646bb9e597f1dc302e5dd5f877fdd71ae7c111d975761639d0d",
+      "sourceBytes": 1537776,
+      "variant": "1280",
+      "bytes": 178688
     },
     "220-peer-study-01-page@640.webp": {
       "source": "220-peer-study/shots/01-page.png",
@@ -2014,6 +2014,13 @@
       "variant": "640",
       "bytes": 34984
     },
+    "221-certificate-wallet-01-page@1280.webp": {
+      "source": "221-certificate-wallet/shots/01-page.png",
+      "sourceSha": "d1860e1e68ad54a93145e502809a3169b7d3f45213c7426bd02e9d5c961d3f4d",
+      "sourceBytes": 315017,
+      "variant": "1280",
+      "bytes": 113958
+    },
     "222-terrazzo-stone-01-page@640.webp": {
       "source": "222-terrazzo-stone/shots/01-page.png",
       "sourceSha": "f115e06d40166db43fc56ad77a801655d0fc4d9e94146502057624239ec157ff",
@@ -2028,13 +2035,6 @@
       "variant": "1280",
       "bytes": 133598
     },
-    "221-certificate-wallet-01-page@1280.webp": {
-      "source": "221-certificate-wallet/shots/01-page.png",
-      "sourceSha": "d1860e1e68ad54a93145e502809a3169b7d3f45213c7426bd02e9d5c961d3f4d",
-      "sourceBytes": 315017,
-      "variant": "1280",
-      "bytes": 113958
-    },
     "223-linocut-print-01-page@640.webp": {
       "source": "223-linocut-print/shots/01-page.png",
       "sourceSha": "44836bc3bb50f3c7c6bb9001b6e9cd276a6363792b28c789d52d7822225f9a12",
@@ -2042,19 +2042,19 @@
       "variant": "640",
       "bytes": 29544
     },
-    "224-risograph-print-01-page@640.webp": {
-      "source": "224-risograph-print/shots/01-page.png",
-      "sourceSha": "243072e4969bfe4f4ce63f4c062247f527c6f71d2b4ef2fe3ef2337190158160",
-      "sourceBytes": 813333,
-      "variant": "640",
-      "bytes": 41018
-    },
     "223-linocut-print-01-page@1280.webp": {
       "source": "223-linocut-print/shots/01-page.png",
       "sourceSha": "44836bc3bb50f3c7c6bb9001b6e9cd276a6363792b28c789d52d7822225f9a12",
       "sourceBytes": 728243,
       "variant": "1280",
       "bytes": 90850
+    },
+    "224-risograph-print-01-page@640.webp": {
+      "source": "224-risograph-print/shots/01-page.png",
+      "sourceSha": "243072e4969bfe4f4ce63f4c062247f527c6f71d2b4ef2fe3ef2337190158160",
+      "sourceBytes": 813333,
+      "variant": "640",
+      "bytes": 41018
     },
     "224-risograph-print-01-page@1280.webp": {
       "source": "224-risograph-print/shots/01-page.png",
@@ -2098,19 +2098,19 @@
       "variant": "640",
       "bytes": 45704
     },
-    "228-enamel-jewel-01-page@640.webp": {
-      "source": "228-enamel-jewel/shots/01-page.png",
-      "sourceSha": "e594a7fb37f45f27617c9d8da6a771ca40360223b380404853f1c62a9b9fb319",
-      "sourceBytes": 511344,
-      "variant": "640",
-      "bytes": 38946
-    },
     "227-cast-concrete-01-page@1280.webp": {
       "source": "227-cast-concrete/shots/01-page.png",
       "sourceSha": "4a1e69159777a7976babb660787b0bc199e50050adcb578d08733de89b47551b",
       "sourceBytes": 603998,
       "variant": "1280",
       "bytes": 146786
+    },
+    "228-enamel-jewel-01-page@640.webp": {
+      "source": "228-enamel-jewel/shots/01-page.png",
+      "sourceSha": "e594a7fb37f45f27617c9d8da6a771ca40360223b380404853f1c62a9b9fb319",
+      "sourceBytes": 511344,
+      "variant": "640",
+      "bytes": 38946
     },
     "228-enamel-jewel-01-page@1280.webp": {
       "source": "228-enamel-jewel/shots/01-page.png",
@@ -2168,13 +2168,6 @@
       "variant": "640",
       "bytes": 43028
     },
-    "232-condensed-news-01-page@640.webp": {
-      "source": "232-condensed-news/shots/01-page.png",
-      "sourceSha": "f5057530121762e8206791e2e901472c1b2b9533a335ffe7338f53fa71825c29",
-      "sourceBytes": 487744,
-      "variant": "640",
-      "bytes": 40362
-    },
     "231-recycled-paper-01-page@1280.webp": {
       "source": "231-recycled-paper/shots/01-page.png",
       "sourceSha": "d6aaa08a60cd49ed73e226b9f1ee21a41fd18d15161919fa6cfa813e30c276d8",
@@ -2182,12 +2175,12 @@
       "variant": "1280",
       "bytes": 148648
     },
-    "233-monospace-editorial-01-page@640.webp": {
-      "source": "233-monospace-editorial/shots/01-page.png",
-      "sourceSha": "4e381995075b977d7505a1de9f3ba65c5b4aaad008e1959b0d56163edcdf29c6",
-      "sourceBytes": 284551,
+    "232-condensed-news-01-page@640.webp": {
+      "source": "232-condensed-news/shots/01-page.png",
+      "sourceSha": "f5057530121762e8206791e2e901472c1b2b9533a335ffe7338f53fa71825c29",
+      "sourceBytes": 487744,
       "variant": "640",
-      "bytes": 41402
+      "bytes": 40362
     },
     "232-condensed-news-01-page@1280.webp": {
       "source": "232-condensed-news/shots/01-page.png",
@@ -2196,12 +2189,12 @@
       "variant": "1280",
       "bytes": 120832
     },
-    "234-blackletter-modern-01-page@640.webp": {
-      "source": "234-blackletter-modern/shots/01-page.png",
-      "sourceSha": "ba6db38b5b2cb6c739f5fa014b078aa0f7f98f7b4975e10cd0155d10f06ba411",
-      "sourceBytes": 290367,
+    "233-monospace-editorial-01-page@640.webp": {
+      "source": "233-monospace-editorial/shots/01-page.png",
+      "sourceSha": "4e381995075b977d7505a1de9f3ba65c5b4aaad008e1959b0d56163edcdf29c6",
+      "sourceBytes": 284551,
       "variant": "640",
-      "bytes": 30646
+      "bytes": 41402
     },
     "233-monospace-editorial-01-page@1280.webp": {
       "source": "233-monospace-editorial/shots/01-page.png",
@@ -2209,6 +2202,20 @@
       "sourceBytes": 284551,
       "variant": "1280",
       "bytes": 128390
+    },
+    "234-blackletter-modern-01-page@640.webp": {
+      "source": "234-blackletter-modern/shots/01-page.png",
+      "sourceSha": "ba6db38b5b2cb6c739f5fa014b078aa0f7f98f7b4975e10cd0155d10f06ba411",
+      "sourceBytes": 290367,
+      "variant": "640",
+      "bytes": 30646
+    },
+    "234-blackletter-modern-01-page@1280.webp": {
+      "source": "234-blackletter-modern/shots/01-page.png",
+      "sourceSha": "ba6db38b5b2cb6c739f5fa014b078aa0f7f98f7b4975e10cd0155d10f06ba411",
+      "sourceBytes": 290367,
+      "variant": "1280",
+      "bytes": 93728
     },
     "235-variable-weight-01-page@640.webp": {
       "source": "235-variable-weight/shots/01-page.png",
@@ -2231,19 +2238,12 @@
       "variant": "640",
       "bytes": 26682
     },
-    "234-blackletter-modern-01-page@1280.webp": {
-      "source": "234-blackletter-modern/shots/01-page.png",
-      "sourceSha": "ba6db38b5b2cb6c739f5fa014b078aa0f7f98f7b4975e10cd0155d10f06ba411",
-      "sourceBytes": 290367,
+    "236-justified-book-01-page@1280.webp": {
+      "source": "236-justified-book/shots/01-page.png",
+      "sourceSha": "5c333df65f4de826b82a7114cb6997cf5a30c0f6d18fb5ced577ebeeecf28289",
+      "sourceBytes": 216827,
       "variant": "1280",
-      "bytes": 93728
-    },
-    "237-stencil-display-01-page@1280.webp": {
-      "source": "237-stencil-display/shots/01-page.png",
-      "sourceSha": "6e6bde8a93c3a96d58661a5406b821517c732fb58d12013f90ae2658af0f6f09",
-      "sourceBytes": 313961,
-      "variant": "1280",
-      "bytes": 115504
+      "bytes": 85674
     },
     "237-stencil-display-01-page@640.webp": {
       "source": "237-stencil-display/shots/01-page.png",
@@ -2252,12 +2252,12 @@
       "variant": "640",
       "bytes": 37130
     },
-    "236-justified-book-01-page@1280.webp": {
-      "source": "236-justified-book/shots/01-page.png",
-      "sourceSha": "5c333df65f4de826b82a7114cb6997cf5a30c0f6d18fb5ced577ebeeecf28289",
-      "sourceBytes": 216827,
+    "237-stencil-display-01-page@1280.webp": {
+      "source": "237-stencil-display/shots/01-page.png",
+      "sourceSha": "6e6bde8a93c3a96d58661a5406b821517c732fb58d12013f90ae2658af0f6f09",
+      "sourceBytes": 313961,
       "variant": "1280",
-      "bytes": 85674
+      "bytes": 115504
     },
     "238-uppercase-only-01-page@640.webp": {
       "source": "238-uppercase-only/shots/01-page.png",
@@ -2280,19 +2280,19 @@
       "variant": "640",
       "bytes": 34662
     },
-    "24-pixel-art-01-page@640.webp": {
-      "source": "24-pixel-art/shots/01-page.png",
-      "sourceSha": "7daeccb16435dee3deb79cb8673e518bb5ad89916e810bbc0f090325896f3e86",
-      "sourceBytes": 175439,
-      "variant": "640",
-      "bytes": 48314
-    },
     "239-italic-accent-01-page@1280.webp": {
       "source": "239-italic-accent/shots/01-page.png",
       "sourceSha": "d3e387e4590e7f5f97487ebeb43ba6a13641927359b2f7c844d95b04b395ae65",
       "sourceBytes": 349264,
       "variant": "1280",
       "bytes": 116606
+    },
+    "24-pixel-art-01-page@640.webp": {
+      "source": "24-pixel-art/shots/01-page.png",
+      "sourceSha": "7daeccb16435dee3deb79cb8673e518bb5ad89916e810bbc0f090325896f3e86",
+      "sourceBytes": 175439,
+      "variant": "640",
+      "bytes": 48314
     },
     "24-pixel-art-01-page@1280.webp": {
       "source": "24-pixel-art/shots/01-page.png",
@@ -2350,19 +2350,19 @@
       "variant": "640",
       "bytes": 43562
     },
-    "244-bio-lab-interface-01-page@640.webp": {
-      "source": "244-bio-lab-interface/shots/01-page.png",
-      "sourceSha": "bbfca59a45ab909ddd35a2b0bf5878ae4916139e465a5825eb1429ab588b51c9",
-      "sourceBytes": 368690,
-      "variant": "640",
-      "bytes": 43410
-    },
     "243-spatial-workspace-01-page@1280.webp": {
       "source": "243-spatial-workspace/shots/01-page.png",
       "sourceSha": "8e680535148110f893d86d7ff57874843e593a2f19c5d585417936c918086bd5",
       "sourceBytes": 379650,
       "variant": "1280",
       "bytes": 136986
+    },
+    "244-bio-lab-interface-01-page@640.webp": {
+      "source": "244-bio-lab-interface/shots/01-page.png",
+      "sourceSha": "bbfca59a45ab909ddd35a2b0bf5878ae4916139e465a5825eb1429ab588b51c9",
+      "sourceBytes": 368690,
+      "variant": "640",
+      "bytes": 43410
     },
     "244-bio-lab-interface-01-page@1280.webp": {
       "source": "244-bio-lab-interface/shots/01-page.png",
@@ -2392,13 +2392,6 @@
       "variant": "640",
       "bytes": 37044
     },
-    "247-synthetic-media-01-page@640.webp": {
-      "source": "247-synthetic-media/shots/01-page.png",
-      "sourceSha": "341d856ff1be6a62dfc7a561c5613823de70991e560bc1f64c1449648e73675f",
-      "sourceBytes": 365087,
-      "variant": "640",
-      "bytes": 43502
-    },
     "246-orbital-logistics-01-page@1280.webp": {
       "source": "246-orbital-logistics/shots/01-page.png",
       "sourceSha": "74b5f9e26763cadaed957237ba351ba122ea3cf3453adf528572f7ffd9ffb0c8",
@@ -2406,26 +2399,12 @@
       "variant": "1280",
       "bytes": 117012
     },
-    "248-quantum-dashboard-01-page@1280.webp": {
-      "source": "248-quantum-dashboard/shots/01-page.png",
-      "sourceSha": "f3556df4d7534902669b8e4b72120fc8ddf520a31ae629d79a0680c3c5558df2",
-      "sourceBytes": 336212,
-      "variant": "1280",
-      "bytes": 135072
-    },
-    "248-quantum-dashboard-01-page@640.webp": {
-      "source": "248-quantum-dashboard/shots/01-page.png",
-      "sourceSha": "f3556df4d7534902669b8e4b72120fc8ddf520a31ae629d79a0680c3c5558df2",
-      "sourceBytes": 336212,
+    "247-synthetic-media-01-page@640.webp": {
+      "source": "247-synthetic-media/shots/01-page.png",
+      "sourceSha": "341d856ff1be6a62dfc7a561c5613823de70991e560bc1f64c1449648e73675f",
+      "sourceBytes": 365087,
       "variant": "640",
-      "bytes": 44356
-    },
-    "249-digital-twin-01-page@640.webp": {
-      "source": "249-digital-twin/shots/01-page.png",
-      "sourceSha": "b8936913ce8066c3bf20cca7d13134f7005c5c7cd80b80ab07c0094bf6b6a6ce",
-      "sourceBytes": 371043,
-      "variant": "640",
-      "bytes": 42894
+      "bytes": 43502
     },
     "247-synthetic-media-01-page@1280.webp": {
       "source": "247-synthetic-media/shots/01-page.png",
@@ -2434,6 +2413,27 @@
       "variant": "1280",
       "bytes": 134032
     },
+    "248-quantum-dashboard-01-page@640.webp": {
+      "source": "248-quantum-dashboard/shots/01-page.png",
+      "sourceSha": "f3556df4d7534902669b8e4b72120fc8ddf520a31ae629d79a0680c3c5558df2",
+      "sourceBytes": 336212,
+      "variant": "640",
+      "bytes": 44356
+    },
+    "248-quantum-dashboard-01-page@1280.webp": {
+      "source": "248-quantum-dashboard/shots/01-page.png",
+      "sourceSha": "f3556df4d7534902669b8e4b72120fc8ddf520a31ae629d79a0680c3c5558df2",
+      "sourceBytes": 336212,
+      "variant": "1280",
+      "bytes": 135072
+    },
+    "249-digital-twin-01-page@640.webp": {
+      "source": "249-digital-twin/shots/01-page.png",
+      "sourceSha": "b8936913ce8066c3bf20cca7d13134f7005c5c7cd80b80ab07c0094bf6b6a6ce",
+      "sourceBytes": 371043,
+      "variant": "640",
+      "bytes": 42894
+    },
     "249-digital-twin-01-page@1280.webp": {
       "source": "249-digital-twin/shots/01-page.png",
       "sourceSha": "b8936913ce8066c3bf20cca7d13134f7005c5c7cd80b80ab07c0094bf6b6a6ce",
@@ -2441,19 +2441,19 @@
       "variant": "1280",
       "bytes": 133004
     },
-    "25-frutiger-aero-01-page@1280.webp": {
-      "source": "25-frutiger-aero/shots/01-page.png",
-      "sourceSha": "04ded1c6b661a4eef3392f7516324852d5f39b60b318626be96b740d5fe2b06f",
-      "sourceBytes": 303234,
-      "variant": "1280",
-      "bytes": 111332
-    },
     "25-frutiger-aero-01-page@640.webp": {
       "source": "25-frutiger-aero/shots/01-page.png",
       "sourceSha": "04ded1c6b661a4eef3392f7516324852d5f39b60b318626be96b740d5fe2b06f",
       "sourceBytes": 303234,
       "variant": "640",
       "bytes": 37866
+    },
+    "25-frutiger-aero-01-page@1280.webp": {
+      "source": "25-frutiger-aero/shots/01-page.png",
+      "sourceSha": "04ded1c6b661a4eef3392f7516324852d5f39b60b318626be96b740d5fe2b06f",
+      "sourceBytes": 303234,
+      "variant": "1280",
+      "bytes": 111332
     },
     "250-neural-canvas-01-page@640.webp": {
       "source": "250-neural-canvas/shots/01-page.png",
@@ -2469,12 +2469,12 @@
       "variant": "1280",
       "bytes": 145940
     },
-    "26-art-deco-01-page@640.webp": {
-      "source": "26-art-deco/shots/01-page.png",
-      "sourceSha": "fe66a4c62431566c77223d4d3650d8d8bd7a1dbceb9e1991b889b05ceb054a00",
-      "sourceBytes": 1367998,
+    "251-post-screen-voice-01-page@640.webp": {
+      "source": "251-post-screen-voice/shots/01-page.png",
+      "sourceSha": "dd551d0e16496ec7221d258074142d80d3afccdda67a9355f1f7fcd5d04a724c",
+      "sourceBytes": 369791,
       "variant": "640",
-      "bytes": 42682
+      "bytes": 44264
     },
     "251-post-screen-voice-01-page@1280.webp": {
       "source": "251-post-screen-voice/shots/01-page.png",
@@ -2483,12 +2483,12 @@
       "variant": "1280",
       "bytes": 137886
     },
-    "251-post-screen-voice-01-page@640.webp": {
-      "source": "251-post-screen-voice/shots/01-page.png",
-      "sourceSha": "dd551d0e16496ec7221d258074142d80d3afccdda67a9355f1f7fcd5d04a724c",
-      "sourceBytes": 369791,
+    "26-art-deco-01-page@640.webp": {
+      "source": "26-art-deco/shots/01-page.png",
+      "sourceSha": "fe66a4c62431566c77223d4d3650d8d8bd7a1dbceb9e1991b889b05ceb054a00",
+      "sourceBytes": 1367998,
       "variant": "640",
-      "bytes": 44264
+      "bytes": 42682
     },
     "26-art-deco-01-page@1280.webp": {
       "source": "26-art-deco/shots/01-page.png",
@@ -2496,13 +2496,6 @@
       "sourceBytes": 1367998,
       "variant": "1280",
       "bytes": 126610
-    },
-    "28-surrealism-01-page@640.webp": {
-      "source": "28-surrealism/shots/01-page.png",
-      "sourceSha": "f943bbd803a734d5494bbd8ac7328bfb08c00d98463bdeb465d896c90d7b6a2e",
-      "sourceBytes": 1390429,
-      "variant": "640",
-      "bytes": 41980
     },
     "27-victorian-01-page@640.webp": {
       "source": "27-victorian/shots/01-page.png",
@@ -2518,12 +2511,12 @@
       "variant": "1280",
       "bytes": 95864
     },
-    "29-ethereal-01-page@640.webp": {
-      "source": "29-ethereal/shots/01-page.png",
-      "sourceSha": "263a7e7141820d35800c3f811010b402030192ac56ac474d3bd8e25ef4748eba",
-      "sourceBytes": 1444334,
+    "28-surrealism-01-page@640.webp": {
+      "source": "28-surrealism/shots/01-page.png",
+      "sourceSha": "f943bbd803a734d5494bbd8ac7328bfb08c00d98463bdeb465d896c90d7b6a2e",
+      "sourceBytes": 1390429,
       "variant": "640",
-      "bytes": 41658
+      "bytes": 41980
     },
     "28-surrealism-01-page@1280.webp": {
       "source": "28-surrealism/shots/01-page.png",
@@ -2532,12 +2525,12 @@
       "variant": "1280",
       "bytes": 129226
     },
-    "30-bohemian-01-page@640.webp": {
-      "source": "30-bohemian/shots/01-page.png",
-      "sourceSha": "2b9559e463e13570467accf9f2f9c90e15a28c2d87b06a102a12b4f8bc844101",
-      "sourceBytes": 2259623,
+    "29-ethereal-01-page@640.webp": {
+      "source": "29-ethereal/shots/01-page.png",
+      "sourceSha": "263a7e7141820d35800c3f811010b402030192ac56ac474d3bd8e25ef4748eba",
+      "sourceBytes": 1444334,
       "variant": "640",
-      "bytes": 49296
+      "bytes": 41658
     },
     "29-ethereal-01-page@1280.webp": {
       "source": "29-ethereal/shots/01-page.png",
@@ -2546,12 +2539,12 @@
       "variant": "1280",
       "bytes": 139792
     },
-    "31-scrapbook-01-page@640.webp": {
-      "source": "31-scrapbook/shots/01-page.png",
-      "sourceSha": "94d95371ddc97a93e43e7603340cad82f0372b1e28d0c97fd338de79be4cb65c",
-      "sourceBytes": 1079806,
+    "30-bohemian-01-page@640.webp": {
+      "source": "30-bohemian/shots/01-page.png",
+      "sourceSha": "2b9559e463e13570467accf9f2f9c90e15a28c2d87b06a102a12b4f8bc844101",
+      "sourceBytes": 2259623,
       "variant": "640",
-      "bytes": 33330
+      "bytes": 49296
     },
     "30-bohemian-01-page@1280.webp": {
       "source": "30-bohemian/shots/01-page.png",
@@ -2560,12 +2553,12 @@
       "variant": "1280",
       "bytes": 170998
     },
-    "32-conceptual-sketch-01-page@640.webp": {
-      "source": "32-conceptual-sketch/shots/01-page.png",
-      "sourceSha": "facfb2c52ba50d71dfad961994c050f10768e430ada38d0faab2cd36fa48f25e",
-      "sourceBytes": 609901,
+    "31-scrapbook-01-page@640.webp": {
+      "source": "31-scrapbook/shots/01-page.png",
+      "sourceSha": "94d95371ddc97a93e43e7603340cad82f0372b1e28d0c97fd338de79be4cb65c",
+      "sourceBytes": 1079806,
       "variant": "640",
-      "bytes": 47250
+      "bytes": 33330
     },
     "31-scrapbook-01-page@1280.webp": {
       "source": "31-scrapbook/shots/01-page.png",
@@ -2573,6 +2566,27 @@
       "sourceBytes": 1079806,
       "variant": "1280",
       "bytes": 114216
+    },
+    "32-conceptual-sketch-01-page@640.webp": {
+      "source": "32-conceptual-sketch/shots/01-page.png",
+      "sourceSha": "facfb2c52ba50d71dfad961994c050f10768e430ada38d0faab2cd36fa48f25e",
+      "sourceBytes": 609901,
+      "variant": "640",
+      "bytes": 47250
+    },
+    "32-conceptual-sketch-01-page@1280.webp": {
+      "source": "32-conceptual-sketch/shots/01-page.png",
+      "sourceSha": "facfb2c52ba50d71dfad961994c050f10768e430ada38d0faab2cd36fa48f25e",
+      "sourceBytes": 609901,
+      "variant": "1280",
+      "bytes": 151354
+    },
+    "33-dark-academia-01-page@640.webp": {
+      "source": "33-dark-academia/shots/01-page.png",
+      "sourceSha": "70eb275d55596a96f448e71abd7ec8b14f772ea7827837617b76de6134b22fe5",
+      "sourceBytes": 2382458,
+      "variant": "640",
+      "bytes": 33972
     },
     "33-dark-academia-01-page@1280.webp": {
       "source": "33-dark-academia/shots/01-page.png",
@@ -2588,20 +2602,6 @@
       "variant": "640",
       "bytes": 35342
     },
-    "33-dark-academia-01-page@640.webp": {
-      "source": "33-dark-academia/shots/01-page.png",
-      "sourceSha": "70eb275d55596a96f448e71abd7ec8b14f772ea7827837617b76de6134b22fe5",
-      "sourceBytes": 2382458,
-      "variant": "640",
-      "bytes": 33972
-    },
-    "32-conceptual-sketch-01-page@1280.webp": {
-      "source": "32-conceptual-sketch/shots/01-page.png",
-      "sourceSha": "facfb2c52ba50d71dfad961994c050f10768e430ada38d0faab2cd36fa48f25e",
-      "sourceBytes": 609901,
-      "variant": "1280",
-      "bytes": 151354
-    },
     "34-skeuomorphism-01-page@1280.webp": {
       "source": "34-skeuomorphism/shots/01-page.png",
       "sourceSha": "42ec686e848972d4ea2ea08f9896d37ce746b51b563fdd1ce27459d38b8aaeb9",
@@ -2616,19 +2616,19 @@
       "variant": "640",
       "bytes": 44488
     },
-    "36-constructivism-01-page@640.webp": {
-      "source": "36-constructivism/shots/01-page.png",
-      "sourceSha": "fc3719f5c04ea2bd427625f765f2cd91883a57f27e9406f3bb6403f58152b173",
-      "sourceBytes": 822881,
-      "variant": "640",
-      "bytes": 35590
-    },
     "35-bauhaus-01-page@1280.webp": {
       "source": "35-bauhaus/shots/01-page.png",
       "sourceSha": "3252984305717e44f3bcbfe79531fad8daab0bd8a0fc9d60d6aa13b43553705b",
       "sourceBytes": 693115,
       "variant": "1280",
       "bytes": 130822
+    },
+    "36-constructivism-01-page@640.webp": {
+      "source": "36-constructivism/shots/01-page.png",
+      "sourceSha": "fc3719f5c04ea2bd427625f765f2cd91883a57f27e9406f3bb6403f58152b173",
+      "sourceBytes": 822881,
+      "variant": "640",
+      "bytes": 35590
     },
     "36-constructivism-01-page@1280.webp": {
       "source": "36-constructivism/shots/01-page.png",
@@ -2644,19 +2644,19 @@
       "variant": "640",
       "bytes": 40368
     },
-    "38-organic-bio-01-page@640.webp": {
-      "source": "38-organic-bio/shots/01-page.png",
-      "sourceSha": "0dab5741dfc721ab43cd5ad1aa8ae80da8c06b6688e2bd0eca160f9469abc4b2",
-      "sourceBytes": 1305309,
-      "variant": "640",
-      "bytes": 42750
-    },
     "37-kinetic-type-01-page@1280.webp": {
       "source": "37-kinetic-type/shots/01-page.png",
       "sourceSha": "247e0954cf75083722c48c5862d0c88f6192366829e72dd191fc9c7335d368cb",
       "sourceBytes": 1073805,
       "variant": "1280",
       "bytes": 127308
+    },
+    "38-organic-bio-01-page@640.webp": {
+      "source": "38-organic-bio/shots/01-page.png",
+      "sourceSha": "0dab5741dfc721ab43cd5ad1aa8ae80da8c06b6688e2bd0eca160f9469abc4b2",
+      "sourceBytes": 1305309,
+      "variant": "640",
+      "bytes": 42750
     },
     "38-organic-bio-01-page@1280.webp": {
       "source": "38-organic-bio/shots/01-page.png",
@@ -2728,19 +2728,19 @@
       "variant": "640",
       "bytes": 34886
     },
-    "44-utility-01-page@640.webp": {
-      "source": "44-utility/shots/01-page.png",
-      "sourceSha": "2da8dc7906f90912b7cc528966c57ff9e26b9114d81b2d206d6ac6274955f07f",
-      "sourceBytes": 319798,
-      "variant": "640",
-      "bytes": 37854
-    },
     "43-grand-tourer-midnight-01-page@1280.webp": {
       "source": "43-grand-tourer-midnight/shots/01-page.png",
       "sourceSha": "0352563f68a8aff42cd5750d20ae0dfade584e2ab1fe9321b1df48cc0b9f6607",
       "sourceBytes": 1188516,
       "variant": "1280",
       "bytes": 111144
+    },
+    "44-utility-01-page@640.webp": {
+      "source": "44-utility/shots/01-page.png",
+      "sourceSha": "2da8dc7906f90912b7cc528966c57ff9e26b9114d81b2d206d6ac6274955f07f",
+      "sourceBytes": 319798,
+      "variant": "640",
+      "bytes": 37854
     },
     "44-utility-01-page@1280.webp": {
       "source": "44-utility/shots/01-page.png",
@@ -2784,19 +2784,19 @@
       "variant": "640",
       "bytes": 34244
     },
-    "48-executive-kpi-01-page@640.webp": {
-      "source": "48-executive-kpi/shots/01-page.png",
-      "sourceSha": "cbcb3fb4397c07889bf6d97db0ad50aaeba02c25fce51ef302b93b845336a006",
-      "sourceBytes": 161720,
-      "variant": "640",
-      "bytes": 29558
-    },
     "47-trading-desk-01-page@1280.webp": {
       "source": "47-trading-desk/shots/01-page.png",
       "sourceSha": "963ae2b0972624ddc2a6b5145dcfacb4183492d22b5dc0462ca0f14adc9ea508",
       "sourceBytes": 209682,
       "variant": "1280",
       "bytes": 110496
+    },
+    "48-executive-kpi-01-page@640.webp": {
+      "source": "48-executive-kpi/shots/01-page.png",
+      "sourceSha": "cbcb3fb4397c07889bf6d97db0ad50aaeba02c25fce51ef302b93b845336a006",
+      "sourceBytes": 161720,
+      "variant": "640",
+      "bytes": 29558
     },
     "48-executive-kpi-01-page@1280.webp": {
       "source": "48-executive-kpi/shots/01-page.png",
@@ -2840,13 +2840,6 @@
       "variant": "640",
       "bytes": 40938
     },
-    "52-experiment-split-01-page@1280.webp": {
-      "source": "52-experiment-split/shots/01-page.png",
-      "sourceSha": "9297f5f1631d17e529e7c798851b9eee81bbd7e804925de184bacda04ea6a251",
-      "sourceBytes": 272503,
-      "variant": "1280",
-      "bytes": 127842
-    },
     "51-atlas-console-01-page@1280.webp": {
       "source": "51-atlas-console/shots/01-page.png",
       "sourceSha": "76f8ed2d9432d0ca8648820d8cd012a62b1bed0e5eaca6713faaa0e26f76bc6d",
@@ -2860,6 +2853,13 @@
       "sourceBytes": 272503,
       "variant": "640",
       "bytes": 40886
+    },
+    "52-experiment-split-01-page@1280.webp": {
+      "source": "52-experiment-split/shots/01-page.png",
+      "sourceSha": "9297f5f1631d17e529e7c798851b9eee81bbd7e804925de184bacda04ea6a251",
+      "sourceBytes": 272503,
+      "variant": "1280",
+      "bytes": 127842
     },
     "53-ledger-meter-01-page@640.webp": {
       "source": "53-ledger-meter/shots/01-page.png",
@@ -2875,13 +2875,6 @@
       "variant": "1280",
       "bytes": 116678
     },
-    "55-fleet-telemetry-01-page@640.webp": {
-      "source": "55-fleet-telemetry/shots/01-page.png",
-      "sourceSha": "1cde6cbf7a4ee726dcdc9ac18bfb0b66805d6b55affe2258aceefade67e22657",
-      "sourceBytes": 454716,
-      "variant": "640",
-      "bytes": 35030
-    },
     "54-vitals-triage-01-page@640.webp": {
       "source": "54-vitals-triage/shots/01-page.png",
       "sourceSha": "b016799904c2bd2a969d14f3a1943f3c42bf9f5db203681ed0ac6d5110761af6",
@@ -2896,12 +2889,12 @@
       "variant": "1280",
       "bytes": 120628
     },
-    "56-blueprint-drawing-01-page@640.webp": {
-      "source": "56-blueprint-drawing/shots/01-page.png",
-      "sourceSha": "fdd0aa5d4cc5073021cdb4feeb7097b5d69b62e5dff1096378970dbd71233ad2",
-      "sourceBytes": 341356,
+    "55-fleet-telemetry-01-page@640.webp": {
+      "source": "55-fleet-telemetry/shots/01-page.png",
+      "sourceSha": "1cde6cbf7a4ee726dcdc9ac18bfb0b66805d6b55affe2258aceefade67e22657",
+      "sourceBytes": 454716,
       "variant": "640",
-      "bytes": 41672
+      "bytes": 35030
     },
     "55-fleet-telemetry-01-page@1280.webp": {
       "source": "55-fleet-telemetry/shots/01-page.png",
@@ -2910,12 +2903,12 @@
       "variant": "1280",
       "bytes": 122996
     },
-    "57-machined-metal-panel-01-page@640.webp": {
-      "source": "57-machined-metal-panel/shots/01-page.png",
-      "sourceSha": "e6a8c675dbbd93bb7c2b2c74bc660a8724c09decbac4c9e1dafc87931b4a0dee",
-      "sourceBytes": 2101385,
+    "56-blueprint-drawing-01-page@640.webp": {
+      "source": "56-blueprint-drawing/shots/01-page.png",
+      "sourceSha": "fdd0aa5d4cc5073021cdb4feeb7097b5d69b62e5dff1096378970dbd71233ad2",
+      "sourceBytes": 341356,
       "variant": "640",
-      "bytes": 42888
+      "bytes": 41672
     },
     "56-blueprint-drawing-01-page@1280.webp": {
       "source": "56-blueprint-drawing/shots/01-page.png",
@@ -2923,6 +2916,20 @@
       "sourceBytes": 341356,
       "variant": "1280",
       "bytes": 126832
+    },
+    "57-machined-metal-panel-01-page@640.webp": {
+      "source": "57-machined-metal-panel/shots/01-page.png",
+      "sourceSha": "e6a8c675dbbd93bb7c2b2c74bc660a8724c09decbac4c9e1dafc87931b4a0dee",
+      "sourceBytes": 2101385,
+      "variant": "640",
+      "bytes": 42888
+    },
+    "57-machined-metal-panel-01-page@1280.webp": {
+      "source": "57-machined-metal-panel/shots/01-page.png",
+      "sourceSha": "e6a8c675dbbd93bb7c2b2c74bc660a8724c09decbac4c9e1dafc87931b4a0dee",
+      "sourceBytes": 2101385,
+      "variant": "1280",
+      "bytes": 284890
     },
     "58-safety-signage-01-page@640.webp": {
       "source": "58-safety-signage/shots/01-page.png",
@@ -2945,12 +2952,12 @@
       "variant": "640",
       "bytes": 37040
     },
-    "57-machined-metal-panel-01-page@1280.webp": {
-      "source": "57-machined-metal-panel/shots/01-page.png",
-      "sourceSha": "e6a8c675dbbd93bb7c2b2c74bc660a8724c09decbac4c9e1dafc87931b4a0dee",
-      "sourceBytes": 2101385,
+    "59-mes-production-line-01-page@1280.webp": {
+      "source": "59-mes-production-line/shots/01-page.png",
+      "sourceSha": "9ff1629a80554475c085d4bacbd346d34bea582bf03797edde497b32d923d2ec",
+      "sourceBytes": 1133839,
       "variant": "1280",
-      "bytes": 284890
+      "bytes": 138230
     },
     "60-energy-grid-01-page@640.webp": {
       "source": "60-energy-grid/shots/01-page.png",
@@ -2966,19 +2973,19 @@
       "variant": "1280",
       "bytes": 298788
     },
-    "59-mes-production-line-01-page@1280.webp": {
-      "source": "59-mes-production-line/shots/01-page.png",
-      "sourceSha": "9ff1629a80554475c085d4bacbd346d34bea582bf03797edde497b32d923d2ec",
-      "sourceBytes": 1133839,
-      "variant": "1280",
-      "bytes": 138230
-    },
     "61-calibration-lab-01-page@640.webp": {
       "source": "61-calibration-lab/shots/01-page.png",
       "sourceSha": "6960d2a41f7a9f1ab2392eacd1c4a9019494a99e1b547741a5fb4509ee89b163",
       "sourceBytes": 296215,
       "variant": "640",
       "bytes": 35608
+    },
+    "61-calibration-lab-01-page@1280.webp": {
+      "source": "61-calibration-lab/shots/01-page.png",
+      "sourceSha": "6960d2a41f7a9f1ab2392eacd1c4a9019494a99e1b547741a5fb4509ee89b163",
+      "sourceBytes": 296215,
+      "variant": "1280",
+      "bytes": 116216
     },
     "62-warehouse-flow-01-page@640.webp": {
       "source": "62-warehouse-flow/shots/01-page.png",
@@ -2987,13 +2994,6 @@
       "variant": "640",
       "bytes": 49516
     },
-    "63-maintenance-cmms-01-page@640.webp": {
-      "source": "63-maintenance-cmms/shots/01-page.png",
-      "sourceSha": "3f711ced434937c2e1adbedef09e46cbc62c753d969abec5b9ca760642f5b97e",
-      "sourceBytes": 389008,
-      "variant": "640",
-      "bytes": 39540
-    },
     "62-warehouse-flow-01-page@1280.webp": {
       "source": "62-warehouse-flow/shots/01-page.png",
       "sourceSha": "53dd783213a225e5c141c747d4c2df72142b66f34d027a4a0d8326d64a1db43c",
@@ -3001,12 +3001,12 @@
       "variant": "1280",
       "bytes": 146900
     },
-    "61-calibration-lab-01-page@1280.webp": {
-      "source": "61-calibration-lab/shots/01-page.png",
-      "sourceSha": "6960d2a41f7a9f1ab2392eacd1c4a9019494a99e1b547741a5fb4509ee89b163",
-      "sourceBytes": 296215,
-      "variant": "1280",
-      "bytes": 116216
+    "63-maintenance-cmms-01-page@640.webp": {
+      "source": "63-maintenance-cmms/shots/01-page.png",
+      "sourceSha": "3f711ced434937c2e1adbedef09e46cbc62c753d969abec5b9ca760642f5b97e",
+      "sourceBytes": 389008,
+      "variant": "640",
+      "bytes": 39540
     },
     "63-maintenance-cmms-01-page@1280.webp": {
       "source": "63-maintenance-cmms/shots/01-page.png",
@@ -3078,6 +3078,13 @@
       "variant": "640",
       "bytes": 34032
     },
+    "68-levant-calligraphy-01-page@1280.webp": {
+      "source": "68-levant-calligraphy/shots/01-page.png",
+      "sourceSha": "6379f376e15232983d4c47b53c63d2644ba7ae97bb59772910e67450a5e9b81b",
+      "sourceBytes": 920899,
+      "variant": "1280",
+      "bytes": 114776
+    },
     "69-andalusian-azulejo-01-page@640.webp": {
       "source": "69-andalusian-azulejo/shots/01-page.png",
       "sourceSha": "1a409849cb4a63fe7ded835e6f94225b3e47978ca188ce5b9907c1792f4194d5",
@@ -3091,13 +3098,6 @@
       "sourceBytes": 357670,
       "variant": "1280",
       "bytes": 152666
-    },
-    "68-levant-calligraphy-01-page@1280.webp": {
-      "source": "68-levant-calligraphy/shots/01-page.png",
-      "sourceSha": "6379f376e15232983d4c47b53c63d2644ba7ae97bb59772910e67450a5e9b81b",
-      "sourceBytes": 920899,
-      "variant": "1280",
-      "bytes": 114776
     },
     "70-slavic-late-brutalist-01-page@640.webp": {
       "source": "70-slavic-late-brutalist/shots/01-page.png",
@@ -3176,19 +3176,19 @@
       "variant": "640",
       "bytes": 40488
     },
-    "76-biophilic-botanical-01-page@640.webp": {
-      "source": "76-biophilic-botanical/shots/01-page.png",
-      "sourceSha": "50abff8e1c623e0c5f8e4ec79f8f5fae006b02b344f794421730f5e259dc195b",
-      "sourceBytes": 2683968,
-      "variant": "640",
-      "bytes": 38370
-    },
     "75-aegean-island-01-page@1280.webp": {
       "source": "75-aegean-island/shots/01-page.png",
       "sourceSha": "8272fe0361e06cc5985145cb4f27d9b4425ec95d609fef6187e231af65973cd3",
       "sourceBytes": 348200,
       "variant": "1280",
       "bytes": 131102
+    },
+    "76-biophilic-botanical-01-page@640.webp": {
+      "source": "76-biophilic-botanical/shots/01-page.png",
+      "sourceSha": "50abff8e1c623e0c5f8e4ec79f8f5fae006b02b344f794421730f5e259dc195b",
+      "sourceBytes": 2683968,
+      "variant": "640",
+      "bytes": 38370
     },
     "76-biophilic-botanical-01-page@1280.webp": {
       "source": "76-biophilic-botanical/shots/01-page.png",
@@ -3204,19 +3204,19 @@
       "variant": "640",
       "bytes": 39982
     },
-    "78-topographic-terrain-01-page@640.webp": {
-      "source": "78-topographic-terrain/shots/01-page.png",
-      "sourceSha": "ba331aad8e2435b928314c379386527307935fbca60c2f897b4eb68d287e2eeb",
-      "sourceBytes": 2277091,
-      "variant": "640",
-      "bytes": 42258
-    },
     "77-weather-atmosphere-01-page@1280.webp": {
       "source": "77-weather-atmosphere/shots/01-page.png",
       "sourceSha": "59848ca0ef41c357d602abf96d01c082534ee5b41a630929e4daaf3e777ce7eb",
       "sourceBytes": 2026375,
       "variant": "1280",
       "bytes": 173514
+    },
+    "78-topographic-terrain-01-page@640.webp": {
+      "source": "78-topographic-terrain/shots/01-page.png",
+      "sourceSha": "ba331aad8e2435b928314c379386527307935fbca60c2f897b4eb68d287e2eeb",
+      "sourceBytes": 2277091,
+      "variant": "640",
+      "bytes": 42258
     },
     "78-topographic-terrain-01-page@1280.webp": {
       "source": "78-topographic-terrain/shots/01-page.png",
@@ -3253,33 +3253,12 @@
       "variant": "1280",
       "bytes": 159724
     },
-    "81-forest-bark-01-page@640.webp": {
-      "source": "81-forest-bark/shots/01-page.png",
-      "sourceSha": "f1da205421a95b20382a51583e2023d4e2a79f170b5c480b005da135fba93b44",
-      "sourceBytes": 1479899,
-      "variant": "640",
-      "bytes": 34906
-    },
-    "81-forest-bark-01-page@1280.webp": {
-      "source": "81-forest-bark/shots/01-page.png",
-      "sourceSha": "f1da205421a95b20382a51583e2023d4e2a79f170b5c480b005da135fba93b44",
-      "sourceBytes": 1479899,
-      "variant": "1280",
-      "bytes": 116140
-    },
     "82-desert-sand-01-page@640.webp": {
       "source": "82-desert-sand/shots/01-page.png",
       "sourceSha": "1352a6be2692ffd5fc0a926d9129ea1289c6e76826b05768dd14621689151210",
       "sourceBytes": 1231516,
       "variant": "640",
       "bytes": 32488
-    },
-    "83-polar-ice-01-page@640.webp": {
-      "source": "83-polar-ice/shots/01-page.png",
-      "sourceSha": "eddde3c45cfe7acffeb461e9f38a82082e36a11cee2766e3f3b578be58540616",
-      "sourceBytes": 520090,
-      "variant": "640",
-      "bytes": 37206
     },
     "82-desert-sand-01-page@1280.webp": {
       "source": "82-desert-sand/shots/01-page.png",
@@ -3288,6 +3267,13 @@
       "variant": "1280",
       "bytes": 108458
     },
+    "83-polar-ice-01-page@640.webp": {
+      "source": "83-polar-ice/shots/01-page.png",
+      "sourceSha": "eddde3c45cfe7acffeb461e9f38a82082e36a11cee2766e3f3b578be58540616",
+      "sourceBytes": 520090,
+      "variant": "640",
+      "bytes": 37206
+    },
     "83-polar-ice-01-page@1280.webp": {
       "source": "83-polar-ice/shots/01-page.png",
       "sourceSha": "eddde3c45cfe7acffeb461e9f38a82082e36a11cee2766e3f3b578be58540616",
@@ -3295,19 +3281,19 @@
       "variant": "1280",
       "bytes": 119156
     },
-    "84-volcanic-mineral-01-page@1280.webp": {
-      "source": "84-volcanic-mineral/shots/01-page.png",
-      "sourceSha": "402294f913d14439ba00a537246a9b96c81b2afad376ecc44c01c69744795645",
-      "sourceBytes": 703952,
-      "variant": "1280",
-      "bytes": 118196
-    },
     "84-volcanic-mineral-01-page@640.webp": {
       "source": "84-volcanic-mineral/shots/01-page.png",
       "sourceSha": "402294f913d14439ba00a537246a9b96c81b2afad376ecc44c01c69744795645",
       "sourceBytes": 703952,
       "variant": "640",
       "bytes": 40684
+    },
+    "84-volcanic-mineral-01-page@1280.webp": {
+      "source": "84-volcanic-mineral/shots/01-page.png",
+      "sourceSha": "402294f913d14439ba00a537246a9b96c81b2afad376ecc44c01c69744795645",
+      "sourceBytes": 703952,
+      "variant": "1280",
+      "bytes": 118196
     },
     "85-coral-reef-01-page@640.webp": {
       "source": "85-coral-reef/shots/01-page.png",
@@ -3323,13 +3309,6 @@
       "variant": "1280",
       "bytes": 131066
     },
-    "87-broadsheet-daily-01-page@640.webp": {
-      "source": "87-broadsheet-daily/shots/01-page.png",
-      "sourceSha": "d41c14af9b98a4fc74fe166f7daf98bbd3b4694bc26865214dd5c754c6755805",
-      "sourceBytes": 576872,
-      "variant": "640",
-      "bytes": 37846
-    },
     "86-literary-hardcover-01-page@640.webp": {
       "source": "86-literary-hardcover/shots/01-page.png",
       "sourceSha": "0e4cea632ace80fe981607c7674520e91256da605b963ae3212eeaf86c8bf9f3",
@@ -3344,12 +3323,12 @@
       "variant": "1280",
       "bytes": 129966
     },
-    "88-magazine-feature-01-page@640.webp": {
-      "source": "88-magazine-feature/shots/01-page.png",
-      "sourceSha": "0feeca05eebcf3f172ec162dd69700b06b6f78350da51598d262b17d0e6dcf48",
-      "sourceBytes": 565357,
+    "87-broadsheet-daily-01-page@640.webp": {
+      "source": "87-broadsheet-daily/shots/01-page.png",
+      "sourceSha": "d41c14af9b98a4fc74fe166f7daf98bbd3b4694bc26865214dd5c754c6755805",
+      "sourceBytes": 576872,
       "variant": "640",
-      "bytes": 32596
+      "bytes": 37846
     },
     "87-broadsheet-daily-01-page@1280.webp": {
       "source": "87-broadsheet-daily/shots/01-page.png",
@@ -3357,6 +3336,13 @@
       "sourceBytes": 576872,
       "variant": "1280",
       "bytes": 113674
+    },
+    "88-magazine-feature-01-page@640.webp": {
+      "source": "88-magazine-feature/shots/01-page.png",
+      "sourceSha": "0feeca05eebcf3f172ec162dd69700b06b6f78350da51598d262b17d0e6dcf48",
+      "sourceBytes": 565357,
+      "variant": "640",
+      "bytes": 32596
     },
     "88-magazine-feature-01-page@1280.webp": {
       "source": "88-magazine-feature/shots/01-page.png",
@@ -3372,12 +3358,12 @@
       "variant": "640",
       "bytes": 29814
     },
-    "90-poetry-chapbook-01-page@1280.webp": {
-      "source": "90-poetry-chapbook/shots/01-page.png",
-      "sourceSha": "329272f5d3903f161864da52931e3e90acccf301f1698e158d7ec5d71999902b",
-      "sourceBytes": 488840,
+    "89-academic-paper-01-page@1280.webp": {
+      "source": "89-academic-paper/shots/01-page.png",
+      "sourceSha": "30c11ebe809ca9913aa74e7cd4c3d85f74505a8c8f3bac0745d28277dffc3cd4",
+      "sourceBytes": 320716,
       "variant": "1280",
-      "bytes": 92234
+      "bytes": 97108
     },
     "90-poetry-chapbook-01-page@640.webp": {
       "source": "90-poetry-chapbook/shots/01-page.png",
@@ -3386,33 +3372,19 @@
       "variant": "640",
       "bytes": 26646
     },
+    "90-poetry-chapbook-01-page@1280.webp": {
+      "source": "90-poetry-chapbook/shots/01-page.png",
+      "sourceSha": "329272f5d3903f161864da52931e3e90acccf301f1698e158d7ec5d71999902b",
+      "sourceBytes": 488840,
+      "variant": "1280",
+      "bytes": 92234
+    },
     "91-product-catalog-01-page@640.webp": {
       "source": "91-product-catalog/shots/01-page.png",
       "sourceSha": "ff23e88dc65d7c6f3c74b1dcac890d1dac588e33db8c5071ff1ec0b39fcb288b",
       "sourceBytes": 491233,
       "variant": "640",
       "bytes": 34768
-    },
-    "89-academic-paper-01-page@1280.webp": {
-      "source": "89-academic-paper/shots/01-page.png",
-      "sourceSha": "30c11ebe809ca9913aa74e7cd4c3d85f74505a8c8f3bac0745d28277dffc3cd4",
-      "sourceBytes": 320716,
-      "variant": "1280",
-      "bytes": 97108
-    },
-    "92-museum-thesis-01-page@640.webp": {
-      "source": "92-museum-thesis/shots/01-page.png",
-      "sourceSha": "9be34cdff2d6606942d21410f65ea06844a59e05373e3d0b1d060c993da7102f",
-      "sourceBytes": 587984,
-      "variant": "640",
-      "bytes": 29166
-    },
-    "93-type-experiment-01-page@640.webp": {
-      "source": "93-type-experiment/shots/01-page.png",
-      "sourceSha": "bbc5bc6c2213bd670e26f5f4e895e392a52c26330b46c2b553a70c2df6fd7964",
-      "sourceBytes": 427715,
-      "variant": "640",
-      "bytes": 45010
     },
     "91-product-catalog-01-page@1280.webp": {
       "source": "91-product-catalog/shots/01-page.png",
@@ -3421,12 +3393,26 @@
       "variant": "1280",
       "bytes": 109000
     },
+    "92-museum-thesis-01-page@640.webp": {
+      "source": "92-museum-thesis/shots/01-page.png",
+      "sourceSha": "9be34cdff2d6606942d21410f65ea06844a59e05373e3d0b1d060c993da7102f",
+      "sourceBytes": 587984,
+      "variant": "640",
+      "bytes": 29166
+    },
     "92-museum-thesis-01-page@1280.webp": {
       "source": "92-museum-thesis/shots/01-page.png",
       "sourceSha": "9be34cdff2d6606942d21410f65ea06844a59e05373e3d0b1d060c993da7102f",
       "sourceBytes": 587984,
       "variant": "1280",
       "bytes": 98784
+    },
+    "93-type-experiment-01-page@640.webp": {
+      "source": "93-type-experiment/shots/01-page.png",
+      "sourceSha": "bbc5bc6c2213bd670e26f5f4e895e392a52c26330b46c2b553a70c2df6fd7964",
+      "sourceBytes": 427715,
+      "variant": "640",
+      "bytes": 45010
     },
     "93-type-experiment-01-page@1280.webp": {
       "source": "93-type-experiment/shots/01-page.png",
@@ -3442,13 +3428,6 @@
       "variant": "640",
       "bytes": 35644
     },
-    "95-punk-fanzine-01-page@640.webp": {
-      "source": "95-punk-fanzine/shots/01-page.png",
-      "sourceSha": "cee5ba9933e772777d97265c32014c91662bf57f88c7c67b881e1184e23e12fb",
-      "sourceBytes": 1821674,
-      "variant": "640",
-      "bytes": 49384
-    },
     "94-encyclopedia-01-page@1280.webp": {
       "source": "94-encyclopedia/shots/01-page.png",
       "sourceSha": "7c36dd37fd65671f0a80a4f2466691b9c7e3f4cb62df1b715a0128cc84ca866b",
@@ -3456,19 +3435,12 @@
       "variant": "1280",
       "bytes": 116164
     },
-    "96-kinetic-marquee-01-page@1280.webp": {
-      "source": "96-kinetic-marquee/shots/01-page.png",
-      "sourceSha": "7799df6093049ce7e7864c6cb7e90aa7fcccf8efc2f5bb11c56622f59a2c4528",
-      "sourceBytes": 216077,
-      "variant": "1280",
-      "bytes": 101260
-    },
-    "96-kinetic-marquee-01-page@640.webp": {
-      "source": "96-kinetic-marquee/shots/01-page.png",
-      "sourceSha": "7799df6093049ce7e7864c6cb7e90aa7fcccf8efc2f5bb11c56622f59a2c4528",
-      "sourceBytes": 216077,
+    "95-punk-fanzine-01-page@640.webp": {
+      "source": "95-punk-fanzine/shots/01-page.png",
+      "sourceSha": "cee5ba9933e772777d97265c32014c91662bf57f88c7c67b881e1184e23e12fb",
+      "sourceBytes": 1821674,
       "variant": "640",
-      "bytes": 33476
+      "bytes": 49384
     },
     "95-punk-fanzine-01-page@1280.webp": {
       "source": "95-punk-fanzine/shots/01-page.png",
@@ -3477,12 +3449,33 @@
       "variant": "1280",
       "bytes": 207730
     },
+    "96-kinetic-marquee-01-page@640.webp": {
+      "source": "96-kinetic-marquee/shots/01-page.png",
+      "sourceSha": "7799df6093049ce7e7864c6cb7e90aa7fcccf8efc2f5bb11c56622f59a2c4528",
+      "sourceBytes": 216077,
+      "variant": "640",
+      "bytes": 33476
+    },
+    "96-kinetic-marquee-01-page@1280.webp": {
+      "source": "96-kinetic-marquee/shots/01-page.png",
+      "sourceSha": "7799df6093049ce7e7864c6cb7e90aa7fcccf8efc2f5bb11c56622f59a2c4528",
+      "sourceBytes": 216077,
+      "variant": "1280",
+      "bytes": 101260
+    },
     "97-optical-illusion-01-page@640.webp": {
       "source": "97-optical-illusion/shots/01-page.png",
       "sourceSha": "d664dc88a1e6903b5b40b3d5e28b7ba001a3c922c20d66f4b44e03e7543e1622",
       "sourceBytes": 288186,
       "variant": "640",
       "bytes": 42692
+    },
+    "97-optical-illusion-01-page@1280.webp": {
+      "source": "97-optical-illusion/shots/01-page.png",
+      "sourceSha": "d664dc88a1e6903b5b40b3d5e28b7ba001a3c922c20d66f4b44e03e7543e1622",
+      "sourceBytes": 288186,
+      "variant": "1280",
+      "bytes": 131756
     },
     "98-generative-grid-01-page@640.webp": {
       "source": "98-generative-grid/shots/01-page.png",
@@ -3498,13 +3491,6 @@
       "variant": "1280",
       "bytes": 110728
     },
-    "97-optical-illusion-01-page@1280.webp": {
-      "source": "97-optical-illusion/shots/01-page.png",
-      "sourceSha": "d664dc88a1e6903b5b40b3d5e28b7ba001a3c922c20d66f4b44e03e7543e1622",
-      "sourceBytes": 288186,
-      "variant": "1280",
-      "bytes": 131756
-    },
     "99-depth-parallax-01-page@640.webp": {
       "source": "99-depth-parallax/shots/01-page.png",
       "sourceSha": "278716964a2fc9c7e5bcaab70a11798b47efba59fcacdb971b2cb5e3b3d2992f",
@@ -3518,6 +3504,20 @@
       "sourceBytes": 280342,
       "variant": "1280",
       "bytes": 100778
+    },
+    "81-forest-bark-01-page@640.webp": {
+      "source": "81-forest-bark/shots/01-page.png",
+      "sourceSha": "f224f0e186b6e9372485743e74506c2b967944ed28d15d241b5870466a081c6e",
+      "sourceBytes": 1581297,
+      "variant": "640",
+      "bytes": 34160
+    },
+    "81-forest-bark-01-page@1280.webp": {
+      "source": "81-forest-bark/shots/01-page.png",
+      "sourceSha": "f224f0e186b6e9372485743e74506c2b967944ed28d15d241b5870466a081c6e",
+      "sourceBytes": 1581297,
+      "variant": "1280",
+      "bytes": 115780
     }
   }
 }
